@@ -219,7 +219,7 @@ namespace MechFront
         internal string Buy(Offer offer,int copies=1)
         {
             var item=Arsenal.Item(offer.id);
-            bool single=item.Kind is Ware.Weapon or Ware.Skill or Ware.Paint;
+            bool single=item.Kind is Ware.Weapon or Ware.Skill;
             if(single)copies=1;
             if(single && Owned(offer.id))return "Already owned";
             if(!single && DB.Item(offer.id)!=null)return Purchase(offer.id,copies);
@@ -227,21 +227,13 @@ namespace MechFront
             if(gems<offer.gems*copies)return "Not enough diamonds";
             gold-=offer.gold*copies;
             gems-=offer.gems*copies;
-            if(item.Kind==Ware.Paint)OwnPaint(offer.id);
-            else Add(offer.id,offer.count*copies);
+            Add(offer.id,offer.count*copies);
             Save();
             return "Received   /   "+item.title;
         }
         internal bool Owned(int id)
         {
-            for(int i=0;i<Armory.Patterns.Count;i++)if(Armory.Patterns[i].id==id)return (ownedCoats&(1<<i))!=0;
-            for(int i=0;i<Armory.Emblems.Count;i++)if(Armory.Emblems[i].id==id)return (ownedBadges&(1<<i))!=0;
             return Quantity(id)>0;
-        }
-        private void OwnPaint(int id)
-        {
-            for(int i=0;i<Armory.Patterns.Count;i++)if(Armory.Patterns[i].id==id)ownedCoats|=1<<i;
-            for(int i=0;i<Armory.Emblems.Count;i++)if(Armory.Emblems[i].id==id)ownedBadges|=1<<i;
         }
 
         // The depot pays the table's exchange points for every piece.

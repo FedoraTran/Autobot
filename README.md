@@ -42,6 +42,8 @@ This version follows the program code of the installed client itself. Earlier ve
 - The selection cards, the team row, the countdown and the score table show the original paintings of the mechs. A second-generation mech stands on green, a first-generation one on snow.
 - Colours, outlines, shades and gradients of the interface follow the original shaders. Earlier versions were too dark.
 - The mech page of the result lists the whole line-up with the experience of the match. Durability has its four original colours.
+- **EXP MAGCARD** opens the original window: pick the number of cards, see the new level, switch the mech.
+- Finishes follow the original table. Three coatings and two badges raise legs endurance, armour thickness or weapon cooling. Ready-made finishes are used up, the others are mixed from materials and paint cans.
 - Dragon Strike has its own score table in the pause window.
 - The game has an icon.
 - The board after a loss counts your gold, silver and bronze medals. The pause window has its original layout, with **Lens Shift** for a smoother aim.
@@ -65,7 +67,7 @@ This version follows the program code of the installed client itself. Earlier ve
 - Not in the installed client, so rebuilt from recordings or from original parts: the shield plate, the auto turret, supply boxes, armour hits, the mech explosion, the fire pillar and four kinds of muzzle flash.
 - Four generation II weapon pictures are drawn from the original models. Four badge pictures show the badge itself.
 - The server decided a few things that no file shows: assists, points for crystals and for holding, the gold and experience formula and the equipment of bots.
-- PC additions: keyboard and mouse, free resources, the free choice of mode and map, your own mech in Dragon Strike.
+- PC additions: keyboard and mouse, free resources, paint materials for EP, the free choice of mode and map, your own mech in Dragon Strike.
 - Dragon Strike begins with the landing of the mechs. The part on foot before it belongs to the infantry game.
 - Medals go to the best three of a team, which is a guess. The buttons **report** and **Vote** only answer that you have no permission, because both need the server.
 - There is no online play, chat, friends list or real purchase. Generation III mechs are listed but not playable, as in the client.

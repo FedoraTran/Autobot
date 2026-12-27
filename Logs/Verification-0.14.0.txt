@@ -1,40 +1,42 @@
-Mech Front 0.14.0, checks in a playing editor, 2026-12-27 13:57
+Mech Front 0.14.0, checks in a playing editor, 2026-12-27 22:40
 
 == GameChecks: menu arms bodies
 PASS  Frames of the simulation   0,033 s, set Time.captureDeltaTime before this script
-PASS  Every ware has its picture   1220 wares, without: 0 
+PASS  Every ware has its picture   1229 wares, without: 0 
 PASS  Every mech has its painting, on snow in the first generation and on green in the second   16 mechs, without: 
-PASS  Every window opens and every button answers   521 clicks on 17 windows 
+PASS  Every window opens and every button answers   519 clicks on 17 windows 
 PASS  The levels of the account follow table Rank   25/45138/False, 26/0/True, 28/7/True, 130/0/True
 PASS  The experience bar never falls below 15 percent   0,150 to 1,000, last level 1
 PASS  A new level opens its window once   opens True, closes True, page Hall
-PASS  The colours of the interface stay plain numbers   122190 widgets 
+PASS  The colours of the interface stay plain numbers   124676 widgets 
+PASS  Magcards give their experience, missing ones are bought first   two small ones 400, 1 left, a medium one for 176 diamonds 800
+PASS  Finishes use up their materials and raise their attribute   legs +10, thickness +2, cooling x1,100, a missing can 10000 EP, 1 of two cans left
 PASS  Guns and swords have their original models   979 combinations, 80 first-person models, 44 carried models 
 PASS  Hit volumes and skills   264 volumes on 21 bodies, 13 coats and 8 emblems, skills: Floating Booster, Optical Camo, Rocket-8, Rocket-8, Mine, Force Shield, Auto Turret, Force Shield, Floating Booster, Optical Camo, Rocket-10, Rocket-10, Mine, Force Shield, Auto Turret, Force Shield 
 PASS  No error in the console   
-11 passed, 0 failed
+13 passed, 0 failed
 
 == GameChecks: match
 PASS  Frames of the simulation   0,033 s, set Time.captureDeltaTime before this script
-PASS  Ten different players, Control   Fedora 25, Kane 25, Cyclops 38, Metack 38, Rodriguez 41, Demon Snake 35, Kino 39, Bohr 24, Jean Valjean 32, Gold Water 36
+PASS  Ten different players, Control   Fedora 25, Meige 26, Crummy Bunny 36, Shimomura Miyuki 32, Robert 25, Killer Mu 37, Bohr 24, Liquide 23, Cold Blood 33, Sugar Man Kaka 36
 PASS  A medal for the best three of the team, Control   place 3, medals 1
-PASS  Control on Griffin Mansion   ready True, gates open True, inside True, widest way 87, kills 9, end Results after 1 rounds
-PASS  Control on Powerstation   ready True, gates open True, inside True, widest way 111, kills 5, end Results after 9 rounds
-PASS  Ten different players, Elimination   Fedora 25, Liquide 23, Bento Eren 32, Killer Mu 37, Cloud Surfer 34, Rodriguez 41, W Smith 39, Jean Valjean 32, Silier 27, Caroline 32
-PASS  A medal for the best three of the team, Elimination   place 2, medals 1
-PASS  Elimination on Frontline Post   ready True, gates open True, inside True, widest way 99, kills 5, end Results after 5 rounds
-PASS  Elimination on Repair Center   ready True, gates open True, inside True, widest way 76, kills 7, end Results after 4 rounds
-PASS  Elimination on Command Post   ready True, gates open True, inside True, widest way 99, kills 5, end Results after 5 rounds
-PASS  Ten different players, Crystal   Fedora 25, Lannister 23, Lyrin 30, Sexy Millie 35, Deliveryman 34, Tancredi 39, Lahr 20, Bento Eren 32, Sharapova 38, Jason 22
-PASS  A medal for the best three of the team, Crystal   place 4, medals 0
-PASS  Crystal on Griffin Mansion   ready True, gates open True, inside True, widest way 92, kills 8, end Results after 1 rounds
-PASS  Ten different players, TeamBattle   Fedora 25, Tamure 31, Cloud Surfer 34, Intika 42, Tancredi 39, Shaun of the Dead 34, Tom 28, Athrun 39, Kojima Goro 32, Cherub 30
-PASS  A medal for the best three of the team, TeamBattle   place 4, medals 0
-PASS  TeamBattle on Command Post   ready True, gates open True, inside True, widest way 63, kills 9, end Results after 1 rounds
-PASS  TeamBattle on Frontline Post   ready True, gates open True, inside True, widest way 62, kills 11, end Results after 1 rounds
-PASS  TeamBattle on Repair Center   ready True, gates open True, inside True, widest way 54, kills 12, end Results after 1 rounds
-PASS  TeamBattle on Griffin Mansion   ready True, gates open True, inside True, widest way 89, kills 7, end Results after 1 rounds
-PASS  TeamBattle on Powerstation   ready True, gates open True, inside True, widest way 80, kills 7, end Results after 1 rounds
+PASS  Control on Griffin Mansion   ready True, gates open True, inside True, widest way 83, kills 6, end Results after 1 rounds
+PASS  Control on Powerstation   ready True, gates open True, inside True, widest way 88, kills 6, end Results after 9 rounds
+PASS  Ten different players, Elimination   Fedora 25, Kojima Goro 32, Deliveryman 34, Lahr 20, Kay Sun 21, Jack Oran 32, Ian 24, Evanoff 31, Liquide 23, Demon Snake 35
+PASS  A medal for the best three of the team, Elimination   place 5, medals 0
+PASS  Elimination on Frontline Post   ready True, gates open True, inside True, widest way 104, kills 4, end Results after 5 rounds
+PASS  Elimination on Repair Center   ready True, gates open True, inside True, widest way 73, kills 6, end Results after 4 rounds
+PASS  Elimination on Command Post   ready True, gates open True, inside True, widest way 96, kills 7, end Results after 5 rounds
+PASS  Ten different players, Crystal   Fedora 25, Sexy Millie 35, Caroline 32, Benjamin 28, Fred 22, Athrun 39, Bobo 35, Bourgeois 32, Bohr 24, Wirepuller Chen 34
+PASS  A medal for the best three of the team, Crystal   place 3, medals 1
+PASS  Crystal on Griffin Mansion   ready True, gates open True, inside True, widest way 111, kills 9, end Results after 1 rounds
+PASS  Ten different players, TeamBattle   Fedora 25, Crybaby 32, Melissa 29, Ibrahim 23, Jack Oran 32, Bento Eren 32, Kino 39, Mikami 27, Liquide 23, Lannister 23
+PASS  A medal for the best three of the team, TeamBattle   place 5, medals 0
+PASS  TeamBattle on Command Post   ready True, gates open True, inside True, widest way 62, kills 10, end Results after 1 rounds
+PASS  TeamBattle on Frontline Post   ready True, gates open True, inside True, widest way 59, kills 10, end Results after 1 rounds
+PASS  TeamBattle on Repair Center   ready True, gates open True, inside True, widest way 53, kills 12, end Results after 1 rounds
+PASS  TeamBattle on Griffin Mansion   ready True, gates open True, inside True, widest way 91, kills 8, end Results after 1 rounds
+PASS  TeamBattle on Powerstation   ready True, gates open True, inside True, widest way 77, kills 7, end Results after 1 rounds
 PASS  No error in the console   
 21 passed, 0 failed
 
@@ -53,7 +55,7 @@ PASS  Mission with the loan mech, level 2   Hellfire, 68/68 monsters, dragon aft
 PASS     the cards and the result, level 2   8,0 s to the cards, 3 free, something won True, a fourth card asks True, result True, then Hangar
 PASS  Mission with an own mech, level 0   Titan T1-MK1, 44/44 monsters, dragon after 33 s, Results, gold +300, dragon health 7.020.000, points for it 7.020.000, 434.700 for the time, 10.974.700 in all, grade 3
 PASS     the cards and the result, level 0   8,0 s to the cards, 3 free, something won True, a fourth card asks True, result True, then Hangar
-PASS  Mission with an own mech, level 2   Titan T1-MK1, 68/68 monsters, dragon after 32 s, Results, gold +300, dragon health 9.450.000, points for it 9.450.000, 435.000 for the time, 13.737.000 in all, grade 3
+PASS  Mission with an own mech, level 2   Titan T1-MK1, 68/68 monsters, dragon after 32 s, Results, gold +300, dragon health 9.423.483, points for it 9.423.483, 435.000 for the time, 13.737.000 in all, grade 3
 PASS     the cards and the result, level 2   8,0 s to the cards, 3 free, something won True, a fourth card asks True, result True, then Hangar
 PASS  The points of the monsters   3.520.000, list shows 3520K
 PASS  The screen is black after the two lines   12,53 s, expected 12,55

@@ -17,6 +17,13 @@ namespace MechFront
             public int id,kind;
             public string name,icon,texture;
             public string[] colors;
+            // stock: an item of its own. Otherwise the materials with their counts and the cans, one kind for each colour.
+            public bool stock;
+            public int[] needs,counts,jars;
+            public int cans;
+            // The attribute that it raises, with the words of the client.
+            public int leg,thick,cool;
+            public string note;
         }
         [Serializable] private sealed class Index { public Item[] guns,launchers,blades,cabins; public Coat[] coats; }
 #pragma warning restore 0649

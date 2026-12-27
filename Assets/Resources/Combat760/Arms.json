@@ -1844,7 +1844,12 @@
    "kind": 1,
    "icon": "SprayIcon_0",
    "texture": "",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30002,
@@ -1852,7 +1857,12 @@
    "kind": 2,
    "icon": "SprayIcon_0",
    "texture": "",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30101,
@@ -1862,6 +1872,13 @@
    "texture": "SprayPaint1",
    "colors": [
     "#361820"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31006
    ]
   },
   {
@@ -1872,6 +1889,13 @@
    "texture": "SprayPaint2",
    "colors": [
     "#8d713d"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31002
    ]
   },
   {
@@ -1882,6 +1906,13 @@
    "texture": "SprayPaint3",
    "colors": [
     "#f9d0a7"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31005
    ]
   },
   {
@@ -1892,6 +1923,13 @@
    "texture": "SprayPaint1",
    "colors": [
     "#c5446c"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31007
    ]
   },
   {
@@ -1902,6 +1940,13 @@
    "texture": "SprayPaint1",
    "colors": [
     "#9ee7ff"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31008
    ]
   },
   {
@@ -1912,6 +1957,13 @@
    "texture": "SprayPaint1",
    "colors": [
     "#ff8000"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31004
    ]
   },
   {
@@ -1922,6 +1974,13 @@
    "texture": "SprayPaint2",
    "colors": [
     "#3d9af6"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31003
    ]
   },
   {
@@ -1932,6 +1991,13 @@
    "texture": "SprayPaint2",
    "colors": [
     "#ff7900"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31001
    ]
   },
   {
@@ -1942,6 +2008,13 @@
    "texture": "SprayPaint3",
    "colors": [
     "#c5446c"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31007
    ]
   },
   {
@@ -1952,6 +2025,13 @@
    "texture": "SprayPaint3",
    "colors": [
     "#9ee7ff"
+   ],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": [
+    31008
    ]
   },
   {
@@ -1964,7 +2044,26 @@
     "#48b8bd",
     "#984245",
     "#856a3b"
-   ]
+   ],
+   "stock": false,
+   "needs": [
+    32001,
+    32002,
+    32003
+   ],
+   "counts": [
+    4,
+    2,
+    6
+   ],
+   "cans": 2,
+   "jars": [
+    31001,
+    31002,
+    31003
+   ],
+   "leg": 10,
+   "note": "Legs Endurance +10"
   },
   {
    "id": 30112,
@@ -1976,7 +2075,26 @@
     "#ba88d4",
     "#daca9a",
     "#52a3df"
-   ]
+   ],
+   "stock": false,
+   "needs": [
+    32002,
+    32003,
+    32005
+   ],
+   "counts": [
+    4,
+    5,
+    3
+   ],
+   "cans": 2,
+   "jars": [
+    31004,
+    31005,
+    31006
+   ],
+   "leg": 10,
+   "note": "Legs Endurance +10"
   },
   {
    "id": 30113,
@@ -1988,7 +2106,24 @@
     "#dbfdad",
     "#ff9696",
     "#acadf9"
-   ]
+   ],
+   "stock": false,
+   "needs": [
+    32002,
+    32003
+   ],
+   "counts": [
+    7,
+    5
+   ],
+   "cans": 2,
+   "jars": [
+    31007,
+    31008,
+    31009
+   ],
+   "thick": 2,
+   "note": "Mech Thickness +2"
   },
   {
    "id": 30201,
@@ -1996,7 +2131,18 @@
    "kind": 2,
    "icon": "Icon_SprayIcon1",
    "texture": "SprayBadge2",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [
+    32006,
+    32003
+   ],
+   "counts": [
+    6,
+    6
+   ],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30202,
@@ -2004,7 +2150,20 @@
    "kind": 2,
    "icon": "Icon_SprayIcon2",
    "texture": "SprayBadge3",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [
+    32003,
+    32004,
+    32006
+   ],
+   "counts": [
+    4,
+    4,
+    4
+   ],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30203,
@@ -2012,7 +2171,20 @@
    "kind": 2,
    "icon": "Icon_SprayIcon3",
    "texture": "SprayBadge4",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [
+    32003,
+    32004,
+    32006
+   ],
+   "counts": [
+    4,
+    4,
+    4
+   ],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30204,
@@ -2020,7 +2192,18 @@
    "kind": 2,
    "icon": "Icon_SprayIcon4",
    "texture": "SprayBadge5",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [
+    32004,
+    32003
+   ],
+   "counts": [
+    6,
+    6
+   ],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30205,
@@ -2028,7 +2211,12 @@
    "kind": 2,
    "icon": "Icon_SprayIcon5",
    "texture": "SprayBadge6",
-   "colors": []
+   "colors": [],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30206,
@@ -2036,7 +2224,12 @@
    "kind": 2,
    "icon": "Icon_SprayIcon6",
    "texture": "SprayBadge7",
-   "colors": []
+   "colors": [],
+   "stock": true,
+   "needs": [],
+   "counts": [],
+   "cans": 0,
+   "jars": []
   },
   {
    "id": 30207,
@@ -2044,7 +2237,20 @@
    "kind": 2,
    "icon": "Icon_SprayIcon7",
    "texture": "SprayBadge8",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [
+    32006,
+    32003
+   ],
+   "counts": [
+    6,
+    6
+   ],
+   "cans": 0,
+   "jars": [],
+   "cool": 10,
+   "note": "Weapon Cooling +10"
   },
   {
    "id": 30208,
@@ -2052,7 +2258,20 @@
    "kind": 2,
    "icon": "Icon_SprayIcon8",
    "texture": "SprayBadge9",
-   "colors": []
+   "colors": [],
+   "stock": false,
+   "needs": [
+    32006,
+    32003
+   ],
+   "counts": [
+    6,
+    6
+   ],
+   "cans": 0,
+   "jars": [],
+   "cool": 10,
+   "note": "Weapon Cooling +10"
   }
  ]
 }

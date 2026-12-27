@@ -60,7 +60,8 @@ ACCOUNT
 HANGAR
   MECH       All mechs. A card opens guns, sword, skill and the nine parts.
              A generation II mech is built from materials and EP.
-  COATING    The original paints and badges
+  COATING    The original paints and badges. Some of them raise an attribute.
+             Ready-made ones are used up, the others need materials.
   FIGHT      Line-ups, mech cores and the rewards of the battle rating
   DEPOT      Everything you own. Spare items turn into EP.
   REPAIR     Damage from matches. Time, gold or gems bring a mech back.

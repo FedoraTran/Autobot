@@ -61,6 +61,7 @@ namespace MechFront
             if(!Ready(original.unlockWeapon,original.unlockSkill,e))e=original.unlockMelee;
             var spec=Resolve(i,w,s,e).WithParts(Stats(i));
             ApplyCores(spec);
+            ApplyFinish(spec,i);
             if(Worn(i))
             {
                 spec.hp=Mathf.Round(spec.hp*WornShare);

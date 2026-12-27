@@ -17,7 +17,7 @@ GUN = '''basicDamage shootSpeed bulletPerShoot effectiveRange maximumRange minDi
     maxDistributionStand maxDistributionRun distributionRecovery distributionPlusPerBulletStand distributionPlusPerBulletRun
     firePerShoot shootInterval drawSpeed recoil recoilRecover cameraJumpY crosshair'''.split()
 HEAT = 'hot hotPerAtk hotRecoverWait hotRecover'.split()
-KINDS = dict(MechWeapon=1, MechSkill=2, MechParts=3, MechMaterial=4, MechPaint=7)
+KINDS = dict(MechWeapon=1, MechSkill=2, MechParts=3, MechMaterial=4, Paints=4, MechPaint=7)
 
 
 def clean(name):
@@ -26,7 +26,7 @@ def clean(name):
 
 def main(source):
     lib = Library(source)
-    names = 'Item Gun AudioGun MechWeapon MechSkill MechParts MechMaterial MechPaint Cannon Grenade Melee MechChest Shop MechPrice MechExpBag GameReward'
+    names = 'Item Gun AudioGun MechWeapon MechSkill MechParts MechMaterial Paints MechPaint MechColor Cannon Grenade Melee MechChest Shop MechPrice MechExpBag GameReward'
     rows = {k: lib.rows(k) for k in names.split() if k not in ('MechExpBag', 'GameReward')}
     items = rows['Item']
     base = json.loads((RES/'Archive49/Rules.json').read_bytes())
@@ -77,7 +77,7 @@ def main(source):
 
     # Labels for everything that can lie in the depot.
     wanted = set(drops) | {g['id'] for g in base['goods']} | known.keys() | {p['id'] for p in extra['parts']}
-    wanted |= {s['unlockSkill'] for s in extra['skills']+base['fits']} | rows['MechPaint'].keys() | swords
+    wanted |= {s['unlockSkill'] for s in extra['skills']+base['fits']} | rows['MechPaint'].keys() | swords | {c['paintId'] for c in rows['MechColor'].values()}
     experience = {r['itemId']: r['expVal'] for r in lib.table('MechExpBag')}
     labels = []
     for code in sorted(wanted):

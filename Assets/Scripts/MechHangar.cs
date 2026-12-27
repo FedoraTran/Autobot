@@ -400,7 +400,7 @@ namespace MechFront
                 "Shielding Stability","Accuracy Up","Diffusion Reduced","Recoil Reduced","Parts Repair"};
             float[] values={spec.hp,spec.armor,spec.Thickness,spec.velocity_base/20,spec.maxEn,spec.enRecover,
                 Proof(kit,x=>x.ATKResistance),Proof(kit,x=>x.BombResistance),spec.cabinProtect,spec.weaponProtect,spec.legProtect,spec.skillProtect,
-                Total(x=>x.percentMeleeDmg)-100,Total(x=>x.percentCooldown)-100,100-Total(x=>x.percentShootSpeed),Total(x=>x.turnDistribution),
+                Total(x=>x.percentMeleeDmg)-100,Total(x=>x.percentCooldown)-100+Data.PaintCooling(viewId),100-Total(x=>x.percentShootSpeed),Total(x=>x.turnDistribution),
                 Total(x=>x.moveDistribution),Total(x=>x.floatDistribution),Total(x=>x.shieldDistribution),Total(x=>x.standDistribution),
                 Total(x=>x.shootDistribution),Total(x=>x.shootRecoil),spec.repairSpeed};
             for(int n=0;n<labels.Length;n++)Line(labels[n],values[n],157+17.1f*n,17.1f,13);
@@ -408,41 +408,22 @@ namespace MechFront
         private void OpenPanel(int tab)
         {
             inspectPanel=tab;
+            cardPick=false;
+            cards.Clear();
             choiceId=confirmGear=armPage=hotPage=0;
             gearNotice="";
             Show(Page.Inspect);
         }
         private void PanelContents(SuitSpec spec)
         {
+            if(inspectPanel==3){CardWindow(Shade(Layer()));return;}
             Tile(root,"Dim",0,0,1080,608,Back,new Color(0,0,0,.71f));
-            bool equipment=inspectPanel!=3;
-            string heading=inspectPanel switch{0=>spec.weaponName,1=>spec.meleeName,2=>spec.skillName,3=>"EXP MAGCARD",_=>parts[Data.Stats(viewId).parts[inspectPanel-4]].title};
-            var popup=Tile(root,"BG_ChallengeCard",67,equipment?27:139,946,equipment?554:330).rectTransform;
+            string heading=inspectPanel switch{0=>spec.weaponName,1=>spec.meleeName,2=>spec.skillName,_=>parts[Data.Stats(viewId).parts[inspectPanel-4]].title};
+            var popup=Tile(root,"BG_ChallengeCard",67,27,946,554).rectTransform;
             popup.GetComponent<Image>().raycastTarget=true;
             Caption(popup,heading.ToUpperInvariant(),145,1,658,47,27,null,TextAnchor.MiddleCenter,true);
             Tile(popup,"BTN_close",890,6,51,46,Back);
-            if(equipment){GearPanel(popup,spec);return;}
-            if(inspectPanel==3)
-            {
-                int index=0;
-                foreach(var g in Catalog.goods)
-                {
-                    if(g.xp<=0)continue;
-                    int x=39+294*index++;
-                    Tile(popup,"BG_Normal",x,68,275,142);
-                    Icon(popup,g.art,x+40,73,195,88);
-                    Caption(popup,g.name+"   ×"+Data.Quantity(g.id),x+5,156,265,45,20,Icy,TextAnchor.MiddleCenter);
-                    bool use=Data.Quantity(g.id)>0;
-                    Tile(popup,"BTN_VSnormal",x+20,220,235,56,()=>{
-                        if(!use){shopPage=0;Show(Page.Market);return;}
-                        message=Data.Consume(viewId,g.id,1);
-                        Show(page);
-                    });
-                    Caption(popup,use?"USE   +"+g.xp+" EXP":"SHOP",x+23,220,229,56,19,Panel,TextAnchor.MiddleCenter,true);
-                }
-                Caption(popup,message,100,277,746,42,19,Citrus,TextAnchor.MiddleCenter);
-            }
-
+            GearPanel(popup,spec);
         }
     }
 }

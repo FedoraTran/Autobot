@@ -124,6 +124,44 @@ try
   var odd=dyes.Where(d=>d!="MechFront/Interface" && d!="MechFront/BloomSprite" && d!="MechFront/ScrollEdge").Distinct().ToArray();
   Check("The colours of the interface stay plain numbers",odd.Length==0 && ((RectTransform)Get(Get(field,"hud"),"canvas")).GetComponent<Canvas>().vertexColorAlwaysGammaSpace,dyes.Length+" widgets "+string.Join(", ",odd));
   Restore();Call(field,"Hangar");
+  // Magcards: the preview, the purchase of missing ones and the experience that arrives.
+  int Own(int id)=>(int)Call(profile,"Quantity",id);
+  void Give(int id,int count){Call(profile,"Add",id,count-Own(id));}
+  void Press(string words){var label=((RectTransform)Get(menu,"container")).GetComponentsInChildren<Text>().First(t=>t.text==words);var spot=label.rectTransform.position;
+   ((RectTransform)Get(menu,"container")).GetComponentsInChildren<Button>().Where(b=>b.name.StartsWith("BTN_VS")).OrderBy(b=>Vector3.Distance(b.transform.position,spot)).First().onClick.Invoke();}
+  Give(902,3);Give(903,0);Give(904,0);Set(profile,"gems",1000);
+  int before=((int[])Get(profile,"xp"))[1];
+  Call(menu,"Inspect",1);Call(menu,"OpenPanel",3);
+  void Knob(string sprite,int place,int times){var knob=((RectTransform)Get(menu,"container")).GetComponentsInChildren<MonoBehaviour>().Where(b=>b.GetType().Name=="Repeater" && b.name==sprite).OrderBy(b=>b.transform.position.x).ToArray()[place];
+   for(int i=0;i<times;i++)((Action)Get(knob,"Step"))();}
+  Knob("BTN_Plus",2,3);Knob("BTN_Minus",2,1);Press("USE");
+  int small=((int[])Get(profile,"xp"))[1]-before,rest=Own(902);
+  Knob("BTN_Plus",1,1);Press("USE");int asked=Convert.ToInt32(Get(profile,"gems"));Press("USE");int paidGems=asked-Convert.ToInt32(Get(profile,"gems")),bought=Own(903);
+  Press("USE");int middle=((int[])Get(profile,"xp"))[1]-before-small;
+  Check("Magcards give their experience, missing ones are bought first",small==400 && rest==1 && asked==1000 && paidGems==176 && bought==1 && middle==800 && Own(903)==0,
+   $"two small ones {small}, {rest} left, a medium one for {paidGems} diamonds {middle}");
+  // Finishes: what they cost and what they add.
+  Restore();Set(profile,"gems",1000);Set(profile,"enhancement",100000);
+  int Row(string list,int id){int n=0;foreach(var row in (IEnumerable)T("Armory").GetProperty(list,flags).GetValue(null)){if((int)Get(row,"id")==id)return n;n++;}return -1;}
+  int[] stuff={32001,32002,32003,31001,30101,32006};foreach(int id in stuff)Give(id,0);
+  Call(profile,"Finish",0,false,0,0);Call(profile,"Finish",0,true,0,0);
+  Set(profile,"ownedCoats",1);Set(profile,"ownedBadges",1);
+  object bare=Call(profile,"Equipped",0);
+  Give(32001,4);Give(32002,2);Give(32003,6);Give(31001,1);
+  string camo=(string)Call(profile,"Finish",0,false,Row("Patterns",30111),0);
+  object legs=Call(profile,"Equipped",0);int ep=100000-(int)Get(profile,"enhancement");
+  bool used=stuff.All(id=>Own(id)==0);
+  Give(30101,2);Call(profile,"Finish",1,false,Row("Patterns",30101),0);int cans=Own(30101);
+  Set(profile,"enhancement",0);string poor=(string)Call(profile,"Finish",0,true,Row("Emblems",30207),0);
+  Give(32006,6);Give(32003,6);string evil=(string)Call(profile,"Finish",0,true,Row("Emblems",30207),0);
+  object cool=Call(profile,"Equipped",0);
+  Call(profile,"Finish",0,false,0,0);Set(profile,"enhancement",100000);Call(profile,"Finish",0,false,Row("Patterns",30113),2);
+  object thick=Call(profile,"Equipped",0);
+  float quick=F(Get(cool,"hotRecover"))/F(Get(bare,"hotRecover"));
+  Check("Finishes use up their materials and raise their attribute",camo=="" && ep==10000 && used && cans==1 && poor!="" && evil=="" &&
+   F(Get(legs,"legProtect"))-F(Get(bare,"legProtect"))==10 && F(Get(thick,"Thickness"))-F(Get(bare,"Thickness"))==2 && quick>1.05f && quick<1.11f,
+   $"legs +{F(Get(legs,"legProtect"))-F(Get(bare,"legProtect"))}, thickness +{F(Get(thick,"Thickness"))-F(Get(bare,"Thickness"))}, cooling x{quick:0.000}, a missing can {ep} EP, {cans} of two cans left");
+  Restore();Call(field,"Hangar");
  }
  if(Wanted("arms"))
  {

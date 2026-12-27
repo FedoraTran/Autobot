@@ -166,12 +166,12 @@ namespace MechFront
         private void CustomTab(Sheet s)
         {
             var rows=new List<Armory.Coat>();
-            void Collect(IReadOnlyList<Armory.Coat> from,int owned)
+            void Collect(IReadOnlyList<Armory.Coat> from,bool emblem)
             {
-                for(int i=1;i<from.Count;i++)if((owned&(1<<i))!=0)rows.Add(from[i]);
+                for(int i=1;i<from.Count;i++)if(Data.Keeps(emblem,i) || Data.Quantity(from[i].id)>0)rows.Add(from[i]);
             }
-            if(paintFilter!=2)Collect(Armory.Patterns,Data.ownedCoats);
-            if(paintFilter!=1)Collect(Armory.Emblems,Data.ownedBadges);
+            if(paintFilter!=2)Collect(Armory.Patterns,false);
+            if(paintFilter!=1)Collect(Armory.Emblems,true);
             var list=List(s,86,57,990,455,(rows.Count+3)/4*233+10);
             for(int i=0;i<rows.Count;i++)
             {
@@ -182,6 +182,8 @@ namespace MechFront
                 c.Art(PaintPicture(row),0,6,96,96);
                 c.Write(row.name,-111,88.5f,212,20,Silver,TextAnchor.MiddleLeft);
                 c.Put("BG_Alpha60",0,-79,226,51);
+                int count=Data.Quantity(row.id);
+                if(count>0)c.Write("x"+count,107,-79,120,22,null,TextAnchor.MiddleRight);
                 c.Put(Kit.Frame(Arsenal.Item(row.id)?.quality??1),0,2,240,230);
             }
             s.Write("Owned: "+rows.Count,-403,-189,260,24,null,TextAnchor.MiddleLeft);
@@ -345,14 +347,14 @@ namespace MechFront
         private void Offered(Sheet c,Offer offer)
         {
             var item=Arsenal.Item(offer.id);
-            bool single=item.Kind is Ware.Weapon or Ware.Skill or Ware.Paint,owned=Data.Owned(offer.id);
+            bool single=item.Kind is Ware.Weapon or Ware.Skill,owned=single && Data.Owned(offer.id);
             void Sign(string text,float x,float y,float w,int size,TextAnchor side)=>c.Write(text,x,y,w,size,new Color(.337f,.306f,.275f),side,true,"Buy");
             void Buy()
             {
                 if(single && owned)
                 {
-                    if(item.Kind==Ware.Paint)Show(Page.Appearance);
-                    else{depotTab=1;Show(Page.Depot);}
+                    depotTab=1;
+                    Show(Page.Depot);
                     return;
                 }
                 string price=offer.gems>0?offer.gems+" diamonds":offer.gold.ToString("N0")+" gold";

@@ -220,16 +220,31 @@ def probes(lib, stage, scene, scale, turn, shift):
                 mean=[round(float(v), 3) for v in light[:, :, 0].mean(0)])
 
 
+# The three attributes a finish can bring: the text the client shows and the number it adds.
+GAINS = {8: ('Legs Endurance', 'leg'), 4: ('Mech Thickness', 'thick'), 18: ('Weapon Cooling', 'cool')}
+
+
 def coats(lib, source, folder):
-    """Paint patterns, emblems and the entries of the MechPaint table. Entry colours come from MechColor."""
+    """Paint patterns, emblems and the entries of the MechPaint table. Entry colours come from MechColor.
+
+    A finish is either an item of its own (stock) or is mixed from materials and cans of the chosen colour.
+    """
     colors, found = lib.rows('MechColor'), []
     for code, row in sorted(lib.rows('MechPaint').items()):
         name = row['tex']
         if name:
             picture(source/'tpsrole'/name.lower()).image.convert(
                 'RGBA' if row['type'] == 2 else 'RGB').save(folder/(name[:-4]+'.png'))
-        found.append(dict(id=code, name=row['name'].replace('Bedge', 'Badge'), kind=row['type'], icon=row['icon'],
-                          texture=name[:-4] if name else '', colors=[colors[c]['color'] for c in row['color']]))
+        entry = dict(id=code, name=row['name'].replace('Bedge', 'Badge'), kind=row['type'], icon=row['icon'],
+                     texture=name[:-4] if name else '', colors=[colors[c]['color'] for c in row['color']],
+                     stock=row['makeType'] == 2, needs=row['materials'], counts=row['materialsNum'],
+                     cans=row['spraysNum'], jars=[colors[c]['paintId'] for c in row['color']])
+        if row['subType'] in GAINS:
+            text, key = GAINS[row['subType']]
+            # The table writes the cooling as a share of 1 percent more (101), the text of the client as +10.
+            gain = {'leg': 10, 'thick': 2, 'cool': 10}[key]
+            entry.update({key: gain, 'note': f'{text} +{gain}'})
+        found.append(entry)
     return found
 
 

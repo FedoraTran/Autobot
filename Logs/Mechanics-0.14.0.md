@@ -76,6 +76,12 @@ Công thức sát thương lên giáp vẫn là công thức khớp từ số đ
 - **Góc thẻ I và II** là hình gốc `Icon_Generation`.
 - **Thẻ ở Hangar:** độ mờ, màu và vị trí của thẻ chưa mở lấy từ `MechaListItem.UpdateState`.
 
+## Thẻ EXP và sơn
+
+- **Cửa sổ "Select MagCard"** dựng theo cảnh gốc `MechExpFillDlg` và mã của nó: chọn số thẻ, xem trước cấp, đổi mech. Giữ nút + hoặc - thì sau 0,4 giây nó tự lặp, nhanh dần tới 20 lần một giây. Chọn quá số thẻ đang có thì số chuyển màu cam, và bấm "use" sẽ hỏi mua phần thiếu bằng kim cương.
+- **Sơn cộng chỉ số** (bảng `MechPaint`, chữ 6403 đến 6405): City Camo và Metal Camo cộng 10 độ bền chân, NT Coating cộng 2 độ dày giáp, huy hiệu Evil Power và Devotion cộng 10 làm mát súng. Client chỉ hiện chữ, phần cộng do máy chủ tính. Tôi cộng vào đúng cột cùng tên của bảng `MechParts`.
+- **Cách trả:** sơn có sẵn là vật phẩm 70 kim cương. Ba lớp "X" và sáu huy hiệu pha từ nguyên liệu và bình sơn theo bảng (`checkCanPaint`), ví dụ City Camo cần 4 Curing Agent, 2 X-Solution, 6 Spray Gun và 2 bình màu.
+
 ## Tài khoản
 
 - **Cấp:** 130 cấp với huy hiệu và số EXP của bảng `Rank`. Từ cấp 25 lên 26 cần 45.139 EXP. EXP của mọi trận cộng vào đây. Trước bản này "LV.25" và thanh EXP là hình cố định.
@@ -208,6 +214,8 @@ Những điểm này không có trong mã hay trong tư liệu tìm được:
 - **Tài khoản:** cấp 25 và 22.177 EXP lúc đầu đọc từ ảnh chụp tài khoản. EXP mỗi trận tính theo công thức khớp từ các bảng kết quả trong video.
 - **Huy chương:** máy chủ trao, không tệp nào ghi lý do. Ở đây ba người đứng đầu đội nhận vàng, bạc và đồng sau mỗi trận.
 - **Tranh mech:** ảnh vuông gốc (`MechGeneration`) không có trong gói, nên nền trời, tuyết và nền xanh vẽ lại theo khung hình. Khung cắt của Odyssey, Titan, Troy và Mammoth, cùng thẻ của Troy và Mammoth, chưa có video để đo.
+- **Sơn có sẵn dùng hết một món cho mỗi lần sơn:** client đếm số món nhưng việc trừ nằm ở máy chủ. Lớp sơn đã mua ở các bản trước vẫn dùng mãi không mất.
+- **Mua nguyên liệu sơn:** bản gốc rơi từ rương trận và ghép ở cửa sổ "Combine Paint". Bản offline cho mua phần thiếu bằng EP theo giá của bảng, và bán cả năm lớp sơn mà cửa hàng gốc không bày.
 - **EMP và `MechFlag`:** cách trừ năng lượng của mìn bay, và các số Armor, Health, Buff của người mang tinh thể.
 - **Phản lực khi mang tinh thể:** bị khoá, chỉ có video làm bằng chứng.
 - **Tiếng nổ của tên lửa, mìn và mìn bay:** dùng tệp gốc cùng tên. Bảng không nói rõ, vì tiếng nằm trong hiệu ứng không có trong gói.

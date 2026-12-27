@@ -442,7 +442,7 @@ namespace MechFront
         }
 
         // MechPaintWindow.
-        private bool badges;
+        private bool badges,tinting;
         private int trial=-1,tint,strip;
         private static Texture2D PaintPicture(Armory.Coat row)=>
             Kit.Picture(row.texture.Length==0?"SprayIcon_0":row.kind==2?row.texture.Replace("Spray",""):row.icon);
@@ -453,7 +453,9 @@ namespace MechFront
             if(trial<0 || trial>=rows.Count){trial=worn;tint=Data.tone[Current];}
             strip=Mathf.Clamp(strip,0,Mathf.Max(0,rows.Count-6));
             var row=rows[trial];
-            bool owned=((badges?Data.ownedBadges:Data.ownedCoats)&(1<<trial))!=0;
+            bool wearing=Data.Wears(Current,badges,trial,tint);
+            var recipe=Data.Recipe(row,tint);
+            var (diamonds,points)=Data.Shortage(badges,trial,tint);
             Preview(s,-362);
             if(badges)game.TryFinish(Data.coat[Current],Data.tone[Current],trial);
             else game.TryFinish(trial,tint,Data.badge[Current]);
@@ -463,7 +465,7 @@ namespace MechFront
             void Tab(string text,string small,float x,bool second)
             {
                 bool lit=badges==second;
-                s.Put(lit?"BTN_Highlight":"BTN_Dark",x,248,208,62,()=>{badges=second;trial=-1;strip=0;Show(page);});
+                s.Put(lit?"BTN_Highlight":"BTN_Dark",x,248,208,62,()=>{badges=second;trial=-1;strip=0;tinting=false;Show(page);});
                 Color? ink=lit?Chosen:null;
                 var rim=lit?new Color(1,1,1,.502f):Faint;
                 s.Write(text,second?195.5f:5.3f,256.6f,180,28,ink,TextAnchor.MiddleCenter,true,null,rim);
@@ -474,31 +476,50 @@ namespace MechFront
             s.Put("BG_Paint",237,97,622,239);
             if(trial>0)s.Art(PaintPicture(row),-32,175,60,60);
             s.Write(row.name,13,187,380,18,null,TextAnchor.MiddleLeft);
-            if(trial!=worn)s.Write(owned?"Owned":"70 diamonds",13,161,380,17,owned?Lime:Honey,TextAnchor.MiddleLeft);
-            if(row.colors!=null && row.colors.Length>1)
+            if(!string.IsNullOrEmpty(row.note))s.Write(row.note,12,158,420,18,new Color(.949f,.878f,.596f),TextAnchor.MiddleLeft);
+            if(tinting)
             {
-                s.Write("Select Color",237,68,320,18);
+                // The colours cover the row of materials for as long as they are open.
                 for(int i=0;i<row.colors.Length;i++)
                 {
                     int pick=i;
                     ColorUtility.TryParseHtmlString(row.colors[i],out var color);
-                    float x=237+(i-(row.colors.Length-1)*.5f)*74;
-                    if(i==tint)s.Fill(Honey,x,18,62,54);
-                    s.Fill(color,x,18,54,46,()=>{tint=pick;Show(page);});
+                    float x=237+(i-(row.colors.Length-1)*.5f)*90;
+                    if(i==tint)s.Fill(Honey,x,90,62,62);
+                    s.Fill(color,x,90,54,54,()=>{tint=pick;tinting=false;armed=0;Go("");});
+                }
+                s.Put("BTN_YellowStripe",476,9,144,50,()=>{tinting=false;Show(page);});
+                s.Write("Cancel",476,4,120,24,Cocoa,TextAnchor.MiddleCenter,true);
+            }
+            else
+            {
+                // PaintItemList: the needed items share 622 units evenly.
+                bool free=Data.Keeps(badges,trial);
+                for(int i=0;!free && !row.stock && i<recipe.Count;i++)
+                {
+                    float x=246+(i+1)*622f/(recipe.Count+1)-311;
+                    var item=Arsenal.Item(recipe[i].id);
+                    int have=Data.Quantity(recipe[i].id);
+                    s.Art(Icon(item),x,63,208,88);
+                    s.Write(have+" / "+recipe[i].count,x,11,120,22,have>=recipe[i].count?null:new Color(1,.588f,.259f));
+                    s.Write(item.title,x,117,600f/(recipe.Count+1),recipe.Count>3?15:recipe.Count>2?18:22);
+                }
+                if(row.colors.Length>1)
+                {
+                    ColorUtility.TryParseHtmlString(row.colors[tint],out var color);
+                    s.Put("BTN_PVEDrop",465,188,121,47,()=>{tinting=true;Show(page);});
+                    s.Fill(color,426,188.6f,18,18);
+                    s.Write("Select Color",471.6f,189,64,14);
                 }
             }
             Gold(s,badges?"Confirm\nbadge":"Confirm\ncoating",440,-82,237,74,()=>{
-                if(!owned)
-                {
-                    if(Data.gems<70){Go("Not enough diamonds");return;}
-                    Data.gems-=70;
-                    if(badges)Data.ownedBadges|=1<<trial;else Data.ownedCoats|=1<<trial;
-                }
-                if(badges)Data.badge[Current]=trial;
-                else{Data.coat[Current]=trial;Data.tone[Current]=tint;}
-                Data.Save();
+                if(wearing)return;
+                // Without a server the missing items are bought on the spot.
+                if(diamonds>0 && !Confirmed(-5000-trial,"Spend "+diamonds+" diamonds? Click again"))return;
+                if(points>0 && !Confirmed(-6000-trial,"Missing items cost "+points.ToString("N0")+" EP. Click again"))return;
+                string refusal=Data.Finish(Current,badges,trial,tint);
                 game.RefreshPreview();
-                Go("");
+                Go(refusal.Length>0?refusal:trial==0?"":"Coating Successful! Appearance Changed!");
             },26,20,3.3f);
             Pin(s.Put("BG_Alpha40",0,-205,4000,120),0,0);
             for(int i=0;i<6 && strip+i<rows.Count;i++)
@@ -506,7 +527,13 @@ namespace MechFront
                 int index=strip+i;
                 float x=-420+i*170;
                 if(index==trial)s.Put("BG_minimapHighlight",x,-205,173,135);
-                s.Art(PaintPicture(rows[index]),x,-205,100,100,()=>{trial=index;tint=0;Show(page);});
+                s.Art(PaintPicture(rows[index]),x,-205,100,100,()=>{trial=index;tint=0;tinting=false;Go("");});
+                // Finishes that are items show how many are left.
+                if(rows[index].stock && !Data.Keeps(badges,index))
+                {
+                    s.Put("BG_Paints",x+29,-242,42,22);
+                    s.Write(Data.Quantity(rows[index].id).ToString(),x+29,-240,44,18,new Color(.07f,.07f,.07f));
+                }
                 if(index==worn)s.Put("Icon_Using",x,-205,100,26);
             }
             if(strip>0)s.Put("Icon_Arrow2",-569,-205,46,68,()=>{strip--;Show(page);}).rectTransform.localScale=new Vector3(-1,1,1);

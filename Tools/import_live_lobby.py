@@ -14,7 +14,7 @@ WINDOWS = """MechHomeWindow MechFooter MechaShop ChatBrief MechRepairWindow Mech
     MechMatchHallWindow MechPaintWindow MechSelect MechMake MechPVPReward MechPVPRewardItem MechPVPToolbarItem MechSuiteListItem
     MechFightListItem MechSelectItem MechRepairItem GarageMechItem GarageEquipItem GarageItemItem MechCoreItem
     MechGaragePaintsItem StoreItemListItem MechHelpTexDlg MechRepairMyself MechChipItem MechReward MechPlayerListItem
-    RewardMechItem MechGetEquip MechChipWindow""".split()
+    RewardMechItem MechGetEquip MechChipWindow MechExpFillDlg ExpBagItem MechPaintsItem""".split()
 EXTRA = """StoreOrangeTop StoreGreenTop StorePurpleTop StoreBlueTop StoreGrayTop StoreGreyTop StoreWhiteTop StoreRedTop
     StoreYellowTop BTN_Mech2 BTN_Highlight Highlight_Mapset Icon_PartsRankC Icon_PartsRankB Icon_PartsRankA Icon_PartsRankS
     BTN_TabDark BTN_Unfold BTN_ShopTab2 BTN_tab BTN_Tab2 BTN_Tab2_Selected Icon_Victory Icon_Defeat GameDraw
@@ -23,7 +23,7 @@ EXTRA = """StoreOrangeTop StoreGreenTop StorePurpleTop StoreBlueTop StoreGrayTop
     Icon_Wifi_green Icon_exp Icon_whitegem BG_UGCListItem Icon_Mvp Icon_ACE BG_Gradient
     RoundWin RoundLose RoundDraw GameWin GameLose
     Bar_TopLeft Bar_TopRight BG_Exp BG_ExpFore Icon_VIP_0 Icon_Bluegem BTN_Recharge Btn_Singal_Bg
-    Icon_1 Icon_2 Icon_3 Icon_4""".split()
+    Icon_1 Icon_2 Icon_3 Icon_4 BTN_PVEDrop""".split()
 RAID = PROJECT / 'Assets/Resources/Combat760/UI/Raid'
 RAID_WINDOWS = 'PVEShop PVEMechItem PVEGoodsItem NewPvEReward DragonPVEDlg PVEPlayerListItem'.split()
 RAID_EXTRA = """GoldCardTop GoldCardBottom RedCardTop RedCardBottom ALight SLight SSLight gradeB gradeA gradeS gradeSS

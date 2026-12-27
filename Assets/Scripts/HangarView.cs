@@ -82,7 +82,8 @@ namespace MechFront
             {
                 case Page.Home:Show(Page.Exit);break;
                 case Page.Inspect:
-                    if(inspectPanel>=0 || showAttributes)
+                    if(cardPick){cardPick=false;Show(page);}
+                    else if(inspectPanel>=0 || showAttributes)
                     {
                         inspectPanel=-1;
                         showAttributes=false;
@@ -362,7 +363,13 @@ namespace MechFront
             rosterReturn=from;
             Show(Page.Roster);
         }
-        private void RosterWindow(Sheet s)
+        private void RosterWindow(Sheet s)=>PickWindow(s,Current,id=>{
+            if(Data.Wrecked(id) && rosterReturn==Page.Hall){Go("Repair this mech before the battle");return;}
+            if(rosterReturn==Page.Hall && game.ActiveMode==Mode.Dragon)game.ChooseRaidChassis(id);
+            else game.ChooseChassis(id);
+            Show(rosterReturn);
+        });
+        private void PickWindow(Sheet s,int marked,Action<int> pick)
         {
             Dialog(s,"Select Mech",1072,662);
             var list=s.Scroll(-5,-28,1000,520,3*173,Vector2.zero);
@@ -370,12 +377,7 @@ namespace MechFront
             {
                 int id=i;
                 var cell=list.At(-335+333*(i%3),144-173*(i/3));
-                SuitCard(cell,id,()=>{
-                    if(Data.Wrecked(id) && rosterReturn==Page.Hall){Go("Repair this mech before the battle");return;}
-                    if(rosterReturn==Page.Hall && game.ActiveMode==Mode.Dragon)game.ChooseRaidChassis(id);
-                    else game.ChooseChassis(id);
-                    Show(rosterReturn);
-                },true,id==Current);
+                SuitCard(cell,id,()=>pick(id),true,id==marked);
             }
             s.Write(message,0,-300,700,20,Honey);
         }

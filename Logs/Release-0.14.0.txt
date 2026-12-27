@@ -22,12 +22,26 @@ MỚI TRONG DRAGON STRIKE
 - Thẻ thưởng, hạng B đến SS, bảng kết quả và kỷ lục.
 - Bỏ hai "trạm sửa chữa" tự chế của các bản trước.
 
+MỚI Ở CĂN CỨ VÀ GIAO DIỆN
+- Icon riêng cho game, làm từ ảnh Autobot.jpg.
+- Thẻ chọn mech, hàng đồng đội, lúc đếm ngược và bảng điểm dùng tranh gốc của mech. Mech đời 2 có nền xanh
+  lá, mech đời 1 có nền núi tuyết.
+- Màu, viền, bóng và chuyển màu của chữ vẽ theo đúng shader gốc. Các bản trước tối hơn nhiều.
+- Cửa sổ thẻ EXP gốc: chọn số thẻ, xem trước cấp, đổi mech, giữ nút để tăng nhanh.
+- Sơn theo bảng gốc: ba lớp sơn và hai huy hiệu cộng chỉ số, sơn có sẵn dùng hết một món mỗi lần,
+  loại còn lại pha từ nguyên liệu. Lớp sơn đã mua ở bản trước vẫn dùng mãi.
+- Tài khoản có cấp thật: 130 cấp với huy hiệu gốc, EXP của mỗi trận, và cửa sổ lên cấp.
+- Máy chơi cùng mang tên, ảnh và cấp của bảng gốc.
+- Bảng kết quả liệt kê cả đội hình với EXP của trận. Dragon Strike có bảng điểm riêng khi tạm dừng.
+- Bảng khi bị hạ có huy chương. Cửa sổ tạm dừng đủ công tắc và nút như bản gốc, có "Lens Shift" để làm
+  mượt góc nhìn.
+
 KIỂM TRA
-- Verification-0.14.0.txt: 254 mục đạt, không mục nào hỏng, không lỗi trong bảng điều khiển.
+- Verification-0.14.0.txt: 274 mục đạt, không mục nào hỏng, không lỗi trong bảng điều khiển.
 - 11 trận máy trọn vẹn trên mọi bản đồ, không trận nào kẹt.
 - Bản build thử tự chơi mọi menu, sáu trận và trọn nhiệm vụ rồng theo thời gian thực trong cửa sổ
-  1600 x 900: 200 đến 239 khung hình mỗi giây, tải trận 0,1 đến 0,3 giây, không lỗi.
-- Bản phát hành mở được, nạp đúng hồ sơ chơi cũ và thoát sạch, nhật ký không có lỗi.
+  1600 x 900: 231 đến 239 khung hình một giây, không lỗi.
+- Bản phát hành mở được trang chủ với hồ sơ chơi hiện có, tiến độ giữ nguyên. Icon đúng ở mọi cỡ từ 16 đến 256.
 
 CÒN KHÁC BẢN GỐC
 - Xem mục "Còn phỏng đoán" trong Mechanics-0.14.0.md và "Still different" trong README.md.
