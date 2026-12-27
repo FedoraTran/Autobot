@@ -1,0 +1,1577 @@
+{
+ "artifacts": {
+  "Audio/120cannon_take.wav": "1b8a82c30c15ea5edc3118c996ccfe68fc9074b8bca789feb4dff8a31931b5ca",
+  "Audio/23mm_take.wav": "88335e2fbdcbba3cbfdea04a31c3d50ca3b52ec804475b1f5023ec5b671acba1",
+  "Audio/37mm_take.wav": "af4c582196a397d9fd125b832c37c271ebbf5f72ff74d301c89a42ed97ed5e84",
+  "Audio/3gatlin_take.wav": "f5de0d71eea4776b336417471f14763f2fc173947d31bad59a6ec4be02378c98",
+  "Audio/6gatlin_take.wav": "bc6b36df8f3f693398b263ccae0f5b6552cd8fc787c46198cf5a86d41e7243aa",
+  "Audio/cannon_take.wav": "4db1290bb73b30ac143de84d42fbc966ede49d9da7566096234b99776c17485a",
+  "Audio/doublerifle_take.wav": "a510096eb50a9d2cfb3080add72efd7b4b9f56f398e432d4aa67ab6b286a969c",
+  "Audio/howitzer_take.wav": "b3321e6799d22de8680024a4aae7bc191ceecf889ccf21a5b7f9396e21a75fd6",
+  "Audio/mech_turn.wav": "d69793d78525aa4ba0360d9f3ea6bc5c761174db01bac4cdac2e3c1c0ee51b5a",
+  "Audio/rifle_take.wav": "6fc96ee7e2e805a55d021b7bc1c2688379fe6de07f5138a94c28d00cb367d905",
+  "Audio/shotgun_take.wav": "453395df17d55de327366b414e7ca3107787fcc694f5ecfe4a36993ed59a3628",
+  "Audio/titan_fall.wav": "351ce7d2b1289872f2f2d2ef4a2ace54b3b052735b962923a5b7de32471791f2",
+  "Profile.json": "d6fab7a5f474228d7e100faae3fd66f51eeb8dd5a1f72c4b796819303e925f65",
+  "RW_4RPG_A01.bytes": "6be7509af8dc0ba5dcd439fe32d5b1ff4549f13ac392158cc857dddfab109329",
+  "RW_4RPG_A010.png": "d77e3efd1d5c616a19d4ca52bb1cff70359e5427bac3fba2fab0c9b7b671c32e",
+  "RW_6Gatlin_A04.bytes": "aed67ca91b4540d8add1e6e48423ab22f51088206b9950ecdfc4451c37db9293",
+  "RW_6Gatlin_A040.png": "272c8de5f7e8c50d9d79916529879339c8b052ed060e4aafbcff03dcc3bd03c1",
+  "RW_6Gatlin_A041.png": "2ab4c28f8b0031bfe11f73753812a738d00f03f4561121412f056dc45da1684c",
+  "RW_Mine_A01.bytes": "0f7967f08e4e33a8cb921171da3d3bc43d79591bd5510694eb9e12a913a75438",
+  "T_JiJiaGlass004_cx.png": "0c6ded006add4c633bad9ba8b79ef28a2b34cbe6f6eaed20f0b29ce41fffe7a5",
+  "T_Trail034_cx.png": "648bb3e34115232ddbe4e3a6fa499ca87bc9f47b7148bb1f398dc578bae22ce8",
+  "paodan_huojiandan.bytes": "835b165de40251eeaaf58366e5a21fff4a713f90866ddafeb8512f033f8c20e4",
+  "paodan_jianong.bytes": "835b165de40251eeaaf58366e5a21fff4a713f90866ddafeb8512f033f8c20e4",
+  "paodan_jipao.bytes": "4617a6b8d36b2f325560adfda4a408038b423c6d669787a37acd5a262fa09206"
+ },
+ "build": 760,
+ "bundles": {
+  "configsde": {
+   "bytes": 2836987,
+   "crc": 1414183431,
+   "sha256": "e072397992327739a69d07d923a7b173882f57e63b37f940d6248415bb2680aa",
+   "source": "20261213T063144060151Z"
+  },
+  "configsde2": {
+   "bytes": 2661619,
+   "crc": 827384709,
+   "sha256": "c3a6259525d4fa4dc64f694a404899d12b3c80544a7e76048575063f368c4afa",
+   "source": "20261213T063144060151Z"
+  },
+  "configsde3": {
+   "bytes": 5275018,
+   "crc": 98971038,
+   "sha256": "3427020c14dc690f1f10556b7c828967b22e2d8401090946d95b95cfc657be2d",
+   "source": "20261213T063144060151Z"
+  },
+  "dynamic/p_jijiaglass02": {
+   "bytes": 11485,
+   "crc": 1711241378,
+   "sha256": "0c273791fbd05f65ae068837cf2001bf609eb3433d7ebc8cf69de1988afc2506",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "dynamic/p_jijiatail": {
+   "bytes": 24376,
+   "crc": 3191195419,
+   "sha256": "92527b65a1ebc39846b5ce3d8d8869b53f0d814277de8fafd2e7c53f4310e383",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "initui": {
+   "bytes": 2941056,
+   "crc": 639552304,
+   "sha256": "14eff1717a16a67c25e2bbf5fc19f7dc2618927cc5104687612e056012dde726",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "model/gun/paodan_huojiandan": {
+   "bytes": 13411,
+   "crc": 675270157,
+   "sha256": "406f1b8d19e137b161aabbc67312a95959a933a783c19df4551dfeafff0d9ec8",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "model/gun/paodan_jianong": {
+   "bytes": 13290,
+   "crc": 1130406784,
+   "sha256": "e2cd1c622c8f09b6bc526e3bdf7548e5859df246595c0018fb743f8fa681d1ba",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "model/gun/paodan_jipao": {
+   "bytes": 10921,
+   "crc": 184575647,
+   "sha256": "d3a9d9f09a4487938a7de57d59f20031dee02f98988b3dbe57f912b70010af1f",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "model/gun/pve_mine_a01": {
+   "bytes": 227408,
+   "crc": 801307090,
+   "sha256": "a52a9381b155ce70f5e130867fa142785bedde04629e9984e3c0f2ab8713de57",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "model/gun/rw_floating_a01": {
+   "bytes": 14464,
+   "crc": 159597099,
+   "sha256": "9e218f23f0bd8ffa39d5f02bf890e2ddc825e30b535c71b967ba63a04a526da5",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "model/gun/rw_floating_a02": {
+   "bytes": 16141,
+   "crc": 2332699005,
+   "sha256": "9b814e051b3f332b9e4ab103037c92201aee876407d85e5502ff66e6ba72b490",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "preload/fightpreload": {
+   "bytes": 13199538,
+   "crc": 1905714110,
+   "sha256": "ef273174ea3627b2b76d2b56ac100164150d1ded16045000c4d9409a8e1439ed",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "scene/pve_mechkill_dragon": {
+   "bytes": 8361453,
+   "crc": 2278727098,
+   "sha256": "3816ad02a6e7f5461c30b32292837bde301c16713c954305975f152cdde278af",
+   "source": "20261213T063144060151Z"
+  },
+  "sound/challenge/titan_fall": {
+   "bytes": 48666,
+   "crc": 2398567997,
+   "sha256": "480aab38858c0e8433599ae7ecf83c29000b560f3ea8527f82276e0288ec004a",
+   "source": "20261213T063144060151Z"
+  },
+  "sound/mech/mech_turn": {
+   "bytes": 6082,
+   "crc": 1902375799,
+   "sha256": "6fdc8b57df707474e6695b066f8e95ac1fcfc0afa7f0a8d300b2a32b6a97bce1",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/assaultrifle/doublerifle_take": {
+   "bytes": 16664,
+   "crc": 4187165879,
+   "sha256": "bb3f565331a3a45cad90010d48590fe9740f7c8028264c55ce1df53c6ed3c5d5",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/assaultrifle/rifle_take": {
+   "bytes": 21004,
+   "crc": 672653007,
+   "sha256": "14a56717825a975d88931f4773f971b370fa5667221cb4f259dc5d8f5bbbf9fe",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/autocannon/23mm_take": {
+   "bytes": 21889,
+   "crc": 2609903944,
+   "sha256": "9ee8b93396667eff495830b5ade00862e1465ac9ae5f55fcb3ab4e12727ea790",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/autocannon/37mm_take": {
+   "bytes": 23297,
+   "crc": 3543831375,
+   "sha256": "be93ed9a1988c60d994a9b9b1e05958102cf6e6b04de19b3f2cd17f8933973eb",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/cannon/120cannon_take": {
+   "bytes": 17366,
+   "crc": 2015857508,
+   "sha256": "909aeca0c7e0164da534456b4708e42f8f1e29d54f9f36d2f8a4e431ec299005",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/cannon/cannon_take": {
+   "bytes": 20958,
+   "crc": 2618956029,
+   "sha256": "cc6bb6932f9201f1d0a175dc34cbeb3d778535f86addde84bdd1ad7635e5d962",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/gatlin/3gatlin_take": {
+   "bytes": 23848,
+   "crc": 2215787416,
+   "sha256": "793f3bbba1774bbb6a4a3c0b6ab07973b12fefd963679089d061b63230ce31e7",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/gatlin/6gatlin_take": {
+   "bytes": 18645,
+   "crc": 3581262599,
+   "sha256": "ead41e3557f3c902676ea87116ece0b8be1f01870334558871706dc43923b856",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/howitzer/howitzer_take": {
+   "bytes": 16695,
+   "crc": 3486111131,
+   "sha256": "c54f61713dfe4e324ba23b5406ed0c63ad189e6637e2f14fec81b66758d476da",
+   "source": "split_assetpackqzdny.apk"
+  },
+  "sound/weapon/mech/shotgun/shotgun_take": {
+   "bytes": 19340,
+   "crc": 4283439399,
+   "sha256": "5f1357d77804746a8be76f920c58c58672c309e58395623a0f1a1a324c9b63e1",
+   "source": "split_assetpackqzdny.apk"
+  }
+ },
+ "configs": "20261213T063144060151Z",
+ "excludedCache": [
+  "initui",
+  "preload/fightpreload"
+ ],
+ "mechs": [
+  {
+   "cabinId": 10,
+   "mech": 10001,
+   "model": "Cabin_LightSpy",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy": "missing",
+     "model/cabin/cabin_lightspy_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_akstyle_a01": "missing",
+     "model/gun/rw_akstyle_a01_tex_0": "missing",
+     "model/gun/rw_dakstyle_a01": "missing",
+     "model/gun/rw_dakstyle_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_akstyle_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_akstyle_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 11,
+   "mech": 10002,
+   "model": "Cabin_LightSpy",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy": "missing",
+     "model/cabin/cabin_lightspy_tex_2": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_akstyle_a01": "missing",
+     "model/gun/rw_akstyle_a01_tex_0": "missing",
+     "model/gun/rw_dakstyle_a01": "missing",
+     "model/gun/rw_dakstyle_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_akstyle_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_akstyle_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 50,
+   "mech": 10003,
+   "model": "Cabin_LightSpy02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy02": "missing",
+     "model/cabin/cabin_lightspy02_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_dakstyle_a01": "missing",
+     "model/gun/rw_dakstyle_a01_tex_0": "missing",
+     "model/gun/rw_shotgun_a01": "missing",
+     "model/gun/rw_shotgun_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_shotgun_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_shotgun_a01_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 51,
+   "mech": 10004,
+   "model": "Cabin_LightSpy02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy02": "missing",
+     "model/cabin/cabin_lightspy02_tex_2": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_dakstyle_a01": "missing",
+     "model/gun/rw_dakstyle_a01_tex_0": "missing",
+     "model/gun/rw_shotgun_a01": "missing",
+     "model/gun/rw_shotgun_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dakstyle_a01_lightspy_fps": "missing",
+     "model/gunfps/rw_shotgun_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_shotgun_a01_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 40,
+   "mech": 11001,
+   "model": "Cabin_MainBattle02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle02": "missing",
+     "model/cabin/cabin_mainbattle02_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmulb": "missing",
+     "dynamic/p_jijiazcdamagelb": "missing",
+     "dynamic/p_jijiazuochanglb": "missing",
+     "dynamic/p_jijiazuochanglb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_4rpg_l_a01": "missing",
+     "model/gun/rw_4rpg_l_a01_tex_0": "missing",
+     "model/gunfps/rw_4rpg_l_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_4rpg_l_a01_mainbattle_fps": "missing"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 41,
+   "mech": 11002,
+   "model": "Cabin_MainBattle02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle02": "missing",
+     "model/cabin/cabin_mainbattle02_tex_2": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmulb": "missing",
+     "dynamic/p_jijiazcdamagelb": "missing",
+     "dynamic/p_jijiazuochanglb": "missing",
+     "dynamic/p_jijiazuochanglb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_5rpg_l_a01": "missing",
+     "model/gun/rw_5rpg_l_a01_tex_0": "missing",
+     "model/gunfps/rw_5rpg_l_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_5rpg_l_a01_mainbattle_fps": "missing"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 20,
+   "mech": 11101,
+   "model": "Cabin_MainBattle",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle": "missing",
+     "model/cabin/cabin_mainbattle_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_4rpg_l_a01": "missing",
+     "model/gun/rw_4rpg_l_a01_tex_0": "missing",
+     "model/gunfps/rw_4rpg_l_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_4rpg_l_a01_mainbattle_fps": "missing"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 21,
+   "mech": 11102,
+   "model": "Cabin_MainBattle",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle": "missing",
+     "model/cabin/cabin_mainbattle_tex_2": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_5rpg_l_a01": "missing",
+     "model/gun/rw_5rpg_l_a01_tex_0": "missing",
+     "model/gunfps/rw_5rpg_l_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_5rpg_l_a01_mainbattle_fps": "missing"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 60,
+   "mech": 11103,
+   "model": "Cabin_MainBattle03",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle03": "missing",
+     "model/cabin/cabin_mainbattle03_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_mine_a01": "missing",
+     "model/gun/rw_mine_a01_tex_0": "missing",
+     "model/gunfps/rw_mine_a01_fex_0": "unlisted",
+     "model/gunfps/rw_mine_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_howitzer_a01": "missing",
+     "model/gun/rw_howitzer_a01_tex_0": "missing",
+     "model/gun/rw_shotgun_a01": "missing",
+     "model/gun/rw_shotgun_a01_tex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_howitzer_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_howitzer_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_shotgun_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_shotgun_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 61,
+   "mech": 11104,
+   "model": "Cabin_MainBattle03",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle03": "missing",
+     "model/cabin/cabin_mainbattle03_tex_2": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_mine_a01": "missing",
+     "model/gun/rw_mine_a01_tex_0": "missing",
+     "model/gunfps/rw_mine_a01_fex_0": "unlisted",
+     "model/gunfps/rw_mine_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_howitzer_a01": "missing",
+     "model/gun/rw_howitzer_a01_tex_0": "missing",
+     "model/gun/rw_shotgun_a01": "missing",
+     "model/gun/rw_shotgun_a01_tex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_howitzer_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_howitzer_a01_mainbattle_fps": "missing",
+     "model/gunfps/rw_shotgun_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_shotgun_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 30,
+   "mech": 12001,
+   "model": "Cabin_HeavyShock",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock": "missing",
+     "model/cabin/cabin_heavyshock_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_shield_a01": "unlisted",
+     "model/gun/rw_shield_a01_tex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao90_a01": "missing",
+     "model/gun/rw_jianongpao90_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 31,
+   "mech": 12002,
+   "model": "Cabin_HeavyShock",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock": "missing",
+     "model/cabin/cabin_heavyshock_tex_2": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_shield_a01": "unlisted",
+     "model/gun/rw_shield_a01_tex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_6gatlin_a01": "missing",
+     "model/gun/rw_6gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao90_a01": "missing",
+     "model/gun/rw_jianongpao90_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_6gatlin_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 70,
+   "mech": 12003,
+   "model": "Cabin_HeavyShock02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock02": "missing",
+     "model/cabin/cabin_heavyshock02_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao120_a01": "missing",
+     "model/gun/rw_jianongpao120_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao90_a01": "missing",
+     "model/gun/rw_jianongpao90_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 71,
+   "mech": 12004,
+   "model": "Cabin_HeavyShock02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock02": "missing",
+     "model/cabin/cabin_heavyshock02_tex_2": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a01": "missing",
+     "model/gun/rw_3gatlin_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao120_a01": "missing",
+     "model/gun/rw_jianongpao120_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao90_a01": "missing",
+     "model/gun/rw_jianongpao90_a01_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 80,
+   "mech": 12005,
+   "model": "Cabin_MainBattle02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle02": "missing",
+     "model/cabin/cabin_mainbattle02_tex_3": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmulb": "missing",
+     "dynamic/p_jijiazcdamagelb": "missing",
+     "dynamic/p_jijiazuochanglb": "missing",
+     "dynamic/p_jijiazuochanglb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_shield_a01": "unlisted",
+     "model/gun/rw_shield_a01_tex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao120_a01": "missing",
+     "model/gun/rw_jianongpao120_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao90_a01": "missing",
+     "model/gun/rw_jianongpao90_a01_tex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 81,
+   "mech": 12006,
+   "model": "Cabin_MainBattle02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle02": "missing",
+     "model/cabin/cabin_mainbattle02_tex_4": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmulb": "missing",
+     "dynamic/p_jijiazcdamagelb": "missing",
+     "dynamic/p_jijiazuochanglb": "missing",
+     "dynamic/p_jijiazuochanglb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_shield_a01": "unlisted",
+     "model/gun/rw_shield_a01_tex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gun/rw_cannon37_a01": "missing",
+     "model/gun/rw_cannon37_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao120_a01": "missing",
+     "model/gun/rw_jianongpao120_a01_tex_0": "missing",
+     "model/gun/rw_jianongpao90_a01": "missing",
+     "model/gun/rw_jianongpao90_a01_tex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon37_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fps": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 10,
+   "mech": 110001,
+   "model": "Cabin_LightSpy",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy": "missing",
+     "model/cabin/cabin_lightspy_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_akstyle_a01": "missing",
+     "model/gun/rw_akstyle_a01_tex_0": "missing",
+     "model/gunfps/rw_akstyle_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_akstyle_a01_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 50,
+   "mech": 110002,
+   "model": "Cabin_LightSpy02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy02": "missing",
+     "model/cabin/cabin_lightspy02_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_lightspy_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_shotgun_a01": "missing",
+     "model/gun/rw_shotgun_a01_tex_0": "missing",
+     "model/gunfps/rw_shotgun_a01_lightspy_fex_0": "missing",
+     "model/gunfps/rw_shotgun_a01_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 20,
+   "mech": 111101,
+   "model": "Cabin_MainBattle",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle": "missing",
+     "model/cabin/cabin_mainbattle_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_4rpg_l_a01": "missing",
+     "model/gun/rw_4rpg_l_a01_tex_0": "missing",
+     "model/gunfps/rw_4rpg_l_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_4rpg_l_a01_mainbattle_fps": "missing"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 60,
+   "mech": 111102,
+   "model": "Cabin_MainBattle03",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle03": "missing",
+     "model/cabin/cabin_mainbattle03_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_mainbattle_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_mine_a01": "missing",
+     "model/gun/rw_mine_a01_tex_0": "missing",
+     "model/gunfps/rw_mine_a01_fex_0": "unlisted",
+     "model/gunfps/rw_mine_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_howitzer_a01": "missing",
+     "model/gun/rw_howitzer_a01_tex_0": "missing",
+     "model/gunfps/rw_howitzer_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_howitzer_a01_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 30,
+   "mech": 112001,
+   "model": "Cabin_HeavyShock",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock": "missing",
+     "model/cabin/cabin_heavyshock_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_shield_a01": "unlisted",
+     "model/gun/rw_shield_a01_tex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_jianongpao90_a01": "missing",
+     "model/gun/rw_jianongpao90_a01_tex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao90_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 70,
+   "mech": 112002,
+   "model": "Cabin_HeavyShock02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock02": "missing",
+     "model/cabin/cabin_heavyshock02_tex_1": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_jianongpao120_a01": "missing",
+     "model/gun/rw_jianongpao120_a01_tex_0": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_jianongpao120_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 80,
+   "mech": 112003,
+   "model": "Cabin_MainBattle02",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle02": "missing",
+     "model/cabin/cabin_mainbattle02_tex_3": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmulb": "missing",
+     "dynamic/p_jijiazcdamagelb": "missing",
+     "dynamic/p_jijiazuochanglb": "missing",
+     "dynamic/p_jijiazuochanglb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {
+     "model/gun/rw_dao01_a01": "missing",
+     "model/gun/rw_dao01_a01_tex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_dao01_a01_heavyshock_fps": "missing"
+    },
+    "unlockSkill": {
+     "model/gun/rw_shield_a01": "unlisted",
+     "model/gun/rw_shield_a01_tex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fex_0": "unlisted",
+     "model/gunfps/rw_shield_a01_fps": "unlisted"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_cannon23_a01": "missing",
+     "model/gun/rw_cannon23_a01_tex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_cannon23_a01_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 101,
+   "mech": 210001,
+   "model": "Cabin_LightSpy",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy": "missing",
+     "model/cabin/cabin_lightspy_tex_7": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {},
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_akstyle_a04": "missing",
+     "model/gun/rw_akstyle_a04_tex_0": "missing",
+     "model/gunfps/rw_akstyle_a04_lightspy_fex_0": "missing",
+     "model/gunfps/rw_akstyle_a04_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 101,
+   "mech": 210002,
+   "model": "Cabin_LightSpy",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_lightspy": "missing",
+     "model/cabin/cabin_lightspy_tex_7": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiapingmuls": "missing",
+     "dynamic/p_jijiazcdamagels": "missing",
+     "dynamic/p_jijiazuochangls": "missing",
+     "dynamic/p_jijiazuochangls01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {},
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_dakstyle_a04": "missing",
+     "model/gun/rw_dakstyle_a04_tex_0": "missing",
+     "model/gunfps/rw_dakstyle_a04_lightspy_fex_0": "missing",
+     "model/gunfps/rw_dakstyle_a04_lightspy_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 102,
+   "mech": 211101,
+   "model": "Cabin_MainBattle",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle": "missing",
+     "model/cabin/cabin_mainbattle_tex_7": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {},
+    "unlockSkill": {
+     "model/gun/rw_6rpg_l_a01": "missing",
+     "model/gun/rw_6rpg_l_a01_tex_0": "missing",
+     "model/gunfps/rw_6rpg_l_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6rpg_l_a01_mainbattle_fps": "missing"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a04": "missing",
+     "model/gun/rw_3gatlin_a04_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a04_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a04_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 102,
+   "mech": 211102,
+   "model": "Cabin_MainBattle",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_mainbattle": "missing",
+     "model/cabin/cabin_mainbattle_tex_7": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiadamagejichang01": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmu": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazuochang": "missing",
+     "dynamic/p_jijiazuochang01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {},
+    "unlockSkill": {
+     "model/gun/rw_6rpg_l_a01": "missing",
+     "model/gun/rw_6rpg_l_a01_tex_0": "missing",
+     "model/gunfps/rw_6rpg_l_a01_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6rpg_l_a01_mainbattle_fps": "missing"
+    },
+    "unlockWeapon": {
+     "model/gun/rw_6gatlin_a04": "missing",
+     "model/gun/rw_6gatlin_a04_tex_0": "missing",
+     "model/gunfps/rw_6gatlin_a04_mainbattle_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a04_mainbattle_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 103,
+   "mech": 212001,
+   "model": "Cabin_HeavyShock",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock": "missing",
+     "model/cabin/cabin_heavyshock_tex_7": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {},
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_3gatlin_a04": "missing",
+     "model/gun/rw_3gatlin_a04_tex_0": "missing",
+     "model/gunfps/rw_3gatlin_a04_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_3gatlin_a04_heavyshock_fps": "missing"
+    }
+   }
+  },
+  {
+   "cabinId": 103,
+   "mech": 212002,
+   "model": "Cabin_HeavyShock",
+   "references": {
+    "cabin": {
+     "model/cabin/cabin_heavyshock": "missing",
+     "model/cabin/cabin_heavyshock_tex_7": "missing"
+    },
+    "effects": {
+     "dynamic/p_jijiadamagejichang": "missing",
+     "dynamic/p_jijiafukong": "missing",
+     "dynamic/p_jijiahjsuilie": "missing",
+     "dynamic/p_jijiahuihj": "missing",
+     "dynamic/p_jijiahuinl": "missing",
+     "dynamic/p_jijiahuixue": "missing",
+     "dynamic/p_jijiahujiapingmuhit": "missing",
+     "dynamic/p_jijiapingmtb": "missing",
+     "dynamic/p_jijiapingmuhit": "missing",
+     "dynamic/p_jijiazcdamagetb": "missing",
+     "dynamic/p_jijiazuochangtb": "missing",
+     "dynamic/p_jijiazuochangtb01": "missing",
+     "dynamic/p_jjshieldhit": "missing"
+    },
+    "unlockMelee": {},
+    "unlockSkill": {},
+    "unlockWeapon": {
+     "model/gun/rw_6gatlin_a04": "missing",
+     "model/gun/rw_6gatlin_a04_tex_0": "missing",
+     "model/gunfps/rw_6gatlin_a04_heavyshock_fex_0": "missing",
+     "model/gunfps/rw_6gatlin_a04_heavyshock_fps": "missing"
+    }
+   }
+  }
+ ],
+ "source": "split_assetpackqzdny.apk",
+ "version": "4.9.18"
+}

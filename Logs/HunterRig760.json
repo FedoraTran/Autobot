@@ -1,0 +1,18 @@
+{
+  "body": "RW_MainBattle002",
+  "vertices": 5256,
+  "triangles": 5847,
+  "bones": 26,
+  "joints": 33,
+  "texture": "RW_MainBattle002_D",
+  "sha256": "4667ba5e2375ff59ea519b3aef940e47965b6130a918cc2d680910f91084e72c",
+  "textureSha256": "a4d3d0177cc17dc9eb95def0183f3f64e4f3796b07fc52a0c881460001c28e6b",
+  "sources": {
+    "model/tpsrole/rw_mainbattle002": {
+      "source": "20261213T063144060151Z",
+      "sha256": "927e9eddab506f356c1ba53ebbf6895e8d288b9f546ba75791fb9a53fa84d506",
+      "crc": 956831313,
+      "bytes": 681466
+    }
+  }
+}

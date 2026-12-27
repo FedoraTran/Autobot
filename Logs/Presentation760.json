@@ -1,0 +1,331 @@
+{
+  "sprites": [
+    "BG_shop",
+    "BTN_BlueStripe",
+    "BTN_YellowStripe",
+    "BTN_ShopTab",
+    "BTN_ShopTab2",
+    "Icon_Bluegem",
+    "Icon_gold",
+    "BG_MechGradient",
+    "BG_MechHall",
+    "BG_MechTeamMates",
+    "BG_MechaInfo",
+    "BTN_McShop1",
+    "BTN_McShop2",
+    "BTN_Mecha",
+    "BTN_Mecha1",
+    "BTN_Mecha4",
+    "BTN_EquipNormal",
+    "BTN_EquipSelected",
+    "BTN_MechToolbar",
+    "BTN_MechToolbar1",
+    "Icon_MechRepair"
+  ],
+  "gradedItems": 72,
+  "images": {
+    "ui/images/icon/mecha/btn_fight": {
+      "size": [
+        534,
+        128
+      ],
+      "sha256": "a4051e06d279a97281fc92d82e2a558b647ce5757e2e7e85904757a460c6d82e"
+    },
+    "ui/images/icon/mecha/btn_garage": {
+      "size": [
+        214,
+        186
+      ],
+      "sha256": "c61a6b04a29dae2d9e906faff7ba645ac1a362be78087c1ac0cac45ecec3964a"
+    },
+    "ui/images/icon/mecha/btn_pandect": {
+      "size": [
+        214,
+        186
+      ],
+      "sha256": "89f970595752f7d1d686636309d2aeeb651787f51e07c67f77e5bf0b43da2cea"
+    },
+    "ui/images/icon/mecha/btn_repair": {
+      "size": [
+        214,
+        186
+      ],
+      "sha256": "caaa6cadea6de4bdf52ce43cc29c9b29947e4efb492165d8830caf4d67e0b8f4"
+    },
+    "ui/images/icon/mecha/btn_spraypaint": {
+      "size": [
+        214,
+        186
+      ],
+      "sha256": "f509a180294e343db4e955c324dc00533cc727f561a8306d17486dab09195948"
+    },
+    "ui/images/icon/mecha/btn_suite": {
+      "size": [
+        214,
+        186
+      ],
+      "sha256": "80b2a063c75eacd8912f7a3364708883daef820424f70904b5419fb95b827efb"
+    },
+    "ui/images/icon/mecha/bg_mechhall": {
+      "size": [
+        738,
+        94
+      ],
+      "sha256": "9971cef20999a0a16b27c94f5f82abb77b064f56948287465a29a2c0dbdd2749"
+    },
+    "ui/images/icon/mecha/icon_mechpvebg": {
+      "size": [
+        832,
+        423
+      ],
+      "sha256": "421cd88d47acda0229e13773764ebdfc206674a569b630de5be4068e3e76c2ab"
+    },
+    "ui/images/icon/mecha/icon_readyline": {
+      "size": [
+        310,
+        32
+      ],
+      "sha256": "824ae31791a9df23cf311af6b0d082a1ec56d5c4c5d277430f1e6b017f66a84e"
+    },
+    "ui/images/icon/mecha/icon_mechflag": {
+      "size": [
+        120,
+        36
+      ],
+      "sha256": "0a9b4c3b653d24543f30575c56a19e16b638d6b12b95d682a6d9d1d26817da84"
+    },
+    "ui/images/icon/mecha/icon_dragonflag": {
+      "size": [
+        120,
+        36
+      ],
+      "sha256": "7b7cf326416003cfe31b3c73ae60e7d29b820b33f35e00b9ec8509edd4e46ac6"
+    }
+  },
+  "audio": {
+    "sound/mech/mech_wake": {
+      "seconds": 2.7,
+      "sha256": "a922d9ee100e773b110602c06dc4d3217785f0b04f84e7899d9a970f0cd6f16e"
+    },
+    "sound/mech/countdown": {
+      "seconds": 5.6,
+      "sha256": "41a4eb5385150093663964229d3843ef7f2bad621f2382aa3380e496626f8ba4"
+    },
+    "sound/mech/game_lose": {
+      "seconds": 4.291,
+      "sha256": "92e53a56ad59554dd7f4a441b4ec39c721a768adef0606b4278b57702f308a0c"
+    },
+    "sound/mech/game_start": {
+      "seconds": 3.267,
+      "sha256": "b53525bb4ef039d525a20f67d44f5044ea6967c37e50fd406c8dfbaf740d8b38"
+    },
+    "sound/mech/game_win": {
+      "seconds": 4.276,
+      "sha256": "f643b1a694b55ad37fbacb1fb1175d500f764e5caa0bae754b5b081fe5d1bf53"
+    },
+    "sound/mech/warning": {
+      "seconds": 1.0,
+      "sha256": "4025d974dd288347c7ac24a980e84a0959bdda36fd75f9d4bb3d07de0cf690a7"
+    },
+    "sound/mech/mech_jet": {
+      "seconds": 1.23,
+      "sha256": "36f66623486a5da674bdc2866cd3e228bfdd09cfcd603ffee0ff362c799bc472"
+    },
+    "sound/mech/pickarmor": {
+      "seconds": 1.0,
+      "sha256": "150acbe8f96bb8704da446e91432c79030358fb0a72eb66104585fbe44d2e16d"
+    },
+    "sound/mech/pickskill": {
+      "seconds": 1.481,
+      "sha256": "3347e762059aaeb3bb4e1334e849dec3a2253ca1c7d6061a8fd25a86e0f42d36"
+    },
+    "sound/mech/pickhp": {
+      "seconds": 1.0,
+      "sha256": "930214ea475247e70facf36c6cf1b4aff76493e1155e4f8bb9b225c41d9146ec"
+    },
+    "sound/mech/hitmech": {
+      "seconds": 0.369,
+      "sha256": "d2733e0b76cb13e11f6b889065d7f0ab94fbc4ef291ca5af86735d7e3322a40c"
+    },
+    "sound/mech/headshootmech": {
+      "seconds": 1.229,
+      "sha256": "b6110fe455b1b2455f9ee1a767ea74829853b06807aa4eae18696466c06533bf"
+    },
+    "sound/mech/mechmake": {
+      "seconds": 3.6,
+      "sha256": "59d21d40e6e9e076b17ba29e8293c5b6b9050f38676385bf24374e10bcf8157f"
+    },
+    "sound/mech/battery_death": {
+      "seconds": 1.63,
+      "sha256": "3f5ee17b9818d4a098c268f515b9ea26cee67ca6719cad207144b3fab78b568a"
+    },
+    "sound/challenge/dragon_flyidle": {
+      "seconds": 1.75,
+      "sha256": "b3c0658c5da48ca000603b7475d330c6a4e5bfd8c9e8f758ca5632f8532bfb6c"
+    }
+  },
+  "verified": {
+    "preload/atlas": {
+      "source": "20261213T063144060151Z",
+      "sha256": "8d29b30bd9cb4faf230d14494bc9b158c69fe5ea3262ae8a3eae8809f606c21f",
+      "crc": 382509147,
+      "bytes": 10831688
+    },
+    "ui/images/icon/mecha/btn_fight": {
+      "source": "20261213T063144060151Z",
+      "sha256": "34a3ed86395f0c0e52a2e0bd6aaac092a9231a12b05663d5fecc767da087f8c0",
+      "crc": 1012884678,
+      "bytes": 69240
+    },
+    "ui/images/icon/mecha/btn_garage": {
+      "source": "20261213T063144060151Z",
+      "sha256": "68109f45521fba70591ce82293cd1a65748b406d9b379a12f59998e47a60026c",
+      "crc": 1775508885,
+      "bytes": 60336
+    },
+    "ui/images/icon/mecha/btn_pandect": {
+      "source": "20261213T063144060151Z",
+      "sha256": "6e509eeea8ec3ff54ed675fee2d8a4f60dc42117a39c3203521cb3b35751d1b4",
+      "crc": 3946938919,
+      "bytes": 62998
+    },
+    "ui/images/icon/mecha/btn_repair": {
+      "source": "20261213T063144060151Z",
+      "sha256": "dd0601cd5b620dc6565d0c6ca2651878f5d9b60bacaad989883dce76966bcee7",
+      "crc": 1343280513,
+      "bytes": 61218
+    },
+    "ui/images/icon/mecha/btn_spraypaint": {
+      "source": "20261213T063144060151Z",
+      "sha256": "83460b79c0b7a2cd9ae093a4f8470e6db42331ac975b6df6e26b1b36f72f75b7",
+      "crc": 695071573,
+      "bytes": 58142
+    },
+    "ui/images/icon/mecha/btn_suite": {
+      "source": "20261213T063144060151Z",
+      "sha256": "a450646dcc710cfd61e8c14745794eb1488484d6eb6d258d1ffed90a3f2e8385",
+      "crc": 3303195949,
+      "bytes": 63220
+    },
+    "ui/images/icon/mecha/bg_mechhall": {
+      "source": "20261213T063144060151Z",
+      "sha256": "f1f4d097433715e6f095fde2934a0203583bdde0e9ecac674c1ce154a5fc96d9",
+      "crc": 3755228523,
+      "bytes": 8528
+    },
+    "ui/images/icon/mecha/icon_mechpvebg": {
+      "source": "20261213T063144060151Z",
+      "sha256": "0d5531d43e90f6e3fc6cab709e48240c8fc8085283cf6f08ea0d3157055c1bec",
+      "crc": 3209331860,
+      "bytes": 1245203
+    },
+    "ui/images/icon/mecha/icon_readyline": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "9079310d8894f91054b5b2f875774b84047257144887ef969966c5481f713bc1",
+      "crc": 1606712711,
+      "bytes": 7321
+    },
+    "ui/images/icon/mecha/icon_mechflag": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "93082690f0b8a2dbd1c6f8c95c447fcf7f3d7775d47affc2ffa19f892d9a4150",
+      "crc": 3904701885,
+      "bytes": 4245
+    },
+    "ui/images/icon/mecha/icon_dragonflag": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "e5151c4a63f83f54b2b868ca44a1fafeb81b42fcb580bdc2297f2582d25e3e5a",
+      "crc": 66187057,
+      "bytes": 4508
+    },
+    "sound/mech/mech_wake": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "e43e361ccae09434d43773ddf0655b475a1234f9b537d18b6f39b598ede3bcb5",
+      "crc": 2802342824,
+      "bytes": 25449
+    },
+    "sound/mech/countdown": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "0a0061a0b0560c3fc404df0a21b425ab08fb25e43ec84215368aef2d27550737",
+      "crc": 3741193244,
+      "bytes": 40459
+    },
+    "sound/mech/game_lose": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "09befcb4f765a5276b671cc9031458adc430882fc7a22a0eca441566adad47cf",
+      "crc": 1882566128,
+      "bytes": 43593
+    },
+    "sound/mech/game_start": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "7f1d4f729420dae0d8658093850f827482710202a68d64db639ba4489ef46b01",
+      "crc": 3592430522,
+      "bytes": 29585
+    },
+    "sound/mech/game_win": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "3ff68a2caacae97f3132f657f741129982745c557b05fc69d5c80dd26c1ac828",
+      "crc": 2171301443,
+      "bytes": 39098
+    },
+    "sound/mech/warning": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "b936e879bfa7210679aa82434030601109851db007e91678a67a19d8c2a069dd",
+      "crc": 3730221700,
+      "bytes": 5144
+    },
+    "sound/mech/mech_jet": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "0f6b1a6fb68ebe935f38340bfe98906df5d9ef0f97736fc4dd84f947c076c120",
+      "crc": 3933922781,
+      "bytes": 10988
+    },
+    "sound/mech/pickarmor": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "426a916d07dc90a415b76dd520bea0a779c7e1f7723efd1af7539a8a716566c0",
+      "crc": 1661561561,
+      "bytes": 14056
+    },
+    "sound/mech/pickskill": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "ab8aa6092978123e3ba617c51da6854364263fe4f2a3f3fc68b50d7b8c4a4079",
+      "crc": 1958076423,
+      "bytes": 17743
+    },
+    "sound/mech/pickhp": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "f1b161f832374da70cd9d4188ec0c00b077b8c53d020ede0c29d8f2f7f29460c",
+      "crc": 2399544981,
+      "bytes": 12637
+    },
+    "sound/mech/hitmech": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "5c1042627d853dbcc819d6d221e8f9d667db51a22ddcce3d8d5d71e7be99c710",
+      "crc": 4089276049,
+      "bytes": 5334
+    },
+    "sound/mech/headshootmech": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "52f649816927911b2690acc10f0495be2a8f4ef6437783bbffea95286bd186f9",
+      "crc": 3163206248,
+      "bytes": 12778
+    },
+    "sound/mech/mechmake": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "3275e6499c71141b0ec76be5ecf5d6ab01888b11ced88d79765de45c66bda2f8",
+      "crc": 833165963,
+      "bytes": 39678
+    },
+    "sound/mech/battery_death": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "3496a757d51ece5450fea345ac7d76ae32ec77a1588f8cff61176ecf38764677",
+      "crc": 2904405849,
+      "bytes": 14794
+    },
+    "sound/challenge/dragon_flyidle": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "c8cdff57e5c1316dfe709377445c9f656727e1bb98a75cb372792ede33a98b3f",
+      "crc": 4052158451,
+      "bytes": 16628
+    }
+  }
+}

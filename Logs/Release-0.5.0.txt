@@ -1,0 +1,22 @@
+Mech Front 0.5.0   /   Windows x64   /   Unity 6000.4.1f1
+
+The application is an offline reconstruction. Both original Android packages, the device tests and preserved archives remain separate from the release ZIPs.
+
+Verification
+- Assets/Scripts matched the isolated Play Mode copy at release. The latest successful play start reported zero console errors and zero warnings in groundTruth.
+- unity command script recompile_status, editor.playmode start, script eval --file and console status verified the isolated project. Test scripts are in Tools/Verification, outside Assets.
+- FullCheck passed 11 PvP combinations, 3 dragon difficulties and the reserve switch. WorkshopTest checked 72 offers, material and EP consumption, persistence and 414 combinations. ActionChecks passed 9 cases including delayed raid arrival and exclusive hand states.
+- MapChecks sampled 4,490 short steps across six layouts. The smaller capsule completed 19 previously blocked samples with zero regressions in that sample. 13 samples still failed. This check cannot establish complete route parity.
+- The bot match finished 30 to 18 in 115.1 simulated seconds. A Normal raid with automated aim reached boss HP 0 in 544.3 simulated seconds with 57 kills and 19 losses.
+- unity build . --target StandaloneWindows64 --execute-method MechFront.WindowsBuild.Build succeeded. Windows archive CRC and SHA-256 comparison passed for all 150 files. A hidden 13-second startup of the extracted player reached Direct3D initialization and remained active without logged startup exceptions. The two full game runs were in the Editor.
+- The package includes local C# implementations of shop pricing for four unlisted chips, flight effects, movement, animation retargeting, equipment selection and target logic. Only Hellfire and Titan have embedded source body geometry. The other six have reconstructed shells. Prior project artwork includes references for armor and cockpit surfaces.
+- Android SDK tests used only new virtual devices under .work50. Both installed games exited during startup on Android 16 and 17. Neither created a shared resource folder. No claim is made about server availability or real phone compatibility. Both test emulators are closed. No Android user account was required.
+- The preserved inputs and derived data remain in Tu-lieu. Captures and evaluation scripts are in .work50. The active PC build is Build/MechFront. Versioned 0.4.0 archives remain available.
+
+Workflow references read for this work
+Unity using-unity SKILL.md, unity-cli/unity-cli.md, unity-pipeline/unity-pipeline.md, common-workflows.md, projects-templates.md, build-run-test.md, integration-advanced.md and the 3D collision workflow.
+Unity Pipeline SKILL.md and local package Documentation~ pages connectivity.md, commands/scripts.md, commands/build-and-compilation.md, commands/editor-lifecycle-and-observability.md, commands/scenes.md, commands/runtime.md and commands/capture.md.
+https://docs.unity3d.com/6000.4/Documentation/Manual/class-CharacterController.html
+https://docs.unity3d.com/6000.4/Documentation/Manual/class-MeshCollider.html
+https://developer.android.com/tools/adb
+https://developer.android.com/studio/run/emulator-commandline

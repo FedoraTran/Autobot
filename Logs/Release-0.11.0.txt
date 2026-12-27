@@ -1,0 +1,21 @@
+Mech Front 0.11.0   /   Windows x64   /   Unity 6000.4.1f1
+
+What's included
+
+The upgrade screen can change the active ability and all nine equipment positions. The garage supports stock, advanced and HOT choices, level gates, local gem confirmation, a free offline gear grant and three core sockets. New runtime data comes from Tools/import_mech_extra.py. The original 4.9.18 archives and previous versioned Windows and source ZIPs are retained. The PC adaptation includes the supplied hit volumes, unweighted Hunter-E head joint, blended combat motion, ability tuning and floating grenade meshes and sounds. See MechFeatures-0.11.0.txt for limits and MechAudit760.json for the corrected model inventory.
+
+Verification
+
+The isolated QA project matched every runtime asset and script by content, including 37 C# runtime scripts and 167 Combat760 resources. Twenty check reports contain 190 PASS entries. The QA console ended with zero errors or warnings. Unity Play Mode and automatic ticks were stopped. The isolated editor closed gracefully.
+
+GearChecks verifies the two original G.I Siren HOT offers, the level lock, a 224-gem confirmation, equipping a different ability family, retaining it after changing the primary, duplicate and wrong-generation rejection, 144 slot changes, coverage of 261 distinct bag parts, all 14 HOT entries and cross-generation save/reload. It evaluates 390 compatible chassis and ability combinations including repeated skills on different chassis. CoreChecks exercises the 16 unlocks, three sockets, quick install, removal, all nine depot links and 15 guide pictures.
+
+HitChecks verifies all 171 bone bindings on 13 rigs. It resolves the first-person equipment selectors for 87 bag abilities. Two floating grenade variants were deployed and expired in both modes. CombatRulesChecks covers shots through two teammates at 210 scene units, occlusion, timed melee, the camo melee bonus and recovery. GripChecks exercises 414 primary and stock ability rows, 1,242 aspect-ratio projections and 1,886 anchor samples. The checks verify internal consistency and cannot measure similarity to absent FPS models.
+
+Verification covers eleven PvP rule and map pairs, the three classic difficulties and a reserve switch. The passage test recorded 932 successes in 932 traversal trials with other player controllers isolated. PowerRun finished a bot match at Powerstation with a 30 to 23 score. OwnedRaidRun reached Results in Normal at 518.3 seconds with Hunter-E, 57 recorded kills including the dragon, phase five and boss HP zero. This stationary test used automatic aiming and 21 respawns. Full matches ran in Unity Play Mode with a disposable profile.
+
+The Windows build succeeded. The versioned Windows ZIP contains 150 files. CRC and SHA-256 verification passed on extraction. The hidden player initialized Direct3D 12 and responded after 15 seconds. Its log contains a D3D12 info queue query failure, followed by successful graphics and input initialization. The first hidden-window close attempt timed out and the test harness ended only its own process. A second launch with a direct close request to the Unity player window produced normal module shutdown and exit code zero. No managed exception was logged. The packaged player received startup and exit checks only.
+
+External status
+
+The original Android client displayed Initializing SDK and later Unable to connect to server. The retry did not reach MECH. The last cache pass found 66 listed bundles and zero new ones. Of the 31 previous first-person candidates, 29 are published keys and two are inferred names. There are no verified payloads among those candidates. No maintenance notice was observed. The original service is not required for the Windows version.

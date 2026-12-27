@@ -1,0 +1,2852 @@
+{
+ "glass": "T_JiJiaGlass004_cx",
+ "glassTint": {
+  "a": 0.33725491166114807,
+  "b": 1.0,
+  "g": 1.0,
+  "r": 1.0
+ },
+ "guns": [
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881101
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881102
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881103
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881104
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881105
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881106
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881107
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881108
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881109
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881110
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881111
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881112
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881113
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881114
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881115
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 881116
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881201
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881202
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881203
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881204
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881205
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881206
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881207
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881208
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881209
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881210
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881211
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881212
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881213
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881214
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881215
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881216
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 881217
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881301
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881302
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881303
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881304
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881305
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881306
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881307
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881308
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881309
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881310
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881311
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881312
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881313
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881314
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881315
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881316
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "cannon_take",
+   "weapon": 881317
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881401
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881402
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881403
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881404
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881405
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881406
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881407
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881408
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881409
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881410
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881411
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881412
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881413
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881414
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881415
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 881416
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881501
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881502
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881503
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881504
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881505
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881506
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881507
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881508
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881509
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881510
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881511
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881512
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881513
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881514
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881515
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 881516
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881701
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881702
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881703
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881704
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881705
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881706
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881707
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881708
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881709
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881710
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881711
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881712
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881713
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881714
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 881715
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881901
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881902
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881903
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881904
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881905
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881906
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881907
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881908
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881909
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881910
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881911
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881912
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881913
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881914
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881915
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881916
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881920
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881921
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881922
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881923
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881924
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881925
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881926
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881927
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881928
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "",
+   "weapon": 881929
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882001
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882002
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882003
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882004
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882005
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882006
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882007
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882008
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882009
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882010
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882011
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882012
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882013
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882014
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882015
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 882016
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882101
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882102
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882103
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882104
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882105
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882106
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882107
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882108
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882109
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882110
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882111
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882112
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882113
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882114
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882115
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 882116
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882401
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882402
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882403
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882404
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882405
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882406
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882407
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882408
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882409
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882410
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882411
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882412
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882413
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882414
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882415
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 882416
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882601
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882602
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882603
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882604
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882605
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882606
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882607
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882608
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882609
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882610
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882611
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882612
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882613
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882614
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882615
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882616
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 882617
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882701
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882702
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882703
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882704
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882705
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882706
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882707
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882708
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882709
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882710
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882711
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882712
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882713
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882714
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "shotgun_take",
+   "weapon": 882715
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882801
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882802
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882803
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882804
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882805
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882806
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882807
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882808
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882809
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882810
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882811
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882812
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882813
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882814
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "howitzer_take",
+   "weapon": 882815
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883001
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883002
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883003
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883004
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883005
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883006
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883007
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883008
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883009
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883010
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883011
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883012
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883013
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883014
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883015
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "23mm_take",
+   "weapon": 883016
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883101
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883102
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883103
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883104
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883105
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883106
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883107
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883108
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883109
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883110
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883111
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883112
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883113
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883114
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883115
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 883116
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883401
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883402
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883403
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883404
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883405
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883406
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883407
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883408
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883409
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883410
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883411
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883412
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883413
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883414
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883415
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 883416
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883601
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883602
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883603
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883604
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883605
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883606
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883607
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883608
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883609
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883610
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883611
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883612
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883613
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883614
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883615
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "37mm_take",
+   "weapon": 883616
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883901
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883902
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883903
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883904
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883905
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883906
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883907
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883908
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883909
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883910
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883911
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883912
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883913
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883914
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "120cannon_take",
+   "weapon": 883915
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "rifle_take",
+   "weapon": 1881201
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "doublerifle_take",
+   "weapon": 1881501
+  },
+  {
+   "delay": 0,
+   "gain": 1,
+   "take": "",
+   "weapon": 1881901
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 1882101
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 1882401
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "3gatlin_take",
+   "weapon": 1883101
+  },
+  {
+   "delay": 0.0,
+   "gain": 1,
+   "take": "6gatlin_take",
+   "weapon": 1883401
+  },
+  {
+   "delay": 0,
+   "gain": 1,
+   "take": "",
+   "weapon": 1883601
+  }
+ ],
+ "landing": [
+  {
+   "matrix": [
+    2.3283064365386963e-08,
+    0.9999997615814209,
+    2.3283064365386963e-08,
+    1.9073486328125e-06,
+    -0.9999998807907104,
+    -2.3283064365386963e-08,
+    -1.9790604710578918e-07,
+    0.0,
+    -1.5133991837501526e-07,
+    2.3283064365386963e-08,
+    0.9999995827674866,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "mesh": "RW_6Gatlin_A04",
+   "socket": "Bone_S_weapon",
+   "vertices": 8229
+  },
+  {
+   "matrix": [
+    1.0,
+    -4.6566128730773926e-08,
+    9.313225746154785e-08,
+    0.0,
+    1.1641532182693481e-07,
+    0.9999995827674866,
+    9.313225746154785e-08,
+    0.0,
+    0.0,
+    -1.6298145055770874e-07,
+    0.9999997615814209,
+    -1.9073486328125e-06,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "mesh": "RW_4RPG_A01",
+   "socket": "Bone_S_weapon_L",
+   "vertices": 4371
+  }
+ ],
+ "profiles": [
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 100,
+   "id": 10,
+   "mech": 10001,
+   "model": "Cabin_LightSpy",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 100,
+   "id": 11,
+   "mech": 10002,
+   "model": "Cabin_LightSpy",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 2,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 500,
+   "id": 50,
+   "mech": 10003,
+   "model": "Cabin_LightSpy02",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 500,
+   "id": 51,
+   "mech": 10004,
+   "model": "Cabin_LightSpy02",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 2,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.05999999865889549,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.30000001192092896,
+   "effectid": 400,
+   "id": 40,
+   "mech": 11001,
+   "model": "Cabin_MainBattle02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.0,
+   "orient_scope": 1.0,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 1.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.05999999865889549,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.05999999865889549,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.05999999865889549,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.30000001192092896,
+   "effectid": 400,
+   "id": 41,
+   "mech": 11002,
+   "model": "Cabin_MainBattle02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.0,
+   "orient_scope": 1.0,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 1.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.05999999865889549,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.05999999865889549,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.30000001192092896,
+   "texid": 2,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 200,
+   "id": 20,
+   "mech": 11101,
+   "model": "Cabin_MainBattle",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 200,
+   "id": 21,
+   "mech": 11102,
+   "model": "Cabin_MainBattle",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 2,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 600,
+   "id": 60,
+   "mech": 11103,
+   "model": "Cabin_MainBattle03",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 600,
+   "id": 61,
+   "mech": 11104,
+   "model": "Cabin_MainBattle03",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 2,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 300,
+   "id": 30,
+   "mech": 12001,
+   "model": "Cabin_HeavyShock",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 1,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 300,
+   "id": 31,
+   "mech": 12002,
+   "model": "Cabin_HeavyShock",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 2,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 700,
+   "id": 70,
+   "mech": 12003,
+   "model": "Cabin_HeavyShock02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 1,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 700,
+   "id": 71,
+   "mech": 12004,
+   "model": "Cabin_HeavyShock02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 2,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 800,
+   "id": 80,
+   "mech": 12005,
+   "model": "Cabin_MainBattle02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 3,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 800,
+   "id": 81,
+   "mech": 12006,
+   "model": "Cabin_MainBattle02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 4,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 100,
+   "id": 10,
+   "mech": 110001,
+   "model": "Cabin_LightSpy",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 500,
+   "id": 50,
+   "mech": 110002,
+   "model": "Cabin_LightSpy02",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 200,
+   "id": 20,
+   "mech": 111101,
+   "model": "Cabin_MainBattle",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 600,
+   "id": 60,
+   "mech": 111102,
+   "model": "Cabin_MainBattle03",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 1,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 300,
+   "id": 30,
+   "mech": 112001,
+   "model": "Cabin_HeavyShock",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 1,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 700,
+   "id": 70,
+   "mech": 112002,
+   "model": "Cabin_HeavyShock02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 1,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 800,
+   "id": 80,
+   "mech": 112003,
+   "model": "Cabin_MainBattle02",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 3,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 100,
+   "id": 101,
+   "mech": 210001,
+   "model": "Cabin_LightSpy",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 7,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.2199999988079071,
+   "acc_recover": 0.5,
+   "acc_time": 0.30000001192092896,
+   "effectid": 100,
+   "id": 101,
+   "mech": 210002,
+   "model": "Cabin_LightSpy",
+   "orient_lerp_in": 6,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.05000000074505806,
+   "roll_range": 2.5,
+   "roll_recover": 0.25,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.11999999731779099,
+   "start_recover": 0.5,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.11999999731779099,
+   "stop_recover": 0.5,
+   "stop_time": 0.30000001192092896,
+   "texid": 7,
+   "walk_offet_x": 0.03500000014901161,
+   "walk_offet_y": 0.09000000357627869,
+   "walk_recover": 0.23999999463558197
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 200,
+   "id": 102,
+   "mech": 211101,
+   "model": "Cabin_MainBattle",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 7,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.18000000715255737,
+   "acc_recover": 0.550000011920929,
+   "acc_time": 0.30000001192092896,
+   "effectid": 200,
+   "id": 102,
+   "mech": 211102,
+   "model": "Cabin_MainBattle",
+   "orient_lerp_in": 4,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.5,
+   "orient_scope": 1.5,
+   "roll_delay": 0.10000000149011612,
+   "roll_range": 2.0,
+   "roll_recover": 0.30000001192092896,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.09000000357627869,
+   "start_recover": 0.550000011920929,
+   "start_time": 0.30000001192092896,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.09000000357627869,
+   "stop_recover": 0.550000011920929,
+   "stop_time": 0.30000001192092896,
+   "texid": 7,
+   "walk_offet_x": 0.029999999329447746,
+   "walk_offet_y": 0.07999999821186066,
+   "walk_recover": 0.28999999165534973
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 300,
+   "id": 103,
+   "mech": 212001,
+   "model": "Cabin_HeavyShock",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 7,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  },
+  {
+   "acc_delay": 0.10000000149011612,
+   "acc_offet": 0.15000000596046448,
+   "acc_recover": 0.6000000238418579,
+   "acc_time": 0.25,
+   "effectid": 300,
+   "id": 103,
+   "mech": 212002,
+   "model": "Cabin_HeavyShock",
+   "orient_lerp_in": 3,
+   "orient_lerp_out": 3,
+   "orient_recover": 1.2999999523162842,
+   "orient_scope": 1.2999999523162842,
+   "roll_delay": 0.15000000596046448,
+   "roll_range": 1.5,
+   "roll_recover": 0.3499999940395355,
+   "roll_time": 0.20000000298023224,
+   "start_delay": 0.10000000149011612,
+   "start_offet": 0.07000000029802322,
+   "start_recover": 0.6000000238418579,
+   "start_time": 0.20000000298023224,
+   "stop_delay": 0.10000000149011612,
+   "stop_offet": 0.07000000029802322,
+   "stop_recover": 0.6000000238418579,
+   "stop_time": 0.20000000298023224,
+   "texid": 7,
+   "walk_offet_x": 0.02500000037252903,
+   "walk_offet_y": 0.07000000029802322,
+   "walk_recover": 0.33000001311302185
+  }
+ ],
+ "trail": {
+  "alpha": [
+   {
+    "time": 0.0,
+    "value": 1.0
+   },
+   {
+    "time": 0.2500038147554742,
+    "value": 1.0
+   },
+   {
+    "time": 0.5000076295109483,
+    "value": 1.0
+   },
+   {
+    "time": 0.7499961852445258,
+    "value": 1.0
+   },
+   {
+    "time": 1.0,
+    "value": 0.0
+   }
+  ],
+  "colors": [
+   {
+    "a": 1.0,
+    "b": 1.0,
+    "g": 1.0,
+    "r": 1.0,
+    "time": 0.0
+   },
+   {
+    "a": 1.0,
+    "b": 1.0,
+    "g": 1.0,
+    "r": 1.0,
+    "time": 0.2500038147554742
+   },
+   {
+    "a": 1.0,
+    "b": 1.0,
+    "g": 1.0,
+    "r": 1.0,
+    "time": 0.5000076295109483
+   },
+   {
+    "a": 1.0,
+    "b": 1.0,
+    "g": 1.0,
+    "r": 1.0,
+    "time": 0.7499961852445258
+   },
+   {
+    "a": 0.0,
+    "b": 1.0,
+    "g": 1.0,
+    "r": 1.0,
+    "time": 1.0
+   }
+  ],
+  "lifetime": 0.10000000149011612,
+  "spacing": 0.0010000000474974513,
+  "texture": "T_Trail034_cx",
+  "tint": {
+   "a": 1.0,
+   "b": 0.5514705777168274,
+   "g": 0.5514705777168274,
+   "r": 0.5514705777168274
+  },
+  "width": 1.0,
+  "widthKeys": [
+   {
+    "inSlope": 0.0,
+    "inWeight": 0.3333333432674408,
+    "outSlope": 0.0,
+    "outWeight": 0.3333333432674408,
+    "time": 0.0,
+    "value": 0.30000001192092896,
+    "weightedMode": 0
+   },
+   {
+    "inSlope": 0.0,
+    "inWeight": 0.3333333432674408,
+    "outSlope": 0.0,
+    "outWeight": 0.3333333432674408,
+    "time": 1.0,
+    "value": 0.20000000298023224,
+    "weightedMode": 0
+   }
+  ]
+ }
+}

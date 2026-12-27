@@ -1,0 +1,18 @@
+Mech Front 0.8.0   /   Windows x64   /   Unity 6000.4.1f1
+
+Selection
+The in-match selector presents six different suits on one row. The number row and keypad use the same indices as the six card buttons. Short saved squads get temporary fills from usable chassis. If fewer than six chassis are serviceable, damaged slots remain disabled until repaired. The eight-body roster and squad editor share the portrait cache.
+
+The optional eight printed selection textures are missing in build 760. Each card uses a view of the imported rig with the current paint. The camera fits the vertices of the posed mesh in its own coordinate system. The camera preserves a margin on every side of the 384 x 612 image.
+
+Interface and motion
+The common HUD uses the supplied control layout for the radar, crystal, melee, jet and skill. The crystal appears dim outside Energy Taken. The toolbar from mobile control editing is excluded. PvP has manual primary fire and no reserve text after a selection. Dragon Strike Ops keeps the T toggle and uses its own timer, boss and target data. The three weight classes use their matching fall and impact clips.
+
+The 760 panel importer validated 18 bundles from the preserved installation and verified cache. The panel index has 388 widgets, 203 graphics and 87 skill links. See PanelSources760.json for file-level provenance, including the shared data. The crystal uses an image from the pickup effect. Two optional skills still use inventory artwork if their HUD icon is absent. The earlier first-person and cabin approximations remain in this build. Online services are outside this local game.
+
+Verification
+The isolated Unity Play Mode checks passed for 11 PvP combinations, 3 raid difficulties, reserve changes, 9 action checks, 4 combat checks and workshop progression. The final selector checks covered two- and four-slot saved squads, all six indices, clicks on the fifth and sixth cards, all 16 model and generation combinations, and both hangar selection panels. The 16 measured images all have at least 17 clear pixels at each edge. No runtime script or new HUD file differed between the verified project copy and the build project. The editor closed cleanly with zero console errors or warnings.
+
+The full Powerstation bot match finished 30 to 15. The automated Normal raid reached Results with 57 kills, phase 5 and zero boss HP. These runs were in the editor during development. The final selection changes were tested separately in Play Mode.
+
+The Windows build succeeded. The ZIP passed integrity checks and all 150 extracted files matched the build by SHA-256. The unpacked executable initialized Direct3D 12 and remained responsive for 15 seconds without startup exceptions. The Windows check covers startup only.

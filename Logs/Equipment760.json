@@ -1,0 +1,343 @@
+{
+  "meshes": {
+    "Pod4": {
+      "source": "RW_4RPG_A01 / unchanged surfaces in hand coordinates",
+      "vertices": 4371,
+      "triangles": 3887
+    },
+    "Grip": {
+      "source": "RW_6Gatlin_A04 / right-hand grip at palm center",
+      "vertices": 414,
+      "triangles": 484
+    },
+    "RotorBase": {
+      "source": "RW_6Gatlin_A04 / shared housing",
+      "vertices": 5355,
+      "triangles": 4544
+    },
+    "Rotor0": {
+      "source": "RW_6Gatlin_A04 / movable island 0",
+      "vertices": 443,
+      "triangles": 436
+    },
+    "Rotor1": {
+      "source": "RW_6Gatlin_A04 / movable island 1",
+      "vertices": 437,
+      "triangles": 436
+    },
+    "Rotor2": {
+      "source": "RW_6Gatlin_A04 / movable island 2",
+      "vertices": 479,
+      "triangles": 460
+    },
+    "Rotor3": {
+      "source": "RW_6Gatlin_A04 / movable island 3",
+      "vertices": 557,
+      "triangles": 508
+    },
+    "Rotor4": {
+      "source": "RW_6Gatlin_A04 / movable island 4",
+      "vertices": 479,
+      "triangles": 460
+    },
+    "Rotor5": {
+      "source": "RW_6Gatlin_A04 / movable island 5",
+      "vertices": 479,
+      "triangles": 460
+    },
+    "Held6": {
+      "source": "RW_6Gatlin_A04 / 6 moving groups in static pose",
+      "vertices": 8229,
+      "triangles": 7304
+    },
+    "G3_A01": {
+      "source": "Reconstructed / RW_3Gatlin_A01_MainBattle / ui/images/gunsketch/sketch_wp_3gatlin_1 / finish ui/images/icon/item/icon_wp_3gatlin_1",
+      "vertices": 5712,
+      "triangles": 2528
+    },
+    "G3_A01_Spin": {
+      "source": "Reconstructed / RW_3Gatlin_A01_MainBattle / ui/images/gunsketch/sketch_wp_3gatlin_1 / finish ui/images/icon/item/icon_wp_3gatlin_1",
+      "vertices": 456,
+      "triangles": 192
+    },
+    "G3_A02": {
+      "source": "Reconstructed / RW_3Gatlin_A02_MainBattle / ui/images/gunsketch/sketch_wp_3gatlin_2 / finish ui/images/icon/item/icon_wp_3gatlin_2",
+      "vertices": 6736,
+      "triangles": 2976
+    },
+    "G3_A02_Spin": {
+      "source": "Reconstructed / RW_3Gatlin_A02_MainBattle / ui/images/gunsketch/sketch_wp_3gatlin_2 / finish ui/images/icon/item/icon_wp_3gatlin_2",
+      "vertices": 456,
+      "triangles": 192
+    },
+    "G3_A04": {
+      "source": "Reconstructed / RW_3Gatlin_A04_MainBattle / ui/images/gunsketch/sketch_wp_3gatlin_3 / finish ui/images/icon/item/icon_wp_3gatlin_4",
+      "vertices": 8832,
+      "triangles": 3904
+    },
+    "G3_A04_Spin": {
+      "source": "Reconstructed / RW_3Gatlin_A04_MainBattle / ui/images/gunsketch/sketch_wp_3gatlin_3 / finish ui/images/icon/item/icon_wp_3gatlin_4",
+      "vertices": 456,
+      "triangles": 192
+    },
+    "icon_skill_5rocket_1": {
+      "source": "ui/images/icon/item/icon_skill_5rocket_1 / reconstructed volume",
+      "vertices": 2568,
+      "triangles": 5104
+    },
+    "icon_skill_battery_1": {
+      "source": "ui/images/icon/item/icon_skill_battery_1 / reconstructed volume",
+      "vertices": 3228,
+      "triangles": 6420
+    },
+    "icon_skill_shield_1": {
+      "source": "ui/images/icon/item/icon_skill_shield_1 / reconstructed volume",
+      "vertices": 1092,
+      "triangles": 2172
+    },
+    "icon_wp_120cannon_1": {
+      "source": "ui/images/icon/item/icon_wp_120cannon_1 / reconstructed volume",
+      "vertices": 2976,
+      "triangles": 5936
+    },
+    "icon_wp_23autocannon_1": {
+      "source": "ui/images/icon/item/icon_wp_23autocannon_1 / reconstructed volume",
+      "vertices": 3360,
+      "triangles": 6692
+    },
+    "icon_wp_23autocannon_2": {
+      "source": "ui/images/icon/item/icon_wp_23autocannon_2 / reconstructed volume",
+      "vertices": 3540,
+      "triangles": 7048
+    },
+    "icon_wp_37autocannon_1": {
+      "source": "ui/images/icon/item/icon_wp_37autocannon_1 / reconstructed volume",
+      "vertices": 3504,
+      "triangles": 6964
+    },
+    "icon_wp_37autocannon_2": {
+      "source": "ui/images/icon/item/icon_wp_37autocannon_2 / reconstructed volume",
+      "vertices": 4680,
+      "triangles": 9312
+    },
+    "icon_wp_cannon_1": {
+      "source": "ui/images/icon/item/icon_wp_cannon_1 / reconstructed volume",
+      "vertices": 4308,
+      "triangles": 8520
+    },
+    "icon_wp_cannon_2": {
+      "source": "ui/images/icon/item/icon_wp_cannon_2 / reconstructed volume",
+      "vertices": 4356,
+      "triangles": 8636
+    },
+    "icon_wp_drilfe_1": {
+      "source": "ui/images/icon/item/icon_wp_drilfe_1 / reconstructed volume",
+      "vertices": 4188,
+      "triangles": 8340
+    },
+    "icon_wp_drilfe_2": {
+      "source": "ui/images/icon/item/icon_wp_drilfe_2 / reconstructed volume",
+      "vertices": 4812,
+      "triangles": 9564
+    },
+    "icon_wp_howitzer_1": {
+      "source": "ui/images/icon/item/icon_wp_howitzer_1 / reconstructed volume",
+      "vertices": 3720,
+      "triangles": 7412
+    },
+    "icon_wp_rilfe_1": {
+      "source": "ui/images/icon/item/icon_wp_rilfe_1 / reconstructed volume",
+      "vertices": 4176,
+      "triangles": 8332
+    },
+    "icon_wp_rilfe_2": {
+      "source": "ui/images/icon/item/icon_wp_rilfe_2 / reconstructed volume",
+      "vertices": 5604,
+      "triangles": 11148
+    },
+    "icon_wp_shotgun_1": {
+      "source": "ui/images/icon/item/icon_wp_shotgun_1 / reconstructed volume",
+      "vertices": 4212,
+      "triangles": 8400
+    }
+  },
+  "verified": {
+    "scene/pve_mechkill_dragon": {
+      "source": "20261213T063144060151Z",
+      "sha256": "3816ad02a6e7f5461c30b32292837bde301c16713c954305975f152cdde278af",
+      "crc": 2278727098,
+      "bytes": 8361453
+    },
+    "ui/images/gunsketch/sketch_wp_3gatlin_1": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "87147c767ae9f7b0d935016a0df8576cbb6da45f8d737afd2a29d0804b3f303d",
+      "crc": 363411412,
+      "bytes": 5431
+    },
+    "ui/images/icon/item/icon_wp_3gatlin_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "a11ba48935823bd3f0194da75776b0d8eaa2c31db791c1a8318f35f71f46589f",
+      "crc": 2012166827,
+      "bytes": 30406
+    },
+    "ui/images/gunsketch/sketch_wp_3gatlin_2": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "420d5f8670f49ab2744c47b28fd2608dbf231386909d001d9a07631d34e6fa37",
+      "crc": 2683479738,
+      "bytes": 5385
+    },
+    "ui/images/icon/item/icon_wp_3gatlin_2": {
+      "source": "20261213T063144060151Z",
+      "sha256": "694e47f78237f8f8eff41b6a11690633df9cf1639d8a6c8ca6df2fea1e43d2c7",
+      "crc": 2610825939,
+      "bytes": 27795
+    },
+    "ui/images/gunsketch/sketch_wp_3gatlin_3": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "6229d7fa5304bcbd8cb4e57298dc761739427707d0b3e8c79f50ed853fcccd03",
+      "crc": 3539765905,
+      "bytes": 6575
+    },
+    "ui/images/icon/item/icon_wp_3gatlin_4": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "e57eca4280c66b922a0f1817347220a6160ee35dcdd5ebdc8137885ebcb4dc72",
+      "crc": 4173166062,
+      "bytes": 35926
+    },
+    "preload/fightpreload": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "ef273174ea3627b2b76d2b56ac100164150d1ded16045000c4d9409a8e1439ed",
+      "crc": 1905714110,
+      "bytes": 13199538
+    },
+    "ui/images/icon/item/icon_skill_5rocket_1": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "8939ba6fa953a9bc4a8f6349f487c6928c4886024da3b6e28337775c31930ecc",
+      "crc": 1953484523,
+      "bytes": 44792
+    },
+    "ui/images/icon/item/icon_skill_battery_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "22cbc9dd21e1288378c92ff74b75f8556d7df985d6747a60869cdb311037bf01",
+      "crc": 4239617975,
+      "bytes": 29335
+    },
+    "ui/images/icon/item/icon_skill_shield_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "181fc78c9539d2b7bc08abb3eb48634f4ad76cce4015bf66a3012944f17d71f9",
+      "crc": 1408762546,
+      "bytes": 27922
+    },
+    "ui/images/icon/item/icon_wp_120cannon_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "a46059d3dd7036b2436c47ebe88abbed405de0eb5d83ad468d16fe5b0bd9069f",
+      "crc": 1840074385,
+      "bytes": 27119
+    },
+    "ui/images/icon/item/icon_wp_23autocannon_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "2d758b8e437ee25b271f32217ad1d9689e806b7731abf5dea4e616cfd90b1d13",
+      "crc": 2900133310,
+      "bytes": 32322
+    },
+    "ui/images/icon/item/icon_wp_23autocannon_2": {
+      "source": "20261213T063144060151Z",
+      "sha256": "ca7dd3e4bdee4c12be8e3a901e53b10cc80ae3387235131cd81767d6747d09a0",
+      "crc": 1840378323,
+      "bytes": 34013
+    },
+    "ui/images/icon/item/icon_wp_37autocannon_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "26fcc4d50cbd8c49c7ee7c4485c6b367b305afdd6515bb0405acac553bad4012",
+      "crc": 1532037349,
+      "bytes": 30820
+    },
+    "ui/images/icon/item/icon_wp_37autocannon_2": {
+      "source": "20261213T063144060151Z",
+      "sha256": "fbda02e559b49d020c745afeeab3f28eb438707066a00e8842728c41e97ecaeb",
+      "crc": 2290884258,
+      "bytes": 35471
+    },
+    "ui/images/icon/item/icon_wp_cannon_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "8b7dd78e463ac9f6ea15750310c4b6b527e13427337df80502af0bd4babed348",
+      "crc": 1958787106,
+      "bytes": 33107
+    },
+    "ui/images/icon/item/icon_wp_cannon_2": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "485851eeb35221d809230cfeed073060792181544898e6dbd7f14e8192d2fc99",
+      "crc": 2003099640,
+      "bytes": 33691
+    },
+    "ui/images/icon/item/icon_wp_drilfe_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "8295ac9fa69879fbd54d3d18ea835b291745d182c59a9d0edd72499cfd853380",
+      "crc": 798134765,
+      "bytes": 38165
+    },
+    "ui/images/icon/item/icon_wp_drilfe_2": {
+      "source": "20261213T063144060151Z",
+      "sha256": "35f7b5a7247cc5df24c76839a266df4c492f74c65f56d973335199dadeb755c1",
+      "crc": 4010772060,
+      "bytes": 41613
+    },
+    "ui/images/icon/item/icon_wp_howitzer_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "5249cefe89496f534691e2a7c3e9e415b2dc36db114a4bc555b977b05391ab7a",
+      "crc": 397017762,
+      "bytes": 36591
+    },
+    "ui/images/icon/item/icon_wp_rilfe_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "edeb0b1950f74a3428b87ae04554601fac00e3d3b8b87837552497d843c2d459",
+      "crc": 1355047205,
+      "bytes": 34434
+    },
+    "ui/images/icon/item/icon_wp_rilfe_2": {
+      "source": "20261213T063144060151Z",
+      "sha256": "ae902d7e0391b205f4138238f27d30cf633eeff17bf7605b817adef5d311c203",
+      "crc": 2354702911,
+      "bytes": 38141
+    },
+    "ui/images/icon/item/icon_wp_shotgun_1": {
+      "source": "20261213T063144060151Z",
+      "sha256": "33c2b580cb8d3022d4cab32cce81667a80ecf3a58d2c6ff1c6b04ce79e73b03b",
+      "crc": 1789516682,
+      "bytes": 31227
+    }
+  },
+  "unavailable": [
+    "model/gunfps/rw_3gatlin_a01_heavyshock_fps",
+    "model/gunfps/rw_3gatlin_a01_lightspy_fps",
+    "model/gunfps/rw_3gatlin_a01_mainbattle_fps",
+    "model/gunfps/rw_3gatlin_a04_heavyshock_fps",
+    "model/gunfps/rw_3gatlin_a04_mainbattle_fps",
+    "model/gunfps/rw_4rpg_l_a01_mainbattle_fps",
+    "model/gunfps/rw_5rpg_l_a01_mainbattle_fps",
+    "model/gunfps/rw_6gatlin_a01_heavyshock_fps",
+    "model/gunfps/rw_6gatlin_a01_lightspy_fps",
+    "model/gunfps/rw_6gatlin_a01_mainbattle_fps",
+    "model/gunfps/rw_6gatlin_a04_heavyshock_fps",
+    "model/gunfps/rw_6gatlin_a04_mainbattle_fps",
+    "model/gunfps/rw_6rpg_l_a01_mainbattle_fps",
+    "model/gunfps/rw_akstyle_a01_lightspy_fps",
+    "model/gunfps/rw_akstyle_a04_lightspy_fps",
+    "model/gunfps/rw_cannon23_a01_heavyshock_fps",
+    "model/gunfps/rw_cannon23_a01_mainbattle_fps",
+    "model/gunfps/rw_cannon37_a01_heavyshock_fps",
+    "model/gunfps/rw_cannon37_a01_mainbattle_fps",
+    "model/gunfps/rw_dakstyle_a01_lightspy_fps",
+    "model/gunfps/rw_dakstyle_a04_lightspy_fps",
+    "model/gunfps/rw_dao01_a01_heavyshock_fps",
+    "model/gunfps/rw_dao01_a01_lightspy_fps",
+    "model/gunfps/rw_dao01_a01_mainbattle_fps",
+    "model/gunfps/rw_howitzer_a01_mainbattle_fps",
+    "model/gunfps/rw_jianongpao120_a01_heavyshock_fps",
+    "model/gunfps/rw_jianongpao90_a01_heavyshock_fps",
+    "model/gunfps/rw_mine_a01_fps",
+    "model/gunfps/rw_shield_a01_fps",
+    "model/gunfps/rw_shotgun_a01_lightspy_fps",
+    "model/gunfps/rw_shotgun_a01_mainbattle_fps"
+  ]
+}

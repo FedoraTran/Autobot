@@ -1,0 +1,22 @@
+MECH FRONT 0.13.0, 26/12/2026
+=============================
+
+Bản này thay toàn bộ mô hình tự dựng bằng mô hình gốc của bản 4.9.18.
+
+MỚI
+- 80 súng và kiếm góc nhìn thứ nhất, 44 vũ khí cầm tay, các buồng lái, 13 lớp sơn và 8 huy hiệu gốc.
+- Ánh sáng, vật liệu, hiệu ứng, góc nhìn 45 độ và không gian màu tuyến tính như client.
+- Cửa phòng xuất phát, sương mù, bầu trời và ánh sáng bản đồ gốc.
+- Sát thương, chiếm điểm, hiệp phụ, trụ súng, màn hình sau khi bị hạ đo từ video trận thật.
+- Toàn bộ menu, bảng điểm, cài đặt, trang kết quả và phần thưởng theo cửa sổ gốc.
+- Dragon Strike dùng mech cho mượn gốc, lời thoại, phim và trình tự gốc.
+- Máy ra trận với đủ tám loại mech, bốc ngẫu nhiên mỗi trận.
+
+KIỂM TRA
+- Verification-0.13.0.txt: 27 mục GameChecks, 110 mục luật, 20 mục tinh thể, 932 lượt qua cửa,
+  mọi hòm vật phẩm tới được, 11 trận máy trọn vẹn. Không mục nào hỏng, không lỗi trong bảng điều khiển.
+- Bản build thử tự chơi mọi menu, sáu trận và trọn nhiệm vụ rồng trong cửa sổ 1600 x 900 theo thời gian
+  thực: khoảng 239 khung hình mỗi giây, tải trận 0,1 đến 0,2 giây, không lỗi.
+
+CÒN KHÁC BẢN GỐC
+- Xem mục "Còn phỏng đoán" trong Mechanics-0.13.0.md và "Still different" trong README.md.

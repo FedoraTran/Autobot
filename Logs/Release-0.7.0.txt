@@ -1,0 +1,22 @@
+Mech Front 0.7.0   /   Windows x64   /   Unity 6000.4.1f1
+
+Sources
+The 0.7.0 importer reads the supplied installation of 4.9.18 build 760 in BlueStacks Pie64. Earlier content remains in the project. The installation and live cache snapshots stay in Tu-lieu/DeviceImport/4.9.18/BlueStacks-760 outside both release ZIPs.
+
+The installed asset pack contains 10,249 entries under assets/bundles, including 10,247 UnityFS containers. The first extraction kept 236 selected files and the secondary scan selected another 443. Some entries concern shared assets or other modes. The full asset pack remains preserved. The transfer 20261213T063144060151Z preserves 495 published Unity cache entries. 493 matched both size and CRC. The import excludes the two cache entries initui and preload/fightpreload and checks the matching copies from the installed pack instead. The searchable transfer index covers 438 configuration tables with 128,681 rows.
+
+SHA-256 of the installed files
+50623d77c2e86c05464a5494acf7e8c16d3e7e3f9acf437bc610d13a19ba123e  split_assetpackqzdny.apk
+f18d01827e3654cf37f0cf4db209d0d3575c603f3d20b597d6234051da2059ad  base.apk
+
+Imports
+Combat760.json lists 26 checked source bundles and 24 generated assets. The active project reads the 29 cabin mappings, deployment attachments with their original bind matrices, three projectile shapes, the mine, 12 audio clips, a glass texture and the tracer profile and texture. The three projectile meshes and mine have identical geometry to the preceding version. The deployment attaches RW_6Gatlin_A04 to Bone_S_weapon and RW_4RPG_A01 to Bone_S_weapon_L. The scene change hides both. The PC battle loadout still uses its three-section rotor and white ten-cell display. In the installed table, the PvE loadout 211101 has primary 1882101, skill 1752001 and launcher 711017. It delivers 12 shots.
+
+Limitations
+Both mobile PvP searches returned to the lobby. The solo mobile mission reached the infantry section. The inspected files did not include the seven base cockpit models or the 104 Mech first-person equipment bundles listed in the installed manifest. The number of bundles is not the number of unique weapons. Several models, cockpit visuals, lighting, audio trigger conditions and motion interpolation remain local adaptations. The generic tracer follows the mode flag, so PvP leaves it off. The PC project runs offline and does not reproduce the Android client or its server.
+
+Play Mode tests on an isolated project copy
+15 rule, raid and reserve checks passed. 9 action tests and 4 import and transition tests passed. The workshop passed checks for 72 offers, generation upgrades, save and reload and 414 equipment combinations. Powerstation finished 30 to 17 and Command Post finished 30 to 21 with bots. The Normal raid reached Results with 57 kills, phase 5 and zero boss HP. The final console reported zero errors and warnings. The editor closed with no unsaved scenes.
+
+Windows player
+The Unity build succeeded. The ZIP passed integrity checks. All 150 extracted files matched their originals by SHA-256. The unpacked player initialized Direct3D 12 and remained responsive during the 15-second startup test. Full matches were tested in Play Mode.

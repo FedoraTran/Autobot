@@ -1,0 +1,345 @@
+Mech Front 0.14.0, checks in a playing editor, 2026-12-27 13:57
+
+== GameChecks: menu arms bodies
+PASS  Frames of the simulation   0,033 s, set Time.captureDeltaTime before this script
+PASS  Every ware has its picture   1220 wares, without: 0 
+PASS  Every mech has its painting, on snow in the first generation and on green in the second   16 mechs, without: 
+PASS  Every window opens and every button answers   521 clicks on 17 windows 
+PASS  The levels of the account follow table Rank   25/45138/False, 26/0/True, 28/7/True, 130/0/True
+PASS  The experience bar never falls below 15 percent   0,150 to 1,000, last level 1
+PASS  A new level opens its window once   opens True, closes True, page Hall
+PASS  The colours of the interface stay plain numbers   122190 widgets 
+PASS  Guns and swords have their original models   979 combinations, 80 first-person models, 44 carried models 
+PASS  Hit volumes and skills   264 volumes on 21 bodies, 13 coats and 8 emblems, skills: Floating Booster, Optical Camo, Rocket-8, Rocket-8, Mine, Force Shield, Auto Turret, Force Shield, Floating Booster, Optical Camo, Rocket-10, Rocket-10, Mine, Force Shield, Auto Turret, Force Shield 
+PASS  No error in the console   
+11 passed, 0 failed
+
+== GameChecks: match
+PASS  Frames of the simulation   0,033 s, set Time.captureDeltaTime before this script
+PASS  Ten different players, Control   Fedora 25, Kane 25, Cyclops 38, Metack 38, Rodriguez 41, Demon Snake 35, Kino 39, Bohr 24, Jean Valjean 32, Gold Water 36
+PASS  A medal for the best three of the team, Control   place 3, medals 1
+PASS  Control on Griffin Mansion   ready True, gates open True, inside True, widest way 87, kills 9, end Results after 1 rounds
+PASS  Control on Powerstation   ready True, gates open True, inside True, widest way 111, kills 5, end Results after 9 rounds
+PASS  Ten different players, Elimination   Fedora 25, Liquide 23, Bento Eren 32, Killer Mu 37, Cloud Surfer 34, Rodriguez 41, W Smith 39, Jean Valjean 32, Silier 27, Caroline 32
+PASS  A medal for the best three of the team, Elimination   place 2, medals 1
+PASS  Elimination on Frontline Post   ready True, gates open True, inside True, widest way 99, kills 5, end Results after 5 rounds
+PASS  Elimination on Repair Center   ready True, gates open True, inside True, widest way 76, kills 7, end Results after 4 rounds
+PASS  Elimination on Command Post   ready True, gates open True, inside True, widest way 99, kills 5, end Results after 5 rounds
+PASS  Ten different players, Crystal   Fedora 25, Lannister 23, Lyrin 30, Sexy Millie 35, Deliveryman 34, Tancredi 39, Lahr 20, Bento Eren 32, Sharapova 38, Jason 22
+PASS  A medal for the best three of the team, Crystal   place 4, medals 0
+PASS  Crystal on Griffin Mansion   ready True, gates open True, inside True, widest way 92, kills 8, end Results after 1 rounds
+PASS  Ten different players, TeamBattle   Fedora 25, Tamure 31, Cloud Surfer 34, Intika 42, Tancredi 39, Shaun of the Dead 34, Tom 28, Athrun 39, Kojima Goro 32, Cherub 30
+PASS  A medal for the best three of the team, TeamBattle   place 4, medals 0
+PASS  TeamBattle on Command Post   ready True, gates open True, inside True, widest way 63, kills 9, end Results after 1 rounds
+PASS  TeamBattle on Frontline Post   ready True, gates open True, inside True, widest way 62, kills 11, end Results after 1 rounds
+PASS  TeamBattle on Repair Center   ready True, gates open True, inside True, widest way 54, kills 12, end Results after 1 rounds
+PASS  TeamBattle on Griffin Mansion   ready True, gates open True, inside True, widest way 89, kills 7, end Results after 1 rounds
+PASS  TeamBattle on Powerstation   ready True, gates open True, inside True, widest way 80, kills 7, end Results after 1 rounds
+PASS  No error in the console   
+21 passed, 0 failed
+
+== GameChecks: loss mission
+PASS  Frames of the simulation   0,033 s, set Time.captureDeltaTime before this script
+PASS  The board of the lost mech names the player   Fedora LV.25 Platinum 209 74 102
+PASS  A lost mech in the team battle   selection after five seconds True, back after 5,8 s, rule 5 s
+PASS  The table lists all ten with their mech   89 words
+PASS  The options window has its switches and buttons   
+PASS  The lens shift closes half of the gap sixty times a second   without 6,00, with it 3,00 4,50 5,25
+PASS  The interface right after a pause   health 777, Match
+PASS  A lost mech in the hunt stays out for the round   alive False
+PASS  Mission with the loan mech, level 0   Hellfire, 44/44 monsters, dragon after 33 s, Results, gold +300, dragon health 7.020.000, points for it 7.020.000, 434.700 for the time, 10.974.700 in all, grade 3
+PASS     the cards and the result, level 0   8,0 s to the cards, 3 free, something won True, a fourth card asks True, result True, then Hangar
+PASS  Mission with the loan mech, level 2   Hellfire, 68/68 monsters, dragon after 32 s, Results, gold +300, dragon health 9.450.000, points for it 9.450.000, 435.000 for the time, 13.737.000 in all, grade 3
+PASS     the cards and the result, level 2   8,0 s to the cards, 3 free, something won True, a fourth card asks True, result True, then Hangar
+PASS  Mission with an own mech, level 0   Titan T1-MK1, 44/44 monsters, dragon after 33 s, Results, gold +300, dragon health 7.020.000, points for it 7.020.000, 434.700 for the time, 10.974.700 in all, grade 3
+PASS     the cards and the result, level 0   8,0 s to the cards, 3 free, something won True, a fourth card asks True, result True, then Hangar
+PASS  Mission with an own mech, level 2   Titan T1-MK1, 68/68 monsters, dragon after 32 s, Results, gold +300, dragon health 9.450.000, points for it 9.450.000, 435.000 for the time, 13.737.000 in all, grade 3
+PASS     the cards and the result, level 2   8,0 s to the cards, 3 free, something won True, a fourth card asks True, result True, then Hangar
+PASS  The points of the monsters   3.520.000, list shows 3520K
+PASS  The screen is black after the two lines   12,53 s, expected 12,55
+PASS  The film starts on the black screen   15,03 s, expected 15,05
+PASS  The fight cuts the film   8,53 s, expected 8,52
+PASS  The dragon is born   1,07 s, expected 1,05
+PASS  Its bar comes up   1,43 s, expected 1,40
+PASS  The film leaves the pilot alone   0,00 m, heading 300, run of 44
+PASS  The easy mission has its own title   Defeat Yogda·Soto!
+PASS  The first loss of a mission is free and over at once   window False, back after 0,27 s, heading 140, pitch 0, energy 151
+PASS  The next three losses heal themselves after ten seconds   10,0, 10,0, 10,0 s, diamonds 3->3
+PASS  The voice for the own loss, not the one for a team mate   guide_26
+PASS  From the fifth on fifteen seconds to buy a way back, then the mission is lost   waits True, lost True, Results, Defeat, diamonds 3->3
+PASS  Five diamonds bring the pilot back   price 5, 995 left, alive True
+PASS  Revival coins pay first   price 1, coins 9->8, diamonds 1000
+PASS  The shop of the mission sells its goods   away from a store False, near one True, 65 diamonds: Hawk, Siren, Odyssey, Titan, Troy, Hellfire, First-aid Kit, First-aid Kit*3
+PASS  A first-aid kit heals once in ten seconds   healed to 100 %, a second one at once False, 13->11
+PASS  Monsters bite, throw, slam and dash, and lie for three seconds   Run Throw Dash Bite Slam, 20 killed, 20 on the floor, there after 2.8 s True, gone after 3.2 s True
+PASS  The dragon calls eight fireballs that blow themselves up   8 at the same time, one takes 6661
+PASS  The dragon's pilot returns to the outer pad   at most 4,6 m from the middle of the ten metres of Dragon_Fight
+PASS  Rounds and rockets against the dragon   a round on the weak spot 3200, a rocket 18400
+PASS  Rage after 25, 55 and 95 kills   at 25, 55, 95, a round does 4160, a rocket 18400, for 15,0 s
+PASS  No error in the console   
+38 passed, 0 failed
+
+== MechanicsChecks
+PASS  Hunter-E Lv.3 Body HP   2000   expected 2000 ± 0,01
+PASS  Hunter-E Lv.3 Body Armor   1000   expected 1000 ± 0,01
+PASS  Hunter-E Lv.3 Armor Thickness   50   expected 50 ± 0,01
+PASS  Hunter-E Lv.3 Move Speed   44   expected 44 ± 0,01
+PASS  Hunter-E Lv.3 Max Energy   500   expected 500 ± 0,01
+PASS  Hunter-E Lv.3 Energy Regain   10   expected 10 ± 0,01
+PASS  Hunter-E Lv.3 Live fire Defence   160   expected 160 ± 0,01
+PASS  Hunter-E Lv.3 Blast Proof   99   expected 99 ± 0,01
+PASS  Hunter-E Lv.3 Cockpit Durability   400   expected 400 ± 0,01
+PASS  Hunter-E Lv.3 Weapon Durability   800   expected 800 ± 0,01
+PASS  Hunter-E Lv.3 Legs Durability   700   expected 700 ± 0,01
+PASS  Hunter-E Lv.3 SkillSet Durability   900   expected 900 ± 0,01
+PASS  Hunter-E Lv.3 Parts Repair   100   expected 100 ± 0,01
+PASS  Hunter-E Gatling-3 AP   35   expected 35 ± 0
+PASS  Hunter-E sword AP   85   expected 85 ± 0
+PASS  Siren shotgun blast   480   expected 480 ± 0
+PASS  Siren sword AP   105   expected 105 ± 0
+PASS  Gatling-3 T35 on a stock Titan, armour   56,133   expected 56 ± 0,896
+PASS  Gatling-3 T35 on a stock Titan, health   8,561   expected 8,56 ± 0,137
+PASS  Gatling-3 T35 on a stock Titan, bare hull   69,3   expected 69,3 ± 0,832
+PASS  Gatling-3 T35 on a Titan M.A1, armour   55,343   expected 55 ± 0,88
+PASS  Gatling-3 T35 on a Titan M.A1, health   8,269   expected 8,38 ± 0,134
+PASS  Gatling-3 T35 on a Titan M.A1, bare hull   69,3   expected 69,3 ± 0,832
+PASS  Gatling-6 T25 on a Titan M.A1, armour   44,343   expected 43,8 ± 0,701
+PASS  Gatling-6 T25 on a Titan M.A1, health   4,969   expected 5 ± 0,12
+PASS  Gatling-6 T25 on a Titan M.A1, bare hull   58,3   expected 58,3 ± 0,7
+PASS  Gatling-3 T35 on a stock Hunter, armour   49,012   expected 49 ± 0,784
+PASS  Gatling-3 T35 on a stock Hunter, health   10,915   expected 11 ± 0,176
+PASS  Gatling-3 T35 on a stock Hunter, bare hull   51,975   expected 52 ± 0,624
+PASS  Gatling-6 T25 on a stock Hunter, armour   39,571   expected 39,7 ± 0,635
+PASS  Gatling-6 T25 on a stock Hunter, health   6,559   expected 6,5 ± 0,12
+PASS  Gatling-6 T25 on a stock Hunter, bare hull   43,725   expected 43,7 ± 0,524
+PASS  Rifle T110 on a 60 mm plate, chest, armour   130,016   expected 129 ± 2,064
+PASS  Rifle T110 on a 60 mm plate, chest, health   81,943   expected 82 ± 1,312
+PASS  Rifle T110 on a 60 mm plate, chest, bare hull   109,257   expected 109,2 ± 1,31
+PASS  Rifle T110 on a 60 mm plate, arm, armour   124,107   expected 124 ± 1,984
+PASS  Rifle T110 on a 60 mm plate, arm, health   78,218   expected 79 ± 1,264
+PASS  Rifle T110 on a 60 mm plate, arm, bare hull   104,291   expected 104,4 ± 1,253
+PASS  Rifle T125 on a 35 mm plate, chest, armour   285,649   expected 286 ± 4,576
+PASS  Rifle T125 on a 35 mm plate, chest, health   159,64   expected 160 ± 2,56
+PASS  Rifle T125 on a 35 mm plate, chest, bare hull   212,853   expected 213,2 ± 2,558
+PASS  Rifle T125 on a 35 mm plate, arm, armour   272,665   expected 273 ± 4,368
+PASS  Rifle T125 on a 35 mm plate, arm, health   152,384   expected 152,5 ± 2,44
+PASS  Rifle T125 on a 35 mm plate, arm, bare hull   203,178   expected 203,6 ± 2,443
+PASS  Gatling-6 T25 on a 122 mm plate, armour   34,937   expected 35 ± 0,56
+PASS  Gatling-6 T25 on a 122 mm plate, health   3,396   expected 3,4 ± 0,12
+PASS  Gatling-6 T25 on a 122 mm plate, bare hull   55,566   expected 55,7 ± 0,668
+PASS  Shotgun pellet, armour   26,226   expected 26 ± 0,8
+PASS  Shotgun pellet, health with its explosive share   51,64   expected 51 ± 1
+PASS  37 mm shell on a stock Titan   170   expected 170 ± 0,5
+PASS  Shell explosion leaves the armour   0   expected 0 ± 0
+PASS  40 mm shell on a stock Hunter, within the recorded two percent   240   expected 235,3 ± 5
+PASS  Stock Titan plate, thickness   85   expected 85 ± 0
+PASS  Stock Titan plate, live share   100   expected 100 ± 0
+PASS  The last armour points still count as a plate   81,943   expected 82 ± 1,2
+PASS  Shield energy per Gatling-6 round   6,233   expected 6,28 ± 0,12
+PASS  Powerstation scale   0,45   expected 0,45 ± 0
+PASS  Match opening energy   1   expected 1 ± 0
+PASS  Spawn protection   five seconds
+PASS  Protection expires   after 5.1 s
+PASS  Walking speed in metres per second   8,9   expected 8,9 ± 0,05
+PASS  Jet speed in metres per second   25   expected 25 ± 0,05
+PASS  Jet ready after recover and refresh   5,05   expected 5 ± 0,06
+PASS  Respawn energy   0,3   expected 0,3 ± 0
+PASS  First rocket leaves the legs working   durability 0,28
+PASS  Second rocket breaks the legs   as recorded at 10:32
+PASS  Rocket health loss   1479,6   expected 1479,6 ± 0,5
+PASS  Rocket armour loss   0   expected 0 ± 0
+PASS  Broken legs hold the mech   0   expected 0 ± 0
+PASS  Leg repair time   6,867   expected 6,857 ± 0,05
+PASS  Armour does not recover on its own   1052,948   expected 1052,948 ± 0
+PASS  Health box restores 35 percent   1345 of 2100
+PASS  Control on Powerstation supplies   8   expected 8 ± 0
+PASS  Control on Powerstation scale   0,45   expected 0,45 ± 0
+PASS  Elimination on Command Post supplies   6   expected 6 ± 0
+PASS  Elimination on Command Post scale   0,46   expected 0,46 ± 0
+PASS  Elimination on Command Post Blue pad   (-0.5, 2.3, -45.8)
+PASS  Elimination on Command Post Amber pad   (16.3, 1.4, 43.7)
+PASS  Elimination on Frontline Post supplies   4   expected 4 ± 0
+PASS  Elimination on Frontline Post scale   0,45   expected 0,45 ± 0
+PASS  Elimination on Frontline Post Blue pad   (-10.4, 1.8, -48.9)
+PASS  Elimination on Frontline Post Amber pad   (10.4, 1.8, 50.0)
+PASS  Elimination on Repair Center supplies   0   expected 0 ± 0
+PASS  Elimination on Repair Center scale   0,45   expected 0,45 ± 0
+PASS  Elimination on Repair Center Blue pad   (2.6, 1.5, -41.6)
+PASS  Elimination on Repair Center Amber pad   (-0.7, 1.5, 40.9)
+PASS  Control on Griffin Mansion supplies   8   expected 8 ± 0
+PASS  Control on Griffin Mansion scale   0,43   expected 0,43 ± 0
+PASS  Crystal on Griffin Mansion supplies   10   expected 10 ± 0
+PASS  Crystal on Griffin Mansion scale   0,43   expected 0,43 ± 0
+PASS  TeamBattle on Powerstation supplies   0   expected 0 ± 0
+PASS  TeamBattle on Powerstation scale   0,45   expected 0,45 ± 0
+PASS  One mech captures half the point in 6 s   0,5   expected 0,5 ± 0,001
+PASS  A mech under fire does no capture work   0,5   expected 0,5 ± 0,001
+PASS  Work is kept for five seconds   0,5   expected 0,5 ± 0,001
+PASS  Work drains afterwards   0,258
+PASS  Contested time-out starts overtime   fuse 8,0
+PASS  Overtime fuse   8,1   expected 8 ± 0,25
+PASS  Griffin meter, seconds to 100 percent   180   expected 180 ± 0
+PASS  Blue takes the free point in 12 s   owner Blue
+PASS  Meter gain in ten contested seconds   5,556   expected 5,556 ± 0,02
+PASS  The holder keeps the point past the middle of the bar   marker -0,17
+PASS  Three mechs turn the point   17,15   expected 17,14 ± 0,03
+PASS  The holder gains until the last moment   9,523   expected 9,522 ± 0,05
+PASS  An attacker on the point holds the meter at 99   99,0
+PASS  The fuse stays full while an attacker stands there   1,00
+PASS  Taking the point ends the overtime   owner Blue
+PASS  Second overtime   99,0 to 99,0
+PASS  The second fuse burns down   5,1   expected 5 ± 0,15
+PASS  A burnt fuse gives the round to the holder   Victory
+110 passed, 0 failed
+
+== MotionChecks
+47 passed, 0 failed
+
+== SoundChecks
+PASS  The time before a round is silent   
+PASS  A capture round opens with the call and the opening bars   flat mech_wake, call game_start, music bgm_intro
+PASS  The loop follows after two seconds   
+PASS  The countdown sounds twenty seconds into the round   20   expected 20 ± 0,11
+PASS  Taking the point sounds for as long as it lasts   loop occupy
+PASS  The own side hears its success   loop occupy, call occ_success
+PASS  The warning starts with the next change once the enemy is past the middle   marker at -0,31, call occ_success, loop warning
+PASS  Pushing the marker back sounds like taking the point   
+PASS  The last thirty seconds have their own music   
+PASS  A team battle opens without a call and without music   flat mech_wake
+PASS  A hit on another mech is heard where it lands   near hitmech
+PASS  A hit on its cockpit has a sound of its own   near headshootmech
+PASS  The pilot hears the own hits flat   flat hitmech
+PASS  Nothing is heard from beyond thirty metres   
+PASS  Everybody hears the kill of a comrade, however far   call kill, near first_blood
+PASS  The run of the killer is counted aloud   call kill_2
+PASS  The own kill adds its short sound   call kill, flat effect_kill
+PASS  Other mechs break down without a sound   
+PASS  The own end is heard   flat hitmech, call kill, flat mech_death
+PASS  The first step comes after one beat   0,6   expected 0,57 ± 0,05
+PASS  One step per beat, none while standing   5   expected 5 ± 1
+PASS  Every jet is heard once where it starts   near mech_jet
+PASS  The booster falls silent as soon as it is switched off   after 1,00 s of 6,00, skill mech_fly, hush mech_fly
+PASS  The camouflage hums on for the time of its energy   after 8,66 s, energy for 8,67, skill mech_fade, hush mech_fade
+PASS  Every supply box has the same sound   flat pick_item, flat pick_item, flat pick_item
+PASS  The crystal hums on the back of the pilot   loop crystal_on
+PASS  The mission opens with its own music   music bgm_dragon_combat
+PASS  The battle music goes on through the film, the roar starts with it   roar at 15,05 s, music at 23,60 s
+PASS  The music of the dragon starts with the fight   8,55   expected 8,52 ± 0,12
+PASS  The siren comes with the birth of the dragon   1,1   expected 1,05 ± 0,12
+PASS  Its wings beat in one unbroken loop   loop dragon_flyidle
+PASS  Its attacks do not roar   5 kinds: near he_grenade
+PASS  Sounds that the client has but never plays stay silent   
+33 passed, 0 failed
+
+== CrystalChecks
+PASS  The crystal is not taken before one second   progress 0,90
+PASS  The crystal is taken after one second   
+PASS  Armour with a crystal   1430   expected 1430
+PASS  Health with a crystal   3186,7   expected 3186
+PASS  Jets are locked for the carrier   
+PASS  Armour after letting go   1263,64   expected 1263
+PASS  Armour of a damaged carrier   382   expected 382
+PASS  Health of a damaged carrier   2356,7   expected 2356
+PASS  A health box fills up to the raised maximum   3186,7   expected 3186
+PASS  A rival takes the home crystal   
+PASS  No score while the home crystal is away   nine seconds on the pedestal, as recorded from 204 to 213 s
+PASS  A destroyed carrier drops the crystal   
+PASS  A fallen crystal stays where it fell   33.7 seconds recorded
+PASS  A teammate returns it on contact   
+PASS  The waiting carrier scores at once   
+PASS  Health after the score   2897   expected 2897
+PASS  Both pedestals are empty   
+PASS  Seconds until both crystals return   30   expected 30
+PASS  The new crystal can be taken   
+PASS  Three seconds of waiting plus one of collecting   4,02   expected 4
+20 passed, 0 failed
+
+== HangarChecks
+10 hangar checks passed
+
+== WorkshopTest
+PASS 72 offers, insufficient currency and invalid quantity
+PASS level, EP, materials, manufacture generation II and reload
+PASS 414 compatible combinations and persisted equipment across both generations
+
+== SupplyReach
+PASS  Control Powerstation box 0 at (9.1, -0.7, 21.6): bots True, route 45,0 s route 19,3 s, straight in from 9 of 12 sides
+PASS  Control Powerstation box 1 at (9.1, -0.7, -21.8): bots True, route 21,4 s route 42,0 s, straight in from 6 of 12 sides
+PASS  Control Powerstation box 2 at (-7.9, -0.7, -30.2): bots True, route 17,6 s route 35,7 s, straight in from 7 of 12 sides
+PASS  Control Powerstation box 3 at (-7.9, -0.7, 28.8): bots True, route 37,3 s route 16,1 s, straight in from 9 of 12 sides
+PASS  Control Powerstation box 4 at (-27.8, 0.9, 36.5): bots True, route 37,5 s route 11,3 s, straight in from 8 of 12 sides
+PASS  Control Powerstation box 5 at (-27.8, 0.9, -36.7): bots True, route 13,1 s route 36,0 s, straight in from 8 of 12 sides
+PASS  Control Powerstation box 6 at (-34.2, 0.1, -0.5): bots True, route 24,7 s route 23,1 s, straight in from 7 of 12 sides
+PASS  Control Powerstation box 7 at (38.1, -0.7, -0.1): bots True, route 30,0 s route 28,0 s, straight in from 10 of 12 sides
+PASS  Elimination Command Post box 0 at (38.3, 1.3, -4.9): bots True, route 19,7 s route 15,2 s, straight in from 9 of 12 sides
+PASS  Elimination Command Post box 1 at (16.2, 0.0, 23.6): bots True, route 27,0 s route 10,7 s, straight in from 9 of 12 sides
+PASS  Elimination Command Post box 2 at (-7.3, -4.6, 7.2): bots False, route STUCK at (-7.3, 0.0, 7.2) route STUCK at (-7.2, 0.0, 7.0), straight in from 6 of 12 sides
+PASS  Elimination Command Post box 3 at (-30.9, -0.1, -52.1): bots True, route 11,3 s route 38,5 s, straight in from 4 of 12 sides
+PASS  Elimination Command Post box 4 at (41.5, 0.0, 52.1): bots True, route 35,1 s route 6,5 s, straight in from 6 of 12 sides
+PASS  Elimination Command Post box 5 at (-1.8, 0.0, -19.5): bots True, route 15,2 s route 24,5 s, straight in from 6 of 12 sides
+PASS  Elimination Frontline Post box 0 at (-13.1, 2.4, 37.6): bots True, route 29,6 s route 10,0 s, straight in from 10 of 12 sides
+PASS  Elimination Frontline Post box 1 at (31.9, 1.8, -3.9): bots True, route 17,9 s route 22,5 s, straight in from 11 of 12 sides
+PASS  Elimination Frontline Post box 2 at (-30.6, 1.8, 4.2): bots True, route 21,1 s route 20,4 s, straight in from 12 of 12 sides
+PASS  Elimination Frontline Post box 3 at (12.6, 2.4, -37.1): bots True, route 7,1 s route 28,9 s, straight in from 7 of 12 sides
+PASS  Control Griffin Mansion box 0 at (5.2, 0.4, 19.6): bots False, route 33,5 s route 25,8 s, straight in from 12 of 12 sides
+PASS  Control Griffin Mansion box 1 at (5.0, 0.4, -19.5): bots False, route 21,4 s route 36,0 s, straight in from 12 of 12 sides
+PASS  Control Griffin Mansion box 2 at (15.9, 0.3, 0.2): bots True, route 23,7 s route 25,3 s, straight in from 6 of 12 sides
+PASS  Control Griffin Mansion box 3 at (50.6, 0.2, 0.2): bots True, route 24,9 s route 27,2 s, straight in from 9 of 12 sides
+PASS  Control Griffin Mansion box 4 at (20.4, 0.4, -35.4): bots True, route 12,8 s route 36,8 s, straight in from 8 of 12 sides
+PASS  Control Griffin Mansion box 5 at (20.4, 0.4, 35.6): bots True, route 35,7 s route 14,0 s, straight in from 8 of 12 sides
+PASS  Control Griffin Mansion box 6 at (-7.1, 1.5, 44.1): bots True, route 40,5 s route 20,2 s, straight in from 12 of 12 sides
+PASS  Control Griffin Mansion box 7 at (-7.1, 1.5, -41.3): bots True, route 18,7 s route 42,2 s, straight in from 12 of 12 sides
+PASS  Crystal Griffin Mansion box 0 at (-19.4, 0.4, 19.6): bots False, route 37,1 s route 24,2 s, straight in from 12 of 12 sides
+PASS  Crystal Griffin Mansion box 1 at (-19.5, 0.4, -19.5): bots False, route 24,1 s route 35,4 s, straight in from 12 of 12 sides
+PASS  Crystal Griffin Mansion box 2 at (16.8, 0.3, -32.4): bots True, route 17,3 s route 35,8 s, straight in from 8 of 12 sides
+PASS  Crystal Griffin Mansion box 3 at (17.1, 0.3, 32.6): bots True, route 35,2 s route 17,5 s, straight in from 7 of 12 sides
+PASS  Crystal Griffin Mansion box 4 at (-41.7, 1.5, -48.0): bots True, route 21,8 s route 46,1 s, straight in from 7 of 12 sides
+PASS  Crystal Griffin Mansion box 5 at (-42.4, 1.6, 48.4): bots True, route 46,5 s route 22,1 s, straight in from 7 of 12 sides
+PASS  Crystal Griffin Mansion box 6 at (23.9, 0.2, 75.0): bots True, route 51,0 s route 1,2 s, straight in from 11 of 12 sides
+PASS  Crystal Griffin Mansion box 7 at (24.4, 0.2, -75.6): bots True, route 2,1 s route 50,6 s, straight in from 10 of 12 sides
+PASS  Crystal Griffin Mansion box 8 at (-51.1, 1.5, -18.8): bots True, route 29,7 s route 40,8 s, straight in from 6 of 12 sides
+PASS  Crystal Griffin Mansion box 9 at (-51.1, 1.5, 19.1): bots True, route 40,6 s route 30,4 s, straight in from 6 of 12 sides
+0 failed
+
+== AllDoors
+932/932 drives passed
+Map 0 Powerstation (-26.0, 1.2, -65.5) (-19.8, 1.2, 64.5)
+ Blue east 48/48 
+ Blue west 48/48 
+ Amber east 48/48 
+ Amber west 48/48 
+ South ramp 48/48 
+ North ramp 48/48 
+ Bridge 48/48 
+Map 1 Command Post (5.2, -0.2, -39.5) (23.9, 0.1, 39.5)
+ East corridor 16/16 
+ Central aisle 16/16 
+ West corridor 16/16 
+Map 2 Frontline Post (-6.2, 1.9, -44.7) (14.6, 1.9, 45.8)
+ Blue passage 48/48 
+ Amber passage 48/48 
+Map 3 Repair Center (1.0, 1.6, -36.4) (4.2, 1.6, 42.6)
+ South slope 48/48 
+ North slope 16/16 
+Map 4 Griffin Mansion (40.6, 0.4, -67.6) (45.8, 0.4, 71.8)
+ Blue front 48/48 
+ Amber front 48/48 
+ Blue side 48/48 
+ Amber side 48/48 
+Map 5 Lava Base (0.0, 0.1, -21.4) (0.0, 0.0, -16.0)
+ Landing to main 2/2 
+ Main to dock 2/2 
+Map 6 Griffin Mansion (17.7, 0.4, -71.8) (19.8, 0.4, 72.8)
+ Blue front 48/48 
+ Amber front 48/48 
+ Blue side 48/48 
+ Amber side 48/48 
+932/932 drives passed
+
+== MapChecks
+0 Powerstation: connected cells 6578, spawn points on the floor 10, 929 of 931 sampled steps walked.
+1 Command Post: connected cells 4659, spawn points on the floor 10, 662 of 662 sampled steps walked.
+2 Frontline Post: connected cells 2706, spawn points on the floor 10, 375 of 376 sampled steps walked.
+3 Repair Center: connected cells 2195, spawn points on the floor 10, 315 of 315 sampled steps walked.
+4 Griffin Mansion: connected cells 5957, spawn points on the floor 10, 846 of 851 sampled steps walked.
+6 Griffin Mansion: connected cells 5925, spawn points on the floor 10, 840 of 846 sampled steps walked.

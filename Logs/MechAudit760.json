@@ -1,0 +1,1334 @@
+{
+  "requested": 31,
+  "requestedListed": 29,
+  "located": 0,
+  "allMechFps": 104,
+  "testedApks": [
+    "qmqz_全民枪战2_3.57.3.apk",
+    "assetpackqzdny.apk",
+    "com.herogames.gplay.crisisactionsa.apk",
+    "config.arm64_v8a.apk",
+    "config.en.apk",
+    "config.mdpi.apk",
+    "base.apk",
+    "split_assetpackqzdny.apk"
+  ],
+  "inventories": {
+    "20261214-Check11": 3061,
+    "20261215-Offline11": 2592,
+    "20261215-Retry11": 2592
+  },
+  "models": [
+    {
+      "path": "model/gunfps/rw_3gatlin_a01_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "cce8b7954f49a3191eb5c363727fd302",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a01_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "2372d07c559213f8bc51c01a6ceb4a18",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "2f0d07610b6294657dfa3168c741d450",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a02_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "a1e7b150a30ba16f920af80eaf15016c",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a02_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "2fe12fec52c22b77ccf9b1e3d39512e9",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "12a77602386032b510397d165c749d65",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a03_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "458215910702d94fb24691cc04b4653a",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a03_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "c6e33718fcb949208ee4f90bb11ac2c3",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "c86a020ff46b1cac1285a39c50c8f32c",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a04_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "7a0236b6f8cefe8775e0bd68807ef20e",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a04_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "b48fe87f42a3e28e366c441dd6c43fd2",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_3gatlin_a04_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "5d5c38ae9552725148276720343e44b8",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_4rpg_l_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "98b518861d8aa4eb62bf863581537751",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_4rpg_l_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "bc50aada2cf6dcea930fc1b2eae20139",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_4rpg_l_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "2f154d9a58085429b5184f0094bc2f89",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_4rpg_l_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "6577334048ebf95939b47c7172bf0681",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_5rpg_l_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "744112ff47aed152df6867baa66ca342",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_5rpg_l_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "564e0f4bb668960d38f15c8093f57e94",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_5rpg_l_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "0d13929bb6f12126e7525292f41e79c4",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_5rpg_l_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "3b9a1530649eb980eefb2694bf78701f",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a01_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "00775026b4f0aeacee231365dec4b086",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a01_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "dcd3871e7639068c21e10715e7736b36",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "3c36e874d83dae6b0e47452727f270dc",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a02_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "b3a7fa96d70cccf40183b0a7ebb9b7ba",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a02_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "f3f34b443c8856800e666bc485313d83",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "24ebf1348953bd13baed4fe8be9f1b4f",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a03_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "2ef1d9d601296ecdca6770e6ea75fee7",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a03_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "604e282f92b1dee9f6f1dd962e9f38c7",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "99b02a2ed46fc523d36d375337a06a84",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a04_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "a95be92acfd8bc03d07a7db878e57724",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a04_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "709ae44e9cb34571172afd67f114e87a",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6gatlin_a04_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "540eb3ef4dd7f69b465e3ee8890baf55",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6rpg_l_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "b4f8c086b43e776dc475da6520ef8aa9",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6rpg_l_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "b44bd64f1bd794b5dd73b4fbb52243be",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6rpg_l_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "4a9f01fca6c856d7622ea39d20646099",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_6rpg_l_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "73f9b7947d722c28a10ae22e8b0e3a52",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_akstyle_a01_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "25adfd41c0c70fdc1c000a536bcc567e",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_akstyle_a02_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "d3a1b3eda09ebbac04205b2f0bd8a090",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_akstyle_a03_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "51e63973171f468f75b757ec50dafbfb",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_akstyle_a04_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "67f640c09bf52899ca9e64e1ab123d1e",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a01_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "1b92b0a8cc95d836bfe312971daa8f72",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "1a677f7684c1ec8aed97b7da6cbd812c",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a02_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "f7963f14dfbdf6b1614440b85cf216e3",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "e509dda44d5dcdebbfa8298dba290315",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a03_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "df6cc5f1864ba2f97926875640b85314",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "87b27b253eb9ad80b113d8d0f692255e",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a04_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "b9a665e60f1ca192506a60dccfd6eb99",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon23_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "d085c4411781ae68a9a891c03e6016b1",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a01_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "7dae1f8eb868972a7e66396a244e071e",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "e5a81cfbd77a12f1f650124206b51fa8",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a02_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "6c51e2909e1d7c4d127cac2c17d08ab6",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "b9a752ef734751b7915e0f2876f601c5",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a03_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "ec636236983b5f6a8d812e65066602c4",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "c5f388fda1b9430b05ea7cc407d73d48",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a04_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "597a121e4508229150b9c53d3b32e25c",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_cannon37_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "7ba54aa2fe6a3a775ef1f472b6863da6",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dakstyle_a01_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "20030fd46c25cb7393f06389155020d6",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dakstyle_a02_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "28a161ea62232c1a99321505702f5484",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dakstyle_a03_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "2486496db16cca6b54a2aef3a6a9403c",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dakstyle_a04_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "781e901a6f7e57d7086ca9b3755f25fd",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a01_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "c7f757ac1f11a66faf92cfae983ce75f",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a01_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "4d34ec4e1ac812ecbe71946a4bdc3bc7",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "0531b021a584c543ccea784f0916c03a",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a02_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "c2d8fbc41e9df4b94aec303a5f902eeb",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a02_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "b991106f32bb4101d856ee73bb91c8f3",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "07d1a0b55c1aed868f51367ef8aedd6e",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a03_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "ec6ac00e399be2ae8630f9fdaa457a48",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a03_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "9ce5deaef6cc331d2a5677cdfa858654",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "efba21b9f5b75691c8d1a92a7ddf3fdd",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a04_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "6b9ba092eced563a5bf9fba04228c99b",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a04_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "6487f7fe330938a04433720beb6c7ddc",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dao01_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "48bf7926fc4d1451c7422388994a995a",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dhowitzer_a01_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "2ac1c6f236c8bf3e730fdec43a56bc1c",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dhowitzer_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "e84446988608519bbdc6d2276e6d5361",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dhowitzer_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "620f9ed6998d8130059b4851fafaa3c1",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dhowitzer_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "982d092b34ee5d2d616b3af0272131aa",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a01_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "47e49bbf683b7e775aea11e949147743",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a01_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "db92e241c32e7545af5efc01f577da66",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a02_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "4630956751dcf70c357a43d2189ed3f9",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "d0996ab19ef2b3514946ba22a062c1ad",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a03_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "e6656a5235cf3b7bf93282acddeb8e29",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "715d0cfbcfcb3f68fa89b3e83df9ccc7",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a04_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "c941b75f4c13ce001d2e7788c1c1f9fc",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_dshotgun_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "5fca04f7c2ba5777011ad21f4008faa3",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_howitzer_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "6f8516d98b4577368c9e4fe797b7c506",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_howitzer_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "8a5fbc1f72be4621bca7d3d87535d9c0",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_howitzer_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "48b24bc05aca42d6528bc613b5ab2020",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_howitzer_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "5c17c40199f5020153a89e7899e62ab3",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao120_a01_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "19ae7d19001c0b11cc44dc725c3c6561",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao120_a02_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "a28987c1e707077241544cbb30fad4f5",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao120_a03_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "4053879f8a1d6e837de3b0752fd34268",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao120_a04_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "baf787ff744159d73db331b6b9fa9e85",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao90_a01_heavyshock_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "fc70ce7fa054edb535b972fd079485cb",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao90_a02_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "564654518249bca87554c55bf63a9392",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao90_a03_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "bd49f2a905a76b36c95fa709028fb132",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_jianongpao90_a04_heavyshock_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "8968e8b0acc7ab5908451be6d43c1471",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_mine_a01_fps",
+      "requested": true,
+      "listed": false,
+      "manifestHash": null,
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shield_a01_fps",
+      "requested": true,
+      "listed": false,
+      "manifestHash": null,
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a01_lightspy_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "48578556990b1dfe31ed737941ed7e3d",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a01_mainbattle_fps",
+      "requested": true,
+      "listed": true,
+      "manifestHash": "e60a6923df56eb5c3a16d903f3f7fab5",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a02_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "6ee41423afd3eac423fb27da6c2eba87",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a02_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "a718c386cab6b03cd19d24c8626301be",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a03_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "a3143a64f7464dbe8efc526bb1b4b5c6",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a03_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "ab9aed8869eaf7cc255972210ca08a76",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a04_lightspy_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "428100ad0a42d09bbd698ef206ad98e0",
+      "files": []
+    },
+    {
+      "path": "model/gunfps/rw_shotgun_a04_mainbattle_fps",
+      "requested": false,
+      "listed": true,
+      "manifestHash": "f123e2bb6802f1fe32f8fcd3e60e0eef",
+      "files": []
+    }
+  ],
+  "otherMeshCandidates": {
+    "BlueStacks-760": [],
+    "dadec045249aaead": [],
+    "623b07716849748b": []
+  },
+  "features": {
+    "Mech": 29,
+    "MechAnim": 17,
+    "MechBox": 366,
+    "MechBoxGroup": 18,
+    "MechCabin": 19,
+    "MechCard": 1,
+    "MechCardDrop": 5,
+    "MechChest": 2154,
+    "MechColor": 17,
+    "MechCore": 16,
+    "MechDoor": 21,
+    "MechExpBag": 3,
+    "MechFlag": 3,
+    "MechGuide": 15,
+    "MechHits": 4,
+    "MechJet": 17,
+    "MechLevel": 493,
+    "MechMaterial": 56,
+    "MechPaint": 23,
+    "MechParts": 720,
+    "MechPrice": 5,
+    "MechRank": 4,
+    "MechRepair": 5,
+    "MechRole": 3,
+    "MechRule": 23,
+    "MechSkill": 119,
+    "MechStore": 16,
+    "MechTitle": 10,
+    "MechType": 5,
+    "MechWeapon": 326,
+    "PveMechLevel": 10
+  },
+  "windows": {
+    "scene/mainui/MechPVPToolbarItem": 3,
+    "scene/mainui/MechMatchHallWindow": 166,
+    "scene/mainui/MechMedalPanel": 42,
+    "scene/mainui/MechHelpTexDlg": 22,
+    "scene/mainui/MechScorePanel": 58,
+    "scene/mainui/MechGarageWindow": 182,
+    "scene/mainui/MechPaintWindow": 104,
+    "scene/mainui/MechGuide": 11,
+    "scene/mainui/MechChipWindow": 46,
+    "scene/mainui/MechRoleListView": 2,
+    "scene/mainui/MechDataPanel": 123,
+    "scene/mainui/MechUpgradeWindow": 135,
+    "scene/mainui/MechExpFillDlg": 36,
+    "scene/mainui/MechWindowBG": 1,
+    "scene/mainui/MechGetEquip": 29,
+    "scene/mainui/MechMainWindow": 19,
+    "scene/mainui/MechSuiteWindow": 62,
+    "scene/mainui/MechHomeWindow": 36,
+    "scene/mainui/MechKillPanel": 42,
+    "scene/mainui/MechRepairWindow": 105,
+    "preload/fightpreload/MechPanel": 30
+  },
+  "scriptNames": [
+    "CsChooseMecha",
+    "CsMechJet",
+    "CsMechaBagCapacityAdd",
+    "CsMechaBox",
+    "CsMechaBoxInfo",
+    "CsMechaBrief",
+    "CsMechaBuyFightSuit",
+    "CsMechaBuyRepair",
+    "CsMechaChange",
+    "CsMechaChip",
+    "CsMechaEquipChip",
+    "CsMechaEvolution",
+    "CsMechaFightSuit",
+    "CsMechaOccupyOper",
+    "CsMechaOper",
+    "CsMechaPaint",
+    "CsMechaPaintGen",
+    "CsMechaPaintsSell",
+    "CsMechaPartsChange",
+    "CsMechaPartsSell",
+    "CsMechaPveFixLevel",
+    "CsMechaRepair",
+    "CsMechaRepairHistory",
+    "CsMechaRepairImmediate",
+    "CsMechaRepairOther",
+    "CsMechaSkill",
+    "CsMechaStatus",
+    "CsMechaTeamRepairEng",
+    "CsMechaTeamRepairPage",
+    "CsMechaTeamRepairStick",
+    "CsMechaUnPaint",
+    "CsMechaUnRepair",
+    "CsMechaUpgrade",
+    "CsMechasFightQueue",
+    "CsPveMechaBuy",
+    "CsSyncMechaPaint",
+    "DetailMechaPre",
+    "GarageMechItem",
+    "GarageMechMgr",
+    "GarageMechPanel",
+    "GetMechItemDialog",
+    "GetMechMechListItem",
+    "GetMechMechListMgr",
+    "GetMechSuitListItem",
+    "GetMechSuitListMgr",
+    "LimitedMechDialog",
+    "LimitedMechInfoModal",
+    "LimitedMechMainWindowItem",
+    "LimitedMechOverDueDialog",
+    "MechAnimMgr",
+    "MechArmourDialog",
+    "MechBodyPropertyDlg",
+    "MechBoxGroupMgr",
+    "MechBoxMgr",
+    "MechCabinMgr",
+    "MechCardDropMgr",
+    "MechCardMgr",
+    "MechChestMgr",
+    "MechColorMgr",
+    "MechCoreMgr",
+    "MechDoorMgr",
+    "MechEquipCompareItem",
+    "MechEquipCompareListMgr",
+    "MechExhibitionForm",
+    "MechExpBagMgr",
+    "MechExpFillDlg",
+    "MechFlagMgr",
+    "MechGachaTipDialog",
+    "MechGuideDialog",
+    "MechGuideMgr",
+    "MechGunMgr",
+    "MechHelpDialog",
+    "MechHitsMgr",
+    "MechJetMgr",
+    "MechKillPanel",
+    "MechLevelMgr",
+    "MechMaterialLackModal",
+    "MechMaterialMgr",
+    "MechMgr",
+    "MechOperateDialog",
+    "MechPVPRewardDlg",
+    "MechPaintDetailPanel",
+    "MechPaintListItem",
+    "MechPaintListMgr",
+    "MechPaintMaterialHolder",
+    "MechPaintMgr",
+    "MechPaintModel",
+    "MechPaintReleaser",
+    "MechPaintWindow",
+    "MechPartsMgr",
+    "MechPriceMgr",
+    "MechPropertyModal",
+    "MechRankMgr",
+    "MechRepairClanDlg",
+    "MechRepairMgr",
+    "MechRepairMyselfDlg",
+    "MechRewardDialog",
+    "MechRewardForm",
+    "MechRewardPlayerItem",
+    "MechRoleMgr",
+    "MechRuleMgr",
+    "MechSelectModal",
+    "MechSkillMgr",
+    "MechSprayCompoundDialog",
+    "MechSprayItem",
+    "MechSprayListMgr",
+    "MechStoreMgr",
+    "MechTitleMgr",
+    "MechTypeMgr",
+    "MechUnlockedDialog",
+    "MechViewPanel",
+    "MechWareHouse",
+    "MechWeaponItem",
+    "MechWeaponItemMgr",
+    "MechWeaponMgr",
+    "MechaBaseWindow",
+    "MechaBrief",
+    "MechaBriefInfo",
+    "MechaChartItem",
+    "MechaChartMgr",
+    "MechaChipWindow",
+    "MechaEquipItem",
+    "MechaFieldScoreBoard",
+    "MechaFightResultInfo",
+    "MechaFlagScoreBoard",
+    "MechaFooter",
+    "MechaGarageWindow",
+    "MechaGenerationTitleItem",
+    "MechaGenerationTitleList",
+    "MechaHeader",
+    "MechaHomeWindow",
+    "MechaInfo",
+    "MechaItemInfo",
+    "MechaLimitedListMgr",
+    "MechaListItem",
+    "MechaListMgr",
+    "MechaMainWindow",
+    "MechaManager",
+    "MechaMatchHallWindow",
+    "MechaNotice",
+    "MechaOccupyScoreBoard",
+    "MechaPaintInfo",
+    "MechaPartItem",
+    "MechaPartMgr",
+    "MechaRentRoleListItem",
+    "MechaRepairHistoryInfo",
+    "MechaRepairInfo",
+    "MechaRepairWindow",
+    "MechaRoleListItem",
+    "MechaScoreBoard",
+    "MechaSelectWindow",
+    "MechaSettings",
+    "MechaSuiteWindow",
+    "MechaTeamRepairInfo",
+    "MechaTypeItem",
+    "MechaTypeList",
+    "MechaUpgradeBasePanel",
+    "MechaUpgradeEquipPanel",
+    "MechaUpgradeLevelPanel",
+    "MechaUpgradePropertyPanel",
+    "MechaUpgradeWindow",
+    "MechaUpgragePreviewPanel",
+    "PVEMechaLevelBar",
+    "PveMechLevelMgr",
+    "ScAddMechaItems",
+    "ScMechJet",
+    "ScMechaBagCapacity",
+    "ScMechaBorn",
+    "ScMechaBox",
+    "ScMechaBoxInfo",
+    "ScMechaBrief",
+    "ScMechaBuyFightSuit",
+    "ScMechaBuyRepair",
+    "ScMechaCard",
+    "ScMechaChip",
+    "ScMechaEvolution",
+    "ScMechaFightLevel",
+    "ScMechaFightResult",
+    "ScMechaFightRewardTimes",
+    "ScMechaFightSuit",
+    "ScMechaGetBox",
+    "ScMechaItems",
+    "ScMechaNotControl",
+    "ScMechaOccupyOper",
+    "ScMechaOcuupyTime",
+    "ScMechaOper",
+    "ScMechaPaint",
+    "ScMechaPartsChange",
+    "ScMechaPartsSell",
+    "ScMechaPositionFight",
+    "ScMechaPositionOccupy",
+    "ScMechaPveFixLevel",
+    "ScMechaRandSpecialTip",
+    "ScMechaRepair",
+    "ScMechaRepairHistory",
+    "ScMechaRepairOther",
+    "ScMechaRepairSync",
+    "ScMechaSkill",
+    "ScMechaStatus",
+    "ScMechaTeamRepairEng",
+    "ScMechaTeamRepairNode",
+    "ScMechaTeamRepairPage",
+    "ScMechaTeamRepairStick",
+    "ScMechaUnPaint",
+    "ScMechasAutoFight",
+    "ScMechasCanFight",
+    "ScMechasCommonUse",
+    "ScMechasFightQueue",
+    "ScMechasSyncFightQueue",
+    "ScPetHomeChange",
+    "ScPveMechaBuy",
+    "ScPveMechaMoney",
+    "ScPveMechaStage",
+    "ScRemoveMechaItems",
+    "ScRoundTimeChange",
+    "ScSelfMechaFightDetail",
+    "ScSyncMechaItems",
+    "ScSyncMechaPaint",
+    "ScSyncMechas",
+    "ScSyncOneMecha"
+  ],
+  "module": [
+    {
+      "desc": "场景",
+      "id": 2001,
+      "module": 2,
+      "path": "scene/jijia_pvp_nengyuanzhan",
+      "tex": "modesep_mech",
+      "type": 2,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "场景",
+      "id": 2002,
+      "module": 2,
+      "path": "scene/mech_pvp_ow_test",
+      "tex": "modesep_mech",
+      "type": 2,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "场景",
+      "id": 2003,
+      "module": 2,
+      "path": "scene/mech_pvp_junxieku",
+      "tex": "modesep_mech",
+      "type": 2,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "场景",
+      "id": 2004,
+      "module": 2,
+      "path": "scene/mech_pvp_iceworld",
+      "tex": "modesep_mech",
+      "type": 2,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "场景",
+      "id": 2005,
+      "module": 2,
+      "path": "scene/mech_pvp_city",
+      "tex": "modesep_mech",
+      "type": 2,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "场景",
+      "id": 2006,
+      "module": 2,
+      "path": "scene/mech_pvp_nengyuanzhan_ctf",
+      "tex": "modesep_mech",
+      "type": 2,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "场景",
+      "id": 2007,
+      "module": 2,
+      "path": "scene/mech_pvp_city_ctf",
+      "tex": "modesep_mech",
+      "type": 2,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "机甲座舱",
+      "id": 2008,
+      "module": 2,
+      "path": "model/cabin",
+      "tex": "modesep_mech",
+      "type": 1,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "死亡",
+      "id": 2009,
+      "module": 2,
+      "path": "model/death/rw_*",
+      "tex": "modesep_mech",
+      "type": 3,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "死亡",
+      "id": 2010,
+      "module": 2,
+      "path": "model/death/rw_battery_a01death",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "死亡",
+      "id": 2011,
+      "module": 2,
+      "path": "model/death/rw_battery_a02death",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2012,
+      "module": 2,
+      "path": "model/gunfps/rw_*",
+      "tex": "modesep_mech",
+      "type": 3,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2013,
+      "module": 2,
+      "path": "model/gun/rw_*",
+      "tex": "modesep_mech",
+      "type": 3,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2014,
+      "module": 2,
+      "path": "model/gun/rw_capsule_tex_0",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2015,
+      "module": 2,
+      "path": "model/gun/rw_capsule",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2016,
+      "module": 2,
+      "path": "model/gun/rw_batterygun_a01",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2017,
+      "module": 2,
+      "path": "model/gun/rw_batterygun_a01_tex_0",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2018,
+      "module": 2,
+      "path": "model/gun/rw_batterygun_a02",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2019,
+      "module": 2,
+      "path": "model/gun/rw_batterygun_a02_tex_0",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2020,
+      "module": 2,
+      "path": "model/gun/rw_mine_a01",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2021,
+      "module": 2,
+      "path": "model/gun/rw_mine_a01_tex_0",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2022,
+      "module": 2,
+      "path": "model/gun/rw_mine_a02",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2023,
+      "module": 2,
+      "path": "model/gun/rw_mine_a02_tex_0",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2024,
+      "module": 2,
+      "path": "model/tpsrole/rw_*",
+      "tex": "modesep_mech",
+      "type": 3,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2025,
+      "module": 2,
+      "path": "model/tpsrole/rw_battery_a01",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "武器",
+      "id": 2026,
+      "module": 2,
+      "path": "model/tpsrole/rw_battery_a02",
+      "tex": "modesep_mech",
+      "type": 4,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "涂装",
+      "id": 2027,
+      "module": 2,
+      "path": "model/tpsrole/spray*",
+      "tex": "modesep_mech",
+      "type": 3,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "动作",
+      "id": 2028,
+      "module": 2,
+      "path": "model/tpsanim/rw_*",
+      "tex": "modesep_mech",
+      "type": 3,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "ui动作",
+      "id": 2029,
+      "module": 2,
+      "path": "model/ui_rw",
+      "tex": "modesep_mech",
+      "type": 1,
+      "version": "0.1.1"
+    },
+    {
+      "desc": "图标",
+      "id": 2046,
+      "module": 2,
+      "path": "ui/images/mechguide",
+      "tex": "modesep_mech",
+      "type": 1,
+      "version": "0.1.1"
+    }
+  ],
+  "sources": {
+    "scene/mainui": {
+      "source": "20261213T063144060151Z",
+      "sha256": "390e235f4cd65124a43b7a5f435313907fe1ca9f62c55e3e0dea6d8c3c33ba9e",
+      "crc": 2196833526,
+      "bytes": 38708858
+    },
+    "preload/fightpreload": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "ef273174ea3627b2b76d2b56ac100164150d1ded16045000c4d9409a8e1439ed",
+      "crc": 1905714110,
+      "bytes": 13199538
+    }
+  }
+}

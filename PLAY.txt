@@ -1,0 +1,72 @@
+MECH FRONT    /    WINDOWS x64    /    0.14.0
+============================================
+
+Extract the entire ZIP to one folder and run MechFront.exe. Keep the
+MechFront_Data folder, runtime libraries and DLLs beside the executable.
+
+QUICK START
+  START opens the match hall. RANDOM MATCH draws the mode and the map like the
+  original. Or pick a mode, click the map name to change the map, then START
+  MATCH. Bots fill the other nine places.
+  DRAGON STRIKE uses the loan mech of the mission. The button LOAN MECH /
+  OWN MECH in the hall switches to the mech of your garage.
+  CHANGE MECH, or the arrow keys on the first page, picks another mech.
+
+CONTROLS
+  W A S D        Move
+  Mouse          Look around
+  Left button    Hold to fire. Release to let the weapon cool.
+  Right / Q      Skill. Hold the right button to keep a force shield up.
+  Shift          Jet boost while moving
+  F              Sword. Under Optical Camo hold F or the left button.
+  E              Energy Taken: hold it for a second on the enemy crystal to
+                 take it. Press it again to drop the crystal.
+  R / Enter      Open or confirm the mech selection before the start and
+                 after a loss. 1 to 6 pick a mech directly.
+  R              Dragon Strike, after a loss: come back for revival coins
+                 or diamonds
+  B              Dragon Strike: the shop, while its sign is on the screen
+  H              Dragon Strike: use a first-aid kit
+  Tab            Hold for the score sheet
+  A D / arrows   After a loss: watch the next or the previous team mate
+  T              Automatic fire, Dragon Strike only
+  Space          Skip the countdown or a film of the mission
+  Esc            Record and settings, go back, or close a window
+  Esc > SETTING  Volume and mouse speed
+  Esc > RECORD   Radar, hints and Lens Shift, which smooths the aim
+
+MODES
+  Mech Occupy     The point opens after 25 seconds. Hold it to 100 %.
+                  A contested point runs into overtime.
+  Mech Hunt       Destroy the other team or its core. Nobody returns before
+                  the next round. Three rounds win.
+  Energy Taken    Carry the enemy crystal to your own base. Three win.
+  Mech Team       30 kills, or the lead after 10 minutes.
+  Dragon Strike   Clear the waves, then bring down Yogda-Soto. Leave the
+                  orange light on the floor before it bursts into flames. On
+                  Normal and Hard shoot the walking fireballs from afar.
+                  Three shops around the landing area sell other mechs and
+                  first-aid kits. 25 kills in a run make your gun rage. The
+                  first loss is free, the next three heal themselves after
+                  ten seconds, later ones have to be paid within 15 seconds
+                  or the mission is over. The score gives a grade,
+                  and the grade gives up to three free cards. Three missions
+                  a day are rewarded.
+
+ACCOUNT
+  Every match and mission earns experience for your level. The best three
+  of a team earn a gold, silver or bronze medal.
+
+HANGAR
+  MECH       All mechs. A card opens guns, sword, skill and the nine parts.
+             A generation II mech is built from materials and EP.
+  COATING    The original paints and badges
+  FIGHT      Line-ups, mech cores and the rewards of the battle rating
+  DEPOT      Everything you own. Spare items turn into EP.
+  REPAIR     Damage from matches. Time, gold or gems bring a mech back.
+  SHOP       Material packs, guns, skills and paints
+  + beside gold, gems or EP adds free resources for this offline copy.
+  ? opens the original guide pages.
+
+Offline reconstruction from the 4.9.18 client for private use. The profile
+stays on this PC. There is no server, no account and no real purchase.

@@ -1,0 +1,116 @@
+{
+  "tableSource": "20261213T063144060151Z",
+  "bundles": {
+    "scene/jijia_pvp_nengyuanzhan": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "67962167f1f10af22a26d04e273f841a72726f6802e251d6e5b01df2944889b3",
+      "crc": 1288771589,
+      "bytes": 8462780
+    },
+    "scene/mech_pvp_ow_test": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "32c9143c992c3c7ae170c57ec2cfbaab66661df8a590a240d3930a0c2dec6386",
+      "crc": 2944533971,
+      "bytes": 5139777
+    },
+    "scene/mech_pvp_junxieku": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "669988498c6464d2b35ec8f709f6b55a5b0e1ca6dd857b08b5469dead8eb0b2b",
+      "crc": 3942610892,
+      "bytes": 6979910
+    },
+    "scene/mech_pvp_iceworld": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "2605ffa14c8c3bd8a66da95982462911fb1f3883de08ebd7a3741fbb7cc0cac1",
+      "crc": 1383825840,
+      "bytes": 6113393
+    },
+    "scene/mech_pvp_city": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "3945aba41a90ab176d056f758c01441cdff395453bb373f5ce8bac29496f3675",
+      "crc": 3450749101,
+      "bytes": 10723522
+    },
+    "scene/mech_pvp_city_ctf": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "500da9aa5432f1fa2271c6bd2fe6f67856aaf77581b6a72c205bde5a58a76972",
+      "crc": 2276985187,
+      "bytes": 8355390
+    }
+  },
+  "parts": [
+    2.0,
+    1.1,
+    1.1,
+    0.75,
+    1.05,
+    1.0,
+    0.6
+  ],
+  "upkeep": {
+    "max": 2000,
+    "perMinute": 10,
+    "perDeath": 10,
+    "points": 5,
+    "seconds": 60,
+    "gold": 10.0,
+    "gems": 0.1
+  },
+  "boxes": [
+    {
+      "id": 35,
+      "type": 0,
+      "value": 35,
+      "life": 100,
+      "reach": 2.0
+    },
+    {
+      "id": 36,
+      "type": 0,
+      "value": 50,
+      "life": 100,
+      "reach": 2.0
+    },
+    {
+      "id": 37,
+      "type": 1,
+      "value": 35,
+      "life": 100,
+      "reach": 2.0
+    },
+    {
+      "id": 38,
+      "type": 1,
+      "value": 50,
+      "life": 100,
+      "reach": 2.0
+    },
+    {
+      "id": 39,
+      "type": 2,
+      "value": 100,
+      "life": 100,
+      "reach": 2.0
+    }
+  ],
+  "counts": {
+    "parts": 7,
+    "weapons": 274,
+    "blades": 45,
+    "skills": 119,
+    "jets": 29,
+    "monsters": 29,
+    "stages": 6,
+    "supplies": 5,
+    "boxes": 5,
+    "rewards": 11
+  },
+  "spawnError": {
+    "Energy": 2.1e-05,
+    "Headquarters": 1.1e-05,
+    "Depot": 1e-05,
+    "Service": 1.8e-05,
+    "Griffin": 2.6e-05,
+    "GriffinCTF": 3.8e-05
+  }
+}

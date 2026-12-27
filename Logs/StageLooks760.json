@@ -1,0 +1,4275 @@
+{
+  "Energy": {
+    "scene": "jijia_pvp_nengyuanzhan",
+    "sections": [
+      {
+        "material": "jijia_nyz_01",
+        "picture": "Surface40",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -152.3,
+          -3.0,
+          -89.9
+        ],
+        "high": [
+          32.6,
+          49.0,
+          89.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 5022
+      },
+      {
+        "material": "jijia_nyz_01",
+        "picture": "Surface40",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -158.8,
+          -19.5,
+          -91.4
+        ],
+        "high": [
+          52.0,
+          49.0,
+          91.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 14848
+      },
+      {
+        "material": "jijia_nyz_dimian04",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -48.5,
+          0.9,
+          -92.2
+        ],
+        "high": [
+          -5.6,
+          5.2,
+          91.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 92
+      },
+      {
+        "material": "jijia_nyz_A01",
+        "picture": "Surface36",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -158.1,
+          -24.8,
+          -82.5
+        ],
+        "high": [
+          46.8,
+          43.3,
+          82.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 14270
+      },
+      {
+        "material": "jijia_nyz_A02",
+        "picture": "Surface43",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -55.0,
+          0.9,
+          -89.8
+        ],
+        "high": [
+          -10.3,
+          8.7,
+          89.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 3508
+      },
+      {
+        "material": "jijia_nyz_qma",
+        "picture": "Surface46",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -53.6,
+          -2.9,
+          -96.4
+        ],
+        "high": [
+          38.9,
+          17.5,
+          96.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1024
+      },
+      {
+        "material": "jijia_nyz_dimian05",
+        "picture": "Surface39",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -48.0,
+          -2.3,
+          -92.3
+        ],
+        "high": [
+          21.8,
+          1.1,
+          92.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 48
+      },
+      {
+        "material": "jijia_nyz_A01",
+        "picture": "Surface36",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -155.7,
+          -24.8,
+          -79.9
+        ],
+        "high": [
+          39.7,
+          43.3,
+          79.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4123
+      },
+      {
+        "material": "jijia_nyz_taikongchang",
+        "picture": "Surface57",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -47.6,
+          -4.3,
+          -60.8
+        ],
+        "high": [
+          40.9,
+          23.7,
+          60.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1488
+      },
+      {
+        "material": "jijia_nyz_A02",
+        "picture": "Surface43",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -73.1,
+          -3.1,
+          -85.1
+        ],
+        "high": [
+          39.4,
+          24.6,
+          84.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 9641
+      },
+      {
+        "material": "Jijia_PVP_Nengyuanzhan",
+        "picture": "Surface38",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -201.6,
+          -43.0,
+          -181.8
+        ],
+        "high": [
+          139.5,
+          129.0,
+          159.3
+        ],
+        "tint": [
+          0.772,
+          0.772,
+          0.772,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 180
+      },
+      {
+        "material": "jijia_nyz_qma",
+        "picture": "Surface46",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -63.0,
+          -4.3,
+          -60.2
+        ],
+        "high": [
+          40.9,
+          13.1,
+          59.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1066
+      },
+      {
+        "material": "jijia_nyz_taikongchang",
+        "picture": "Surface57",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -158.8,
+          -24.8,
+          -44.9
+        ],
+        "high": [
+          40.9,
+          38.3,
+          47.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2533
+      },
+      {
+        "material": "jijia_nyz_by",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -61.7,
+          0.9,
+          -87.9
+        ],
+        "high": [
+          -9.4,
+          8.4,
+          87.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 236
+      },
+      {
+        "material": "jijia_nyz_csdd02",
+        "picture": "Surface47",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -48.1,
+          1.2,
+          -92.4
+        ],
+        "high": [
+          -4.8,
+          8.6,
+          92.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 55
+      },
+      {
+        "material": "jijia_nyz_dimian01",
+        "picture": "Surface48",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -47.5,
+          -2.1,
+          -60.7
+        ],
+        "high": [
+          27.7,
+          1.2,
+          60.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 553
+      },
+      {
+        "material": "jijia_nyz_dimian04",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -45.8,
+          0.9,
+          -38.5
+        ],
+        "high": [
+          -24.7,
+          5.0,
+          -23.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 20
+      },
+      {
+        "material": "jijia_nyz_by",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -48.2,
+          -1.0,
+          -91.9
+        ],
+        "high": [
+          18.4,
+          5.0,
+          91.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 910
+      },
+      {
+        "material": "jijia_nyz_csdd02",
+        "picture": "Surface47",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -37.9,
+          1.2,
+          -87.5
+        ],
+        "high": [
+          -27.2,
+          1.2,
+          -79.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 11
+      },
+      {
+        "material": "jijia_nyz_dimian06",
+        "picture": "Surface41",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -61.8,
+          -2.5,
+          -58.7
+        ],
+        "high": [
+          44.2,
+          1.0,
+          58.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 350
+      },
+      {
+        "material": "jijia_nyz_dimian01",
+        "picture": "Surface48",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -61.8,
+          -2.1,
+          -59.1
+        ],
+        "high": [
+          44.5,
+          1.0,
+          58.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 322
+      },
+      {
+        "material": "Material #7629",
+        "picture": "Surface0",
+        "shader": "Mobile/VertexLit",
+        "light": -1,
+        "kind": 5,
+        "low": [
+          -169.0,
+          -6.0,
+          -151.9
+        ],
+        "high": [
+          99.7,
+          -4.8,
+          116.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 12
+      },
+      {
+        "material": "jijia_nyz_dimian05",
+        "picture": "Surface39",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -21.0,
+          -2.3,
+          -60.2
+        ],
+        "high": [
+          21.8,
+          0.8,
+          -28.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 14
+      },
+      {
+        "material": "jijia_nyz_tx",
+        "picture": "Surface37",
+        "shader": "Particles/Additive",
+        "light": 0,
+        "kind": 1,
+        "low": [
+          -56.1,
+          1.1,
+          -86.3
+        ],
+        "high": [
+          -8.4,
+          4.9,
+          86.0
+        ],
+        "tint": [
+          0.473,
+          0.498,
+          0.559,
+          0.502
+        ],
+        "gain": 1.0,
+        "triangles": 234
+      },
+      {
+        "material": "jijia_nyz_tx",
+        "picture": "Surface37",
+        "shader": "Particles/Additive",
+        "light": 1,
+        "kind": 1,
+        "low": [
+          -50.4,
+          2.8,
+          -2.9
+        ],
+        "high": [
+          -34.1,
+          5.7,
+          2.6
+        ],
+        "tint": [
+          0.473,
+          0.498,
+          0.559,
+          0.502
+        ],
+        "gain": 1.0,
+        "triangles": 28
+      }
+    ],
+    "notes": [
+      [
+        "Cube/",
+        "Material #7629",
+        "no picture"
+      ]
+    ]
+  },
+  "Headquarters": {
+    "scene": "mech_pvp_ow_test",
+    "sections": [
+      {
+        "material": "No Name",
+        "picture": "Surface38",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -133.4,
+          -14.2,
+          -123.8
+        ],
+        "high": [
+          114.1,
+          79.3,
+          123.8
+        ],
+        "tint": [
+          0.325,
+          0.501,
+          0.559,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 544
+      },
+      {
+        "material": "Jijia_PVP_qiang_03",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -38.1,
+          -0.3,
+          -54.3
+        ],
+        "high": [
+          36.0,
+          8.1,
+          36.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1512
+      },
+      {
+        "material": "Jijia_PVP_tieqiang_02",
+        "picture": "Surface35",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -43.2,
+          -4.7,
+          -61.3
+        ],
+        "high": [
+          46.8,
+          10.5,
+          55.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 3618
+      },
+      {
+        "material": "w_shaozhan_c_02",
+        "picture": "Surface27",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -36.1,
+          0.3,
+          -23.0
+        ],
+        "high": [
+          26.7,
+          11.0,
+          43.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 940
+      },
+      {
+        "material": "w_shaozhan_c_07",
+        "picture": "Surface29",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -43.3,
+          -0.1,
+          -42.8
+        ],
+        "high": [
+          48.8,
+          10.0,
+          40.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 3199
+      },
+      {
+        "material": "w_shaozhan_c_01",
+        "picture": "Surface23",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -55.2,
+          -0.3,
+          -60.4
+        ],
+        "high": [
+          49.4,
+          11.2,
+          60.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 6415
+      },
+      {
+        "material": "w_shaozhan_c_03",
+        "picture": "Surface30",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -43.1,
+          -0.4,
+          -38.2
+        ],
+        "high": [
+          40.2,
+          10.2,
+          55.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 541
+      },
+      {
+        "material": "PVP_jijia_dimian_012",
+        "picture": "Surface25",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          1.8,
+          -0.2,
+          -20.3
+        ],
+        "high": [
+          40.1,
+          1.3,
+          11.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 23
+      },
+      {
+        "material": "w_shaozhan_c_03",
+        "picture": "Surface30",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -36.1,
+          -4.6,
+          -60.2
+        ],
+        "high": [
+          48.6,
+          44.2,
+          60.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 7366
+      },
+      {
+        "material": "w_shaozhan_x_01",
+        "picture": "Surface26",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -19.3,
+          -0.0,
+          -34.0
+        ],
+        "high": [
+          39.9,
+          3.7,
+          40.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 40
+      },
+      {
+        "material": "w_shaozhan_c_01",
+        "picture": "Surface23",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -41.5,
+          -0.4,
+          -43.7
+        ],
+        "high": [
+          40.8,
+          10.2,
+          56.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1484
+      },
+      {
+        "material": "w_shaozhan_c_02",
+        "picture": "Surface27",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -36.4,
+          -2.8,
+          -60.7
+        ],
+        "high": [
+          20.5,
+          56.3,
+          61.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2218
+      },
+      {
+        "material": "Jijia_PVP_tieqiang_02",
+        "picture": "Surface35",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -41.3,
+          -4.7,
+          -54.2
+        ],
+        "high": [
+          54.3,
+          16.9,
+          61.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4436
+      },
+      {
+        "material": "w_shaozhan_x_01",
+        "picture": "Surface26",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -36.9,
+          -0.3,
+          -60.1
+        ],
+        "high": [
+          49.3,
+          11.0,
+          60.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 3050
+      },
+      {
+        "material": "Jijia_PVP_tieqiang_01",
+        "picture": "Surface40",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -42.6,
+          -4.7,
+          -51.2
+        ],
+        "high": [
+          53.1,
+          10.9,
+          55.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 708
+      },
+      {
+        "material": "w_shaozhan_c_07",
+        "picture": "Surface29",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -36.3,
+          -0.6,
+          -56.1
+        ],
+        "high": [
+          41.2,
+          13.2,
+          56.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 745
+      },
+      {
+        "material": "Jijia_PVP_tieqiang_01",
+        "picture": "Surface40",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -36.0,
+          -3.1,
+          -38.7
+        ],
+        "high": [
+          45.9,
+          9.0,
+          54.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2412
+      },
+      {
+        "material": "shaozhan_heji",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -42.0,
+          -2.5,
+          -62.7
+        ],
+        "high": [
+          55.1,
+          25.0,
+          62.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 15801
+      },
+      {
+        "material": "shaozhan_heji",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -44.9,
+          -4.6,
+          -56.3
+        ],
+        "high": [
+          19.5,
+          23.4,
+          56.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 3040
+      },
+      {
+        "material": "PVP_jijia_dimian_01",
+        "picture": "Surface28",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -36.9,
+          -0.3,
+          -55.4
+        ],
+        "high": [
+          49.3,
+          0.3,
+          55.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 392
+      },
+      {
+        "material": "Jijia_PVP_qiang_03",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -35.0,
+          -0.3,
+          -55.4
+        ],
+        "high": [
+          37.3,
+          7.4,
+          55.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2234
+      },
+      {
+        "material": "PVP_jijia_dimian_012",
+        "picture": "Surface25",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -19.4,
+          -4.6,
+          -34.0
+        ],
+        "high": [
+          41.5,
+          1.3,
+          40.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 269
+      },
+      {
+        "material": "boli",
+        "picture": "Surface34",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": 1,
+        "kind": 4,
+        "low": [
+          -44.7,
+          4.8,
+          -53.8
+        ],
+        "high": [
+          52.0,
+          21.3,
+          25.7
+        ],
+        "tint": [
+          0.535,
+          0.794,
+          0.846,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 268
+      },
+      {
+        "material": "dimian",
+        "picture": "Surface26",
+        "shader": "Mobile/Particles/Alpha Blended",
+        "light": 1,
+        "kind": 6,
+        "low": [
+          6.5,
+          1.4,
+          -12.7
+        ],
+        "high": [
+          41.1,
+          1.4,
+          7.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 30
+      },
+      {
+        "material": "Standard_7",
+        "picture": "Surface24",
+        "shader": "Mobile/Particles/Alpha Blended",
+        "light": -1,
+        "kind": 6,
+        "low": [
+          -31.7,
+          -4.6,
+          -48.5
+        ],
+        "high": [
+          39.7,
+          1.4,
+          42.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 72
+      }
+    ],
+    "notes": []
+  },
+  "Depot": {
+    "scene": "mech_pvp_junxieku",
+    "sections": [
+      {
+        "material": "jijia_nyz_by",
+        "picture": "Surface24",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -20.9,
+          2.4,
+          -40.2
+        ],
+        "high": [
+          20.5,
+          6.7,
+          40.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 72
+      },
+      {
+        "material": "jijia_nyz_dimian04",
+        "picture": "Surface21",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -34.3,
+          1.8,
+          -40.0
+        ],
+        "high": [
+          35.1,
+          6.7,
+          40.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 28
+      },
+      {
+        "material": "jijia_nyz_A02",
+        "picture": "Surface32",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -28.3,
+          -8.8,
+          -75.1
+        ],
+        "high": [
+          28.1,
+          16.8,
+          75.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4783
+      },
+      {
+        "material": "junxieku_sky",
+        "picture": "Surface27",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -184.9,
+          -48.1,
+          -182.2
+        ],
+        "high": [
+          157.0,
+          124.0,
+          159.7
+        ],
+        "tint": [
+          0.691,
+          0.626,
+          0.615,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 180
+      },
+      {
+        "material": "jijia_nyz_01",
+        "picture": "Surface29",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -30.1,
+          1.4,
+          -44.1
+        ],
+        "high": [
+          28.0,
+          19.0,
+          44.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 6305
+      },
+      {
+        "material": "jijia_nyz_A01",
+        "picture": "Surface25",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -30.8,
+          -2.1,
+          -43.5
+        ],
+        "high": [
+          26.5,
+          17.4,
+          43.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 9540
+      },
+      {
+        "material": "jijia_nyz_dimian05",
+        "picture": "Surface28",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -8.5,
+          1.8,
+          -32.0
+        ],
+        "high": [
+          8.6,
+          1.9,
+          32.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 12
+      },
+      {
+        "material": "jijia_nyz_taikongchang",
+        "picture": "Surface39",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -35.6,
+          -2.1,
+          -34.1
+        ],
+        "high": [
+          36.0,
+          25.4,
+          34.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1783
+      },
+      {
+        "material": "jijia_nyz_A01",
+        "picture": "Surface25",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -35.5,
+          -2.1,
+          -64.4
+        ],
+        "high": [
+          35.5,
+          26.4,
+          64.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4092
+      },
+      {
+        "material": "jijia_nyz_01",
+        "picture": "Surface29",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -35.6,
+          0.7,
+          -66.0
+        ],
+        "high": [
+          35.6,
+          28.8,
+          66.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2189
+      },
+      {
+        "material": "jijia_nyz_qma",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -36.7,
+          -2.6,
+          -18.8
+        ],
+        "high": [
+          36.6,
+          12.6,
+          19.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 196
+      },
+      {
+        "material": "jijia_nyz_A02",
+        "picture": "Surface32",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -23.7,
+          0.7,
+          -62.8
+        ],
+        "high": [
+          23.6,
+          11.2,
+          73.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1759
+      },
+      {
+        "material": "jijia_nyz_taikongchang",
+        "picture": "Surface39",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -35.2,
+          -2.1,
+          -42.2
+        ],
+        "high": [
+          10.5,
+          16.3,
+          42.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 769
+      },
+      {
+        "material": "jijia_nyz_qma",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -34.2,
+          1.2,
+          -22.6
+        ],
+        "high": [
+          34.1,
+          9.5,
+          23.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 64
+      },
+      {
+        "material": "jijia_nyz_dimian06",
+        "picture": "Surface30",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -26.2,
+          1.8,
+          -65.1
+        ],
+        "high": [
+          26.0,
+          2.0,
+          65.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 88
+      },
+      {
+        "material": "mech_pvp_junxieku_01",
+        "picture": "Surface23",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -26.8,
+          1.8,
+          -65.1
+        ],
+        "high": [
+          26.6,
+          2.0,
+          65.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 166
+      },
+      {
+        "material": "Jijia_PVP_junxieku",
+        "picture": "Surface0",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          20.9,
+          2.2,
+          62.0
+        ],
+        "high": [
+          21.0,
+          3.4,
+          62.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1
+      },
+      {
+        "material": "jijia_nyz_tx",
+        "picture": "Surface26",
+        "shader": "Particles/Additive",
+        "light": 1,
+        "kind": 1,
+        "low": [
+          -20.9,
+          2.5,
+          -34.5
+        ],
+        "high": [
+          20.8,
+          4.9,
+          35.0
+        ],
+        "tint": [
+          0.559,
+          0.559,
+          0.559,
+          0.502
+        ],
+        "gain": 1.0,
+        "triangles": 4
+      },
+      {
+        "material": "jijia_nyz_tx",
+        "picture": "Surface26",
+        "shader": "Particles/Additive",
+        "light": 0,
+        "kind": 1,
+        "low": [
+          -24.0,
+          2.1,
+          -52.7
+        ],
+        "high": [
+          23.9,
+          7.6,
+          53.2
+        ],
+        "tint": [
+          0.559,
+          0.559,
+          0.559,
+          0.502
+        ],
+        "gain": 1.0,
+        "triangles": 76
+      }
+    ],
+    "notes": [
+      [
+        "mech_pvp_junxieku/pve_jxk47/",
+        "Jijia_PVP_junxieku",
+        "no picture"
+      ]
+    ]
+  },
+  "Service": {
+    "scene": "mech_pvp_iceworld",
+    "sections": [
+      {
+        "material": "jijia_nyz_01",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -88.7,
+          1.2,
+          -51.1
+        ],
+        "high": [
+          92.9,
+          50.6,
+          62.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 3726
+      },
+      {
+        "material": "jijia_nyz_01",
+        "picture": "Surface34",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -53.4,
+          -8.1,
+          -108.6
+        ],
+        "high": [
+          41.9,
+          60.4,
+          65.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4945
+      },
+      {
+        "material": "jijia_nyz_Bulkhead",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          55.2,
+          6.1,
+          0.8
+        ],
+        "high": [
+          77.1,
+          44.3,
+          44.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 448
+      },
+      {
+        "material": "jijia_nyz_B",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          3.5,
+          -1.0,
+          -2.6
+        ],
+        "high": [
+          12.6,
+          8.1,
+          8.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 397
+      },
+      {
+        "material": "iceworld_sky",
+        "picture": "Surface33",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -179.1,
+          -49.3,
+          -179.8
+        ],
+        "high": [
+          164.9,
+          122.7,
+          164.2
+        ],
+        "tint": [
+          0.419,
+          0.419,
+          0.419,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 180
+      },
+      {
+        "material": "jijia_nyz_A_04",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -66.8,
+          -13.4,
+          -116.3
+        ],
+        "high": [
+          -29.9,
+          54.7,
+          -83.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 54
+      },
+      {
+        "material": "jijia_nyz_qma",
+        "picture": "Surface39",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -39.0,
+          1.0,
+          -46.6
+        ],
+        "high": [
+          40.9,
+          13.7,
+          45.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 388
+      },
+      {
+        "material": "jijia_nyz_men",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          12.9,
+          1.3,
+          -53.5
+        ],
+        "high": [
+          55.3,
+          28.9,
+          -4.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1769
+      },
+      {
+        "material": "jijia_nyz_A_04",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -100.7,
+          -23.3,
+          -65.2
+        ],
+        "high": [
+          21.6,
+          44.8,
+          65.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 230
+      },
+      {
+        "material": "jijia_nyz_dimian01",
+        "picture": "Surface41",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -17.0,
+          1.4,
+          -39.7
+        ],
+        "high": [
+          18.8,
+          3.1,
+          38.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 276
+      },
+      {
+        "material": "jijia_nyz_taikongchang",
+        "picture": "Surface46",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -54.0,
+          -13.4,
+          -103.4
+        ],
+        "high": [
+          29.4,
+          49.7,
+          64.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1979
+      },
+      {
+        "material": "jijia_nyz_Bulkhead",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -40.0,
+          5.7,
+          -16.1
+        ],
+        "high": [
+          41.9,
+          10.7,
+          15.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 504
+      },
+      {
+        "material": "jijia_nyz_csdd02",
+        "picture": "Surface40",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -22.5,
+          8.0,
+          -22.4
+        ],
+        "high": [
+          23.8,
+          8.0,
+          22.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 12
+      },
+      {
+        "material": "jijia_nyz_zl",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -15.8,
+          1.4,
+          10.7
+        ],
+        "high": [
+          -12.1,
+          3.7,
+          14.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 496
+      },
+      {
+        "material": "jijia_nyz_by",
+        "picture": "Surface30",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -16.9,
+          1.4,
+          -40.6
+        ],
+        "high": [
+          18.8,
+          6.1,
+          39.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 200
+      },
+      {
+        "material": "jijia_nyz_qma",
+        "picture": "Surface39",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -13.3,
+          -1.3,
+          -57.4
+        ],
+        "high": [
+          15.2,
+          13.9,
+          56.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 184
+      },
+      {
+        "material": "jijia_nyz_dimian06",
+        "picture": "Surface35",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -38.7,
+          1.4,
+          -51.8
+        ],
+        "high": [
+          40.6,
+          3.0,
+          50.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 104
+      },
+      {
+        "material": "mech_pvp_junxieku_01",
+        "picture": "Surface29",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -39.1,
+          1.4,
+          -52.4
+        ],
+        "high": [
+          40.9,
+          3.0,
+          51.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 200
+      },
+      {
+        "material": "jijia_nyz_jz04",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -18.9,
+          1.3,
+          -46.4
+        ],
+        "high": [
+          70.2,
+          11.1,
+          48.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 980
+      },
+      {
+        "material": "jijia_nyz_jz04",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -42.1,
+          2.6,
+          -58.1
+        ],
+        "high": [
+          42.9,
+          12.1,
+          57.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 752
+      },
+      {
+        "material": "jijia_nyz_A01",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -29.3,
+          1.3,
+          -40.4
+        ],
+        "high": [
+          31.1,
+          3.2,
+          38.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 48
+      },
+      {
+        "material": "jijia_nyz_dimian04",
+        "picture": "Surface28",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -20.7,
+          5.6,
+          -17.1
+        ],
+        "high": [
+          22.2,
+          6.6,
+          18.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 14
+      },
+      {
+        "material": "jijia_nyz_dimian04",
+        "picture": "Surface28",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -30.2,
+          1.4,
+          -40.1
+        ],
+        "high": [
+          31.8,
+          6.1,
+          39.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 46
+      },
+      {
+        "material": "Material #7629",
+        "picture": "Surface0",
+        "shader": "Mobile/VertexLit",
+        "light": -1,
+        "kind": 5,
+        "low": [
+          -187.0,
+          -3.9,
+          -197.6
+        ],
+        "high": [
+          180.0,
+          -2.6,
+          169.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 12
+      },
+      {
+        "material": "jijia_nyz_A01",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -17.2,
+          1.3,
+          -31.7
+        ],
+        "high": [
+          19.1,
+          6.3,
+          30.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1164
+      },
+      {
+        "material": "jijia_nyz_B",
+        "picture": "Surface31",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -12.3,
+          -1.0,
+          -43.1
+        ],
+        "high": [
+          14.2,
+          8.1,
+          42.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 827
+      },
+      {
+        "material": "jijia_nyz_taikongchang",
+        "picture": "Surface46",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -77.6,
+          -23.3,
+          -15.7
+        ],
+        "high": [
+          33.4,
+          39.9,
+          63.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1539
+      },
+      {
+        "material": "jijia_nyz_zl",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -11.0,
+          1.3,
+          -19.8
+        ],
+        "high": [
+          12.9,
+          5.9,
+          18.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 566
+      },
+      {
+        "material": "jijia_nyz_tx",
+        "picture": "Surface32",
+        "shader": "Particles/Additive",
+        "light": 0,
+        "kind": 1,
+        "low": [
+          -13.8,
+          1.7,
+          -12.1
+        ],
+        "high": [
+          18.5,
+          5.7,
+          14.8
+        ],
+        "tint": [
+          0.5,
+          0.5,
+          0.5,
+          0.502
+        ],
+        "gain": 1.0,
+        "triangles": 80
+      }
+    ],
+    "notes": [
+      [
+        "Cube/",
+        "Material #7629",
+        "no picture"
+      ]
+    ]
+  },
+  "Griffin": {
+    "scene": "mech_pvp_city",
+    "sections": [
+      {
+        "material": "city_jz01",
+        "picture": "Surface42",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -34.1,
+          0.1,
+          -87.1
+        ],
+        "high": [
+          59.7,
+          12.6,
+          87.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 18566
+      },
+      {
+        "material": "city_jz01",
+        "picture": "Surface42",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -33.7,
+          0.1,
+          -88.6
+        ],
+        "high": [
+          65.1,
+          19.3,
+          88.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 25127
+      },
+      {
+        "material": "Atlas_Signs_D",
+        "picture": "Surface0",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          43.8,
+          2.1,
+          20.3
+        ],
+        "high": [
+          43.9,
+          3.0,
+          23.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4
+      },
+      {
+        "material": "city_zawu",
+        "picture": "Surface33",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -23.7,
+          0.2,
+          -79.9
+        ],
+        "high": [
+          53.6,
+          7.3,
+          80.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 8943
+      },
+      {
+        "material": "city_zawu",
+        "picture": "Surface33",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -21.4,
+          0.2,
+          -77.3
+        ],
+        "high": [
+          50.9,
+          7.3,
+          -14.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 6618
+      },
+      {
+        "material": "city_malu",
+        "picture": "Surface30",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -29.5,
+          0.2,
+          -78.7
+        ],
+        "high": [
+          55.9,
+          1.5,
+          78.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 160
+      },
+      {
+        "material": "city_ggpz",
+        "picture": "Surface32",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -9.3,
+          0.3,
+          -72.9
+        ],
+        "high": [
+          54.6,
+          17.6,
+          79.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 200
+      },
+      {
+        "material": "city_ggpz",
+        "picture": "Surface32",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -9.5,
+          0.3,
+          -78.6
+        ],
+        "high": [
+          53.3,
+          17.7,
+          42.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 427
+      },
+      {
+        "material": "city_banmaxian",
+        "picture": "Surface52",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -27.2,
+          0.2,
+          -76.4
+        ],
+        "high": [
+          43.3,
+          1.6,
+          76.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 572
+      },
+      {
+        "material": "city_xin",
+        "picture": "Surface48",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -18.4,
+          0.4,
+          -12.5
+        ],
+        "high": [
+          -9.2,
+          19.7,
+          12.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 574
+      },
+      {
+        "material": "city_gelou",
+        "picture": "Surface41",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          3.0,
+          0.2,
+          -21.7
+        ],
+        "high": [
+          7.2,
+          14.1,
+          21.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 3438
+      },
+      {
+        "material": "city_dm0A",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -36.5,
+          0.0,
+          -82.3
+        ],
+        "high": [
+          60.5,
+          1.8,
+          82.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2821
+      },
+      {
+        "material": "city_dimian02",
+        "picture": "Surface45",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -42.7,
+          0.3,
+          -91.9
+        ],
+        "high": [
+          60.2,
+          1.8,
+          91.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 168
+      },
+      {
+        "material": "city_dimian02",
+        "picture": "Surface45",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -5.9,
+          0.3,
+          -23.5
+        ],
+        "high": [
+          35.3,
+          0.4,
+          23.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 6
+      },
+      {
+        "material": "city_dm0A",
+        "picture": "Surface37",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -8.7,
+          0.2,
+          -24.1
+        ],
+        "high": [
+          35.9,
+          0.5,
+          24.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 336
+      },
+      {
+        "material": "city_xin",
+        "picture": "Surface48",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -15.9,
+          0.4,
+          -5.2
+        ],
+        "high": [
+          -8.8,
+          4.0,
+          5.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 110
+      },
+      {
+        "material": "city_sky",
+        "picture": "Surface39",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -186.5,
+          -14.0,
+          -212.0
+        ],
+        "high": [
+          232.8,
+          146.4,
+          212.3
+        ],
+        "tint": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 198
+      },
+      {
+        "material": "city_jiantou",
+        "picture": "Surface47",
+        "shader": "Legacy Shaders/Transparent/Diffuse",
+        "light": 0,
+        "kind": 7,
+        "low": [
+          17.8,
+          0.6,
+          -54.4
+        ],
+        "high": [
+          31.5,
+          1.6,
+          54.1
+        ],
+        "tint": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "gain": 1.0,
+        "triangles": 16
+      }
+    ],
+    "notes": [
+      [
+        "mech_pvp_city/city_01101/",
+        "Atlas_Signs_D",
+        "no picture"
+      ],
+      [
+        "mech_pvp_city/city_0195/",
+        "Atlas_Signs_D",
+        "no picture"
+      ]
+    ]
+  },
+  "GriffinCTF": {
+    "scene": "mech_pvp_city_ctf",
+    "sections": [
+      {
+        "material": "city_jz01",
+        "picture": "Surface51",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -58.6,
+          0.2,
+          -88.6
+        ],
+        "high": [
+          40.6,
+          19.3,
+          88.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 25113
+      },
+      {
+        "material": "city_jz01",
+        "picture": "Surface51",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -58.6,
+          0.1,
+          -87.1
+        ],
+        "high": [
+          40.6,
+          18.2,
+          87.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 18768
+      },
+      {
+        "material": "Atlas_Signs_D",
+        "picture": "Surface0",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          19.3,
+          2.1,
+          20.3
+        ],
+        "high": [
+          19.4,
+          3.0,
+          23.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4
+      },
+      {
+        "material": "city_zawu",
+        "picture": "Surface43",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -48.2,
+          0.2,
+          -79.9
+        ],
+        "high": [
+          29.1,
+          7.3,
+          80.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 15561
+      },
+      {
+        "material": "city_malu",
+        "picture": "Surface40",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -54.0,
+          0.2,
+          -78.7
+        ],
+        "high": [
+          31.4,
+          1.5,
+          78.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 160
+      },
+      {
+        "material": "city_ggpz",
+        "picture": "Surface42",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -33.8,
+          0.3,
+          -72.9
+        ],
+        "high": [
+          30.1,
+          15.1,
+          1.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 44
+      },
+      {
+        "material": "city_ggpz",
+        "picture": "Surface42",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -34.0,
+          0.3,
+          -78.6
+        ],
+        "high": [
+          30.1,
+          17.7,
+          79.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 583
+      },
+      {
+        "material": "city_banmaxian",
+        "picture": "Surface67",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -41.1,
+          0.2,
+          -72.8
+        ],
+        "high": [
+          16.8,
+          1.6,
+          73.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 232
+      },
+      {
+        "material": "city_xin",
+        "picture": "Surface61",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -42.9,
+          0.4,
+          -12.5
+        ],
+        "high": [
+          -33.7,
+          19.7,
+          12.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 574
+      },
+      {
+        "material": "city_gelou",
+        "picture": "Surface50",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -21.5,
+          0.2,
+          -21.7
+        ],
+        "high": [
+          -17.3,
+          14.1,
+          -17.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1720
+      },
+      {
+        "material": "city_dm0A",
+        "picture": "Surface46",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -54.8,
+          0.0,
+          -82.3
+        ],
+        "high": [
+          36.0,
+          1.7,
+          20.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1590
+      },
+      {
+        "material": "city_dimian02",
+        "picture": "Surface56",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -67.2,
+          0.3,
+          -66.7
+        ],
+        "high": [
+          12.4,
+          1.6,
+          20.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 57
+      },
+      {
+        "material": "city_gelou",
+        "picture": "Surface50",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -21.5,
+          0.2,
+          17.5
+        ],
+        "high": [
+          -17.3,
+          14.1,
+          21.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1718
+      },
+      {
+        "material": "city_dm0A",
+        "picture": "Surface46",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -61.0,
+          0.1,
+          -80.0
+        ],
+        "high": [
+          36.0,
+          1.8,
+          82.4
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1567
+      },
+      {
+        "material": "city_dimian02",
+        "picture": "Surface56",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -61.0,
+          0.3,
+          -91.9
+        ],
+        "high": [
+          35.7,
+          1.8,
+          91.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 117
+      },
+      {
+        "material": "city_banmaxian",
+        "picture": "Surface67",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -51.7,
+          0.2,
+          -76.4
+        ],
+        "high": [
+          18.8,
+          1.5,
+          76.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 340
+      },
+      {
+        "material": "city_xin",
+        "picture": "Surface61",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -40.4,
+          -1.4,
+          -6.3
+        ],
+        "high": [
+          -0.8,
+          4.0,
+          6.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 220
+      },
+      {
+        "material": "solo_sm_sky",
+        "picture": "Surface49",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -388.8,
+          -128.1,
+          -399.4
+        ],
+        "high": [
+          411.1,
+          271.8,
+          400.4
+        ],
+        "tint": [
+          0.588,
+          0.588,
+          0.588,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 180
+      },
+      {
+        "material": "city_jiantou",
+        "picture": "Surface60",
+        "shader": "Legacy Shaders/Transparent/Diffuse",
+        "light": 0,
+        "kind": 7,
+        "low": [
+          -6.7,
+          0.6,
+          -54.4
+        ],
+        "high": [
+          6.9,
+          1.6,
+          54.1
+        ],
+        "tint": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "gain": 1.0,
+        "triangles": 16
+      }
+    ],
+    "notes": [
+      [
+        "mech_pvp_city/city_01101/",
+        "Atlas_Signs_D",
+        "no picture"
+      ],
+      [
+        "mech_pvp_city/city_0195/",
+        "Atlas_Signs_D",
+        "no picture"
+      ]
+    ]
+  },
+  "Dragon": {
+    "scene": "pve_mechkill_dragon",
+    "sections": [
+      {
+        "material": "19 - Default",
+        "picture": "Surface0",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": 0,
+        "kind": 4,
+        "low": [
+          -4.0,
+          -11.9,
+          -12.5
+        ],
+        "high": [
+          4.2,
+          -2.8,
+          18.8
+        ],
+        "tint": [
+          0.279,
+          0.583,
+          1.0,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 216
+      },
+      {
+        "material": "huangqiang_01",
+        "picture": "Surface109",
+        "shader": "Unlit/Texture Colored",
+        "light": 0,
+        "kind": 10,
+        "low": [
+          -62.5,
+          -13.2,
+          -46.8
+        ],
+        "high": [
+          62.5,
+          29.1,
+          51.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 10480
+      },
+      {
+        "material": "02",
+        "picture": "Surface93",
+        "shader": "Unlit/Texture Colored",
+        "light": 0,
+        "kind": 10,
+        "low": [
+          -63.2,
+          -13.2,
+          -43.3
+        ],
+        "high": [
+          63.2,
+          55.6,
+          51.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 8782
+      },
+      {
+        "material": "jijia_pve_he02",
+        "picture": "Surface158",
+        "shader": "Unlit/Texture Colored",
+        "light": 0,
+        "kind": 10,
+        "low": [
+          -62.7,
+          -13.2,
+          -44.9
+        ],
+        "high": [
+          62.7,
+          36.9,
+          49.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 8218
+      },
+      {
+        "material": "baiguandao",
+        "picture": "Surface161",
+        "shader": "Unlit/Texture Colored",
+        "light": 0,
+        "kind": 10,
+        "low": [
+          -53.8,
+          -13.2,
+          -31.7
+        ],
+        "high": [
+          53.8,
+          6.0,
+          37.9
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1854
+      },
+      {
+        "material": "3056dome",
+        "picture": "Surface153",
+        "shader": "Mobile/Unlit (Supports Lightmap)",
+        "light": -1,
+        "kind": 12,
+        "low": [
+          -378.3,
+          -53.2,
+          -304.4
+        ],
+        "high": [
+          379.2,
+          176.4,
+          447.1
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 162
+      },
+      {
+        "material": "jijia_pve_he 1",
+        "picture": "Surface152",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          5.2,
+          -0.2,
+          -30.5
+        ],
+        "high": [
+          5.9,
+          1.2,
+          -30.3
+        ],
+        "tint": [
+          0.778,
+          0.848,
+          0.897,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 2062
+      },
+      {
+        "material": "zhutiqiang_01",
+        "picture": "Surface139",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -61.1,
+          -50.6,
+          -35.0
+        ],
+        "high": [
+          61.1,
+          31.1,
+          51.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2348
+      },
+      {
+        "material": "shuiniqiang_01",
+        "picture": "Surface97",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -68.0,
+          -50.5,
+          -43.6
+        ],
+        "high": [
+          68.0,
+          22.9,
+          47.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1206
+      },
+      {
+        "material": "toutie",
+        "picture": "Surface103",
+        "shader": "Legacy Shaders/Transparent/Cutout/Diffuse",
+        "light": 0,
+        "kind": 8,
+        "low": [
+          -53.3,
+          -0.8,
+          -31.6
+        ],
+        "high": [
+          53.3,
+          4.2,
+          38.2
+        ],
+        "tint": [
+          0.502,
+          0.502,
+          0.502,
+          1.0
+        ],
+        "gain": 0.5,
+        "triangles": 760
+      },
+      {
+        "material": "PVP_jijia_dimian_01",
+        "picture": "Surface167",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -61.2,
+          -0.8,
+          -45.6
+        ],
+        "high": [
+          62.6,
+          -0.8,
+          42.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 144
+      },
+      {
+        "material": "shan_02",
+        "picture": "Surface111",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": 0,
+        "kind": 4,
+        "low": [
+          -276.8,
+          3.7,
+          99.5
+        ],
+        "high": [
+          -90.4,
+          189.2,
+          310.0
+        ],
+        "tint": [
+          0.455,
+          0.541,
+          0.625,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 106
+      },
+      {
+        "material": "shuiniqiang_01",
+        "picture": "Surface97",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -65.8,
+          -50.3,
+          -44.7
+        ],
+        "high": [
+          66.1,
+          27.2,
+          50.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2928
+      },
+      {
+        "material": "13 - Default",
+        "picture": "Surface158",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -175.2,
+          16.1,
+          -172.9
+        ],
+        "high": [
+          165.9,
+          112.7,
+          101.6
+        ],
+        "tint": [
+          0.332,
+          0.409,
+          0.537,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 153
+      },
+      {
+        "material": "huangqiang_01",
+        "picture": "Surface109",
+        "shader": "Unlit/Texture Colored",
+        "light": 1,
+        "kind": 10,
+        "low": [
+          -13.9,
+          -0.8,
+          -48.2
+        ],
+        "high": [
+          13.9,
+          58.1,
+          -29.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2297
+      },
+      {
+        "material": "jijia_pve_he",
+        "picture": "Surface152",
+        "shader": "Unlit/Texture Colored",
+        "light": 0,
+        "kind": 10,
+        "low": [
+          -9.6,
+          -1.3,
+          -34.1
+        ],
+        "high": [
+          9.6,
+          -0.1,
+          27.5
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2232
+      },
+      {
+        "material": "shan_02",
+        "picture": "Surface111",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": 1,
+        "kind": 4,
+        "low": [
+          95.7,
+          3.7,
+          92.5
+        ],
+        "high": [
+          290.7,
+          189.2,
+          295.5
+        ],
+        "tint": [
+          0.455,
+          0.541,
+          0.625,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 106
+      },
+      {
+        "material": "zhutiqiang_01",
+        "picture": "Surface139",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -19.8,
+          -1.0,
+          -46.8
+        ],
+        "high": [
+          19.8,
+          68.2,
+          -29.3
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 4333
+      },
+      {
+        "material": "shan_01",
+        "picture": "Surface111",
+        "shader": "Mobile/VertexLit",
+        "light": 1,
+        "kind": 0,
+        "low": [
+          -101.3,
+          -125.4,
+          40.8
+        ],
+        "high": [
+          105.1,
+          86.7,
+          460.6
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1050
+      },
+      {
+        "material": "shan_01",
+        "picture": "Surface111",
+        "shader": "Mobile/VertexLit",
+        "light": 0,
+        "kind": 0,
+        "low": [
+          -72.5,
+          -54.4,
+          31.6
+        ],
+        "high": [
+          72.5,
+          40.7,
+          64.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 276
+      },
+      {
+        "material": "19 - Default",
+        "picture": "Surface0",
+        "shader": "GWebtop/Environment/Self-illumination",
+        "light": -1,
+        "kind": 4,
+        "low": [
+          -31.0,
+          -0.4,
+          -12.5
+        ],
+        "high": [
+          31.0,
+          -0.4,
+          20.8
+        ],
+        "tint": [
+          0.279,
+          0.583,
+          1.0,
+          1.0
+        ],
+        "gain": 1.3,
+        "triangles": 424
+      },
+      {
+        "material": "jijia_pve_he02",
+        "picture": "Surface158",
+        "shader": "Unlit/Texture Colored",
+        "light": -1,
+        "kind": 10,
+        "low": [
+          -18.3,
+          -0.5,
+          7.5
+        ],
+        "high": [
+          18.3,
+          -0.3,
+          12.7
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 690
+      },
+      {
+        "material": "baiguandao",
+        "picture": "Surface161",
+        "shader": "Unlit/Texture Colored",
+        "light": -1,
+        "kind": 10,
+        "low": [
+          -41.6,
+          -11.7,
+          -17.3
+        ],
+        "high": [
+          41.6,
+          -0.3,
+          22.2
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2490
+      },
+      {
+        "material": "huangqiang_01",
+        "picture": "Surface109",
+        "shader": "Unlit/Texture Colored",
+        "light": -1,
+        "kind": 10,
+        "low": [
+          -34.9,
+          -0.4,
+          -12.7
+        ],
+        "high": [
+          34.9,
+          -0.3,
+          21.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 488
+      },
+      {
+        "material": "02",
+        "picture": "Surface93",
+        "shader": "Unlit/Texture Colored",
+        "light": -1,
+        "kind": 10,
+        "low": [
+          -39.3,
+          -0.9,
+          -14.6
+        ],
+        "high": [
+          39.3,
+          -0.3,
+          22.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 1856
+      },
+      {
+        "material": "16 - Default 1",
+        "picture": "Surface98",
+        "shader": "GWebtop/Environment/Scroll 2 Layers Blended",
+        "light": -1,
+        "kind": 2,
+        "low": [
+          -67.7,
+          -58.5,
+          21.0
+        ],
+        "high": [
+          68.0,
+          -1.9,
+          33.7
+        ],
+        "tint": [
+          0.985,
+          0.985,
+          0.985,
+          1.0
+        ],
+        "gain": 1.0,
+        "triangles": 120
+      },
+      {
+        "material": "{F622D147-B0B9-4DE0-96C0-FE7641492EE1}",
+        "picture": "Surface0",
+        "shader": "Self-Illumin/AngryBots/InterlacePatternBlend",
+        "light": -1,
+        "kind": 11,
+        "low": [
+          -67.8,
+          -58.6,
+          21.0
+        ],
+        "high": [
+          68.1,
+          -2.0,
+          33.8
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 120
+      },
+      {
+        "material": "s_lavavalley_02",
+        "picture": "Surface0",
+        "shader": "GWebtop/Environment/Scroll 2 Layers Blended",
+        "light": -1,
+        "kind": 2,
+        "low": [
+          -67.4,
+          -58.4,
+          20.8
+        ],
+        "high": [
+          67.9,
+          -1.8,
+          33.9
+        ],
+        "tint": [
+          0.934,
+          0.753,
+          0.687,
+          1.0
+        ],
+        "gain": 1.0,
+        "triangles": 120
+      },
+      {
+        "material": "16 - Default",
+        "picture": "Surface154",
+        "shader": "GWebtop/Environment/Scroll 2 Layers Blended",
+        "light": -1,
+        "kind": 2,
+        "low": [
+          -65.1,
+          -49.5,
+          -23.1
+        ],
+        "high": [
+          40.7,
+          -49.5,
+          550.0
+        ],
+        "tint": [
+          0.985,
+          0.985,
+          0.985,
+          1.0
+        ],
+        "gain": 1.0,
+        "triangles": 2
+      },
+      {
+        "material": "{F622D147-B0B9-4DE0-96C0-FE7641492EE1} 1",
+        "picture": "Surface0",
+        "shader": "Self-Illumin/AngryBots/InterlacePatternBlend",
+        "light": -1,
+        "kind": 11,
+        "low": [
+          -65.1,
+          -49.8,
+          -23.1
+        ],
+        "high": [
+          40.7,
+          -49.8,
+          550.0
+        ],
+        "tint": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": 1.0,
+        "triangles": 2
+      },
+      {
+        "material": "s_lavavalley_01",
+        "picture": "Surface0",
+        "shader": "GWebtop/Environment/Scroll 2 Layers Blended",
+        "light": -1,
+        "kind": 2,
+        "low": [
+          -65.1,
+          -48.6,
+          -23.1
+        ],
+        "high": [
+          40.7,
+          -48.6,
+          550.0
+        ],
+        "tint": [
+          0.934,
+          0.753,
+          0.687,
+          1.0
+        ],
+        "gain": 1.0,
+        "triangles": 2
+      }
+    ],
+    "notes": [
+      [
+        "Items/Plate_2_Base/Group61639/Shape14/",
+        "19 - Default",
+        "no picture"
+      ],
+      [
+        "Items/Plate_1_Base/Group02/Shape13/",
+        "19 - Default",
+        "no picture"
+      ],
+      [
+        "PVE_Mechkill_Dragon_Map/Dragon_Fight/Texiao/Yanjiang04/Yanjiang03/",
+        "{F622D147-B0B9-4DE0-96C0-FE7641492EE1}",
+        "no picture"
+      ],
+      [
+        "PVE_Mechkill_Dragon_Map/Dragon_Fight/Texiao/Yanjiang01/",
+        "s_lavavalley_02",
+        "no picture"
+      ],
+      [
+        "PVE_Mechkill_Dragon_Map/Dragon_Fight/Texiao/Yanjiang01/Yanjiang03/",
+        "{F622D147-B0B9-4DE0-96C0-FE7641492EE1}",
+        "no picture"
+      ],
+      [
+        "PVE_Mechkill_Dragon_Map/Dragon_Fight/Texiao/Yanjiang04/",
+        "s_lavavalley_02",
+        "no picture"
+      ],
+      [
+        "BasicScene/DimianYanjiang/DimianYanjiang02/",
+        "{F622D147-B0B9-4DE0-96C0-FE7641492EE1} 1",
+        "no picture"
+      ],
+      [
+        "BasicScene/DimianYanjiang/",
+        "s_lavavalley_01",
+        "no picture"
+      ]
+    ]
+  }
+}

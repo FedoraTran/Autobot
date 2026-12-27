@@ -1,0 +1,40 @@
+# Unity generated files
+/Library/
+/Temp/
+/Obj/
+/obj/
+/UserSettings/
+/Build/
+/Builds/
+/.vs/
+/.idea/
+/.vscode/
+*.csproj
+*.sln
+*.user
+*.suo
+
+# Local logs and tooling
+/Logs/*
+!/Logs/*.json
+!/Logs/MechFeatures-*.txt
+!/Logs/Release-*.txt
+!/Logs/Mechanics-*.md
+!/Logs/Verification-0.14.0.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Original packages and local snapshots
+*.apk
+*.xapk
+*.aab
+*.tar
+*.zip
+*.docx
+.DS_Store
+Thumbs.db

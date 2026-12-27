@@ -1,0 +1,192 @@
+# Mech Front 0.12.0
+
+A local Unity game for Windows x64. The two activities are mech battles with nine bots and a solo Dragon Strike Ops raid. The player uses its own C# code. It runs without a mobile emulator, Android package, sign-in or game server.
+
+## Changes in 0.12.0
+
+Combat now follows the original 4.9.18 rules. Sources are its config tables, the in-game guide, two attribute pages read from the live client and frame-by-frame readings of recorded matches. [Mechanics-0.12.0.md](Logs/Mechanics-0.12.0.md) holds the evidence.
+
+- Live rounds wear armour and pierce only when their AP rating reaches the plate thickness. Explosions ignore armour.
+- Weapon, legs, skill and cockpit break and repair themselves. Armour and health never regenerate.
+- Speeds, ranges and blast radii use metres on each map's scale. A shield spends energy and leaves the gun usable.
+- Health, armour and energy boxes, mech durability, repair bays and instant repair are in.
+- Fight for Energy: carrying adds 10 percent health and armour and locks the jets. A score needs your own crystal at home, and both crystals return after 30 seconds.
+- A spent jet refills at once while another charge is left. The recover delay applies only after the last one.
+
+Still estimates: the 0.66 armour wear factor, armour left unchanged by piercing hits, the 10 percent penalty of a damaged mech, which torso hits wear the skill, the crystal lock time and the meaning of the remaining MechFlag values. Box models and broken-part icons are drawn for this project. The raid keeps its armour-first damage rule.
+
+## Changes in 0.11.0
+
+Open **MECH**, select a chassis and choose its skill or any of the nine part slots. **EQUIPMENT > SLOTS** reaches the same screen from a raid loadout. **DEPOT > EQUIP** opens the parts of the selected chassis. The skill panel shows stock, owned advanced and eligible HOT variants. Select **BUY**, confirm the price in local gems, then choose **EQUIP**. Slots remember separate choices for both generations. Refit the latest stock part to resume automatic part progression.
+
+**+ RESOURCES > ADD GEAR** grants the 261 advanced parts and 73 non-HOT bag skills. Use the normal level gates and HOT purchase controls for the other 14 abilities. **DEPOT > MECH CORE** enables three sockets, manual removal and quick installation. Each generation unlocks its corresponding core at level 28. Existing local profiles keep their legacy bonus until they install a chip.
+
+The hit volumes follow animated joints on eight garage bodies, four raid enemies and the dragon. The Hunter-E rig includes its original unweighted head joint. Shooting preserves the walking cycle, melee follows its attack phase and the hover and rocket stances select their supplied animation groups. Floating Grenade uses the verified A01 and A02 meshes and the two sound cues. See [the feature review](Logs/MechFeatures-0.11.0.txt) for evidence, original menu coverage, deviations and the model inventory correction.
+
+`Tools/import_mech_extra.py` regenerates the extended combat data from the preserved BlueStacks-760 archive. `Tools/audit_mech_mode.py` indexes the supplied packages and device inventories without game server access. Both take the archive directory as their first argument. Keep the original snapshots and their siblings in place. The source ZIP includes generated runtime resources and review logs. Raw device data stays outside the project.
+
+## Changes in 0.10.0
+
+**PVE → SELECT MECH → QUICK BATTLE** deploys a serviceable garage suit. The eight full-body cards show the current generation, level and durability. The selected mech keeps its garage weapon, skill, upgrades, coating and core. Its stats, skill, sight and HP/AP survive a respawn. Its record receives mission EXP and wear. Choosing a solo suit leaves the six saved PvP slots in place. The current selection is shared with the hangar.
+
+**EQUIPMENT** opens the active build. Hellfire alone has the optional **CLASSIC KIT** for the original raid sequence and fixed raid equipment. **USE MY GEAR** restores its garage build. The special preset never replaces saved equipment.
+
+The visible PvP suits and garage raid deployments now attach the primary to `Bone_S_weapon`. The item follows the hand's rotation. The grip center uses the right palm of the selected skeleton, including clips with a different wrist offset. The six-part model retains its own handle. Other third-person items use the isolated handle surface from the supplied deployment scene. The cockpit uses separate visual framing for rotary and standard items and for the classic raid view. The sight ray stays independent of the view model.
+
+The lobby uses the game button textures. The store now uses the scene's shore background, item grades from the mech tables and live quantity pricing. The mission hall shows the selected suit and difficulty. The two CTF pedestal meshes, team markers and four control point states come from the supplied scenes. Other changes include animated hit flashes, bot dash and hover effects, projected raid damage, an adjusted A04 silhouette and 15 additional sound cues. See `Logs/Scene760.json` and `Logs/Presentation760.json` for provenance.
+
+The source tables only define one special raid suit. Garage deployments on this mission are a PC extension. The raid scales garage primary damage using the damage-per-second ratio between the raid and Hunter-E stock Gatling-3 entries. The rocket power ratio sets the scale for damage skills. Wave progression still uses the raid level table. A shotgun trigger pull resolves its pellets together. Placement devices target raid actors. The deployment camera and motion are retargeted onto the selected skeleton while keeping its own limb lengths. Mesh reconstruction, animation retargeting, effect timing, projectile behavior and encounter balance remain approximations.
+
+## Changes in 0.9.1
+
+Open **+ RESOURCES** in the lobby or shop. Choose one currency or **ADD ALL** for 250,000 Gold, 50,000 Gems and 1,000,000 EP. Each click saves the updated balance in the current local profile. Use **DONE** or Esc to return. The shop remembers the category, page and quantity. Select a product again to start a new purchase. This feature is free and offline. Equipment requirements still apply. Repeated additions stop at 999,999,999 per currency and preserve any higher balance from other sources.
+
+Gatling-3 uses separate A01 and A02 models for PvP and A04 in Dragon Strike Ops. The game selects the visual using the equipped model ID. The combat and third-person views use the same three-part art. Gatling-6 and the landing cinematic retain their previous models. The archived installation lacks the native first-person meshes. The replacement art uses the supplied item silhouettes and colors. A04 uses sketch 3 with colors from the fourth illustration in the same series. The older Held3 export remains available in the project for reference.
+
+## Earlier releases
+
+### Changes in 0.9.0
+
+- **MECH** opens the hangar chart. Drag the rows and columns, filter by chassis class, then open a card for the rotating preview, attributes, parts, gear and XP. Inspecting a different chassis preserves the active lineup. G.I and G.II are playable. G.III is a placeholder.
+- The combat loadout uses adapted geometry from `RW_6Gatlin_A04` and `RW_4RPG_A01` in the Lava Base descent. Separate moving parts let the three- and six-section variants share a housing. The landing keeps its original gear. The playable Hellfire uses the three-section version and switches to a white ten-cell model for the raid salvo. The combat variant, white model and attachment positions are PC adaptations.
+- The installed data lacks 31 distinct first-person model bundles referenced by the inspected loadouts. See `Logs/Equipment760.json` for the specific keys and the origin of each exported shape. Other equipment and the AP Sword use 3D profiles reconstructed from inventory illustrations. The mine combines archived geometry with inventory art. Handheld devices disappear on placement. The shield border and energy glow use the game's emission textures with locally chosen tint and intensity.
+- Optical Camo hides Siren from opponents and equips the AP Sword until energy runs out. Press **Q** or right-click to start, then hold **F** or the left mouse button to repeat swings. The blade makes one hit check per target at the configured contact time. The rapid part of the animation lasts 0.134 seconds, a PC timing choice. The primary returns automatically.
+- PvP primary shots travel past teammates and stop at cover. The PC simulation uses a minimum primary range of 240 world units and straight trajectories. The imported records remain unchanged.
+- Skill energy fills from the bottom along a 270-degree arc. There is no remaining-time counter. G.I dash lights up from the top down. G.II shows the white recovery ring. The radar has an eight-unit left margin. Only Energy Taken has a crystal control.
+
+### Changes in 0.8.0
+
+- In PvP the left mouse button controls primary fire. Pressing T has no effect. Dragon Strike Ops retains the T toggle. A reserve selection closes immediately and leaves the respawn timer visible without a second roster.
+- All five modes use the same radar, pickup, skill, melee and jet positions. The PC layout follows the supplied Mech Control reference, with the emulator frame and configuration toolbar excluded. The crystal indicator is dimmed outside Energy Taken. Crystal interaction uses E in that mode.
+- Skill images are linked by MechSkill ID. Dragon Strike Ops uses Skill_Middle, the matching reticle, the dragon portrait, the mission timer, layered health sprites and a live radar. Incoming hit indicators follow the source direction.
+- The MechSelect and MechListItem templates provide the new reserve screen. The camera renders the current paint and chassis when a printed card is unavailable. The team strip shows the five deployed allies. PvP shows six full-body cards at once. Empty positions in shorter saved squads are filled for the match from other serviceable chassis. If fewer than six are available, the remaining slots show damaged suits that need repair. The hangar and squad editor display all eight chassis to choose from.
+- Bot defeat now plays the directional fall animation from the matching weight class. Collisions end on defeat. Armor breaks and limb damage trigger separate reactions.
+
+### Changes in 0.7.0
+
+This release imports combat data directly from the installed Android build 760. The asset pack and the verified Unity cache supply the new material. The import does not read videos, screenshots or a separate XAPK.
+
+- The Lava Base descent uses the mesh, UVs, normals, material slots, textures and socket bind matrices of `RW_6Gatlin_A04` and `RW_4RPG_A01`. The two objects disappear when the descent ends. The ground mine and three projectile meshes were exported again and match the earlier geometry byte for byte.
+- The cabin profiles now drive walk offsets, acceleration, braking, turn response and roll. The PC movement code evaluates these parameters on the cockpit rig. The reticle stays centered. The window crack uses `P_JijiaGlass02`. Its position and fade time are local choices.
+- The game's `P_JijiaTail` texture, tint, 0.1-second lifetime, width curve and gradient now drive the active tracer. A sampled line follows simulation time. The existing mode flags still hide generic tracers in PvP. Specialized shell and missile effects are approximations.
+- The deployment, turning and ten draw sounds are game audio. Their playback levels and event timing are tuned for the PC mix.
+
+The installed catalog lists seven cockpit shells and 104 first-person Mech bundles. None of those model files was present in the inspected installation and cache. The PC loadout models and existing cockpit art remain in use. A catalog entry, a texture slot and a complete mesh are tracked separately. For suit `211101`, the primary is `RW_3Gatlin_A04_MainBattle`. Skill `1752001` refers to item `711017` and `RW_6RPG_L_A01_MainBattle`. The 10 visible charge cells are a presentation choice. The ability fires 12 times.
+
+### Changes in 0.6.0
+
+The hangar and PvP use the eight 4.9.18 chassis, their skin weights, bind matrices, textures, and separate motion banks for light, medium and heavy machines. Both generations use their roster's body key. The isolated 4.9.18 cache contains 182 combat clips and six UI clips in these banks. The player selects the relevant tracks at runtime. Drag a chassis to rotate it.
+
+Powerstation and Griffin Mansion each contained eight collision boxes for four moving gates. Those boxes are excluded from the static collision surface while the entrances are open. The original map binaries are unchanged. PvP uses the grounded upper extent and radius from each chassis prefab at the scene scale. The bot map samples the tallest chassis. The separate raid deck keeps its existing controller.
+
+## Play
+
+Run `Build/MechFront/MechFront.exe`, or extract the entire `MechFront-Windows-x64.zip` and run `MechFront.exe`. Keep the data folder and runtime libraries beside the executable. The initial window is 1600 × 900 and can be resized.
+
+In the hangar, select **START**, choose a game type and click the map name to cycle available arenas. Choose **START MATCH**. For Lava Base, choose **PVE**, select the difficulty and click **QUICK BATTLE**. Use **FIGHT** to set up to six squad slots. The hangar, rating, repairs, currency and rewards use a local profile. The historical help pages describe the mobile release.
+
+| Action | PC input |
+| --- | --- |
+| Move, look, fire | WASD, mouse, left mouse button |
+| Activate a skill or raid salvo | Q or right mouse button |
+| Repeat melee during Optical Camo | Hold F or left mouse button |
+| Toggle automatic fire in Dragon Strike Ops | T |
+| Jet boost while moving, melee | Shift, F |
+| Take or drop the crystal | Hold E for 1 second to take it, tap E to drop it |
+| Open portrait picker, select a deployed slot | R, number row or keypad 1–6 |
+| Select a reserve while awaiting respawn | R and click, or 1–6 |
+| Skip the ready countdown or current raid cinematic | Space |
+| Pause, resume, return or ask to exit | Esc |
+
+## Workshop and roster
+
+Click the chassis name or list icon to pick from eight portraits. Drag the lobby model to rotate it. Use **EQUIPMENT** to change the primary and ability. A single item appears at a time in combat. **SHOP** contains 68 listed offers and four additional chips with local EP prices. **DEPOT** lets you exchange materials for EP or use XP cards. **UPGRADE** shows the generation II recipe, including a level gate and materials. The local profile uses MechFront.Hangar.v3 and reads v2 on first load. The v2 save is retained.
+
+## PvP rules
+
+All team matches run offline as five versus five. The HUD selects the score panel, clock, class indicators, progress, crosshair and energy display from the active match and equipment. Let the primary weapon cool between bursts.
+
+| Mode | Arena | Objective |
+| --- | --- | --- |
+| Mech Occupy | Powerstation | Three rounds of up to 300 seconds. Hold the beacon for 120 seconds of uncontested score to reach 100%. |
+| Mech Occupy | Griffin Mansion | One 600-second round with a 180-second hold target. Both Occupy maps unlock the point after 25 seconds. |
+| Mech Hunt | Command Post, Frontline Post, Repair Center | Eliminate the enemy team or deplete its base. Win three of up to five 130-second rounds. |
+| Energy Taken | Griffin Mansion, flag layout | Return three crystals in 480 seconds. Stay at home for 3 seconds to deliver each one. |
+| Mech Team | All five standard arenas | First to 30 kills, or the higher score after 600 seconds. |
+
+The roster has eight families and two generations. Equipment determines the primary attack and special ability. Available effects include hover, optical camouflage, salvos, shielding, a mine and a deployable turret. A separate local selection screen controls deployment and upgrades.
+
+## Dragon Strike Ops
+
+The 935-second raid begins with your selected mech arriving at Lava Base. Clear the six timed spawn points, then defeat Yogda-Soto. Each repair pad works once. Respawn is automatic. The local version starts at the sixth PvE damage tier because the preceding infantry sections are outside this game.
+
+| Difficulty | Rule ID | Enemies before the boss | Boss HP | Boss phases |
+| --- | --- | --- | --- | --- |
+| Easy | 20303 | 44 | 7,020,000 | 4 |
+| Normal | 20302 | 56 | 8,100,000 | 5 |
+| Hard | 20301 | 68 | 9,450,000 | 6 |
+
+The optional Classic Kit record for suit `211101` specifies 5,000 HP, 500 AP, `Gatling-3` (1882101) and `PVE Rocket-12` (1752001). The ten-cell white launcher displays a twelve-shot salvo when activated at 500 charge. The roster's Rocket-8 and Rocket-10 records apply to other loadouts.
+
+## Data and remaining differences
+
+Earlier versions imported the asset pack from the supplied `Crisis-Action_7th-Anniversary_4.9.18.xapk`. `Logs/Archive49-Audit-0.5.0.json` records the archive fingerprint, selected bundle hashes and imported file hashes. `Tools/sound_sources.json` maps 71 audio files to their source bundles. The review indexed 10,249 pack entries and the application's Unity data container.
+
+The common combat interface loads 389 widgets and 203 graphics from the panel index. The 760 importer compares the three shared atlases pixel by pixel and the two shared fonts byte by byte before reuse. Layout anchors are in a 1366 × 768 reference space. Controls keep their proportions as the window changes. Nine PvP crosshairs follow the equipment table. See `Logs/PanelSources760.json` for the file hashes, available clips and missing optional art.
+
+The following details remain local interpretations.
+
+- The game binds active panels and animates gameplay state in C#. Mech Team uses StandardScoreBoard. The ready screen uses role portraits. All eight optional printed selector cards are missing. The roster uses a local camera and the supplied rigs. Two optional skill images are missing, so those skills keep their inventory illustrations. The pickup icon uses the installed `icon_crystal` image. Missing round backplates use the team emblems with the original digits, lines and seven animation tracks.
+- The lobby uses UI_Idle and UI_Stay. The camera, shot framing, timing between gestures, interpolation, material lighting and selection of combat animations are local implementations. Some equipment still uses a mesh derived from item artwork. The raid intro and cockpit are separate from the hangar.
+- Earlier hangar artwork and parts of the raid cockpit retain reference-based visuals.
+- The GameMode bulletTrack flag is interpreted as visibility of a generic tracer. In PvP the generic line is disabled. The three archived projectile shapes use separate flight effects and collision checks. The spread scale, visual trails, hit sections and raid target locking remain approximations. The four unlisted unit chips use local exchange prices.
+- Bot tactics, movement, collision, progression, combat timings and some effects use local logic. Boss attacks use the phase and weight data with three implemented attack patterns and simplified summons. Online services, matchmaking, anti-cheat and mobile purchasing are absent.
+
+## Preserved sources
+
+The original mobile files remain outside this Unity project under `../Tu-lieu`. Earlier imports used the 4.9.18 XAPK and its manifest. The user-provided BlueStacks installation supplied the eight downloaded body bundles. All 17 rig and animation inputs were checked against the manifest by cache identifier, compressed size and uncompressed CRC. See `Logs/UnityRigs-0.6.0.json` and `Logs/MovingDoors-0.6.0.json`. A separate 3.57.3 APK was examined for missing models. See `Index/BodyAudit.json`, `Index/MechIndex.json` and `Index/Archive.sqlite` inside each fingerprinted snapshot. No downloaded Android game code is linked into the Windows runtime.
+
+## Build and verify
+
+Open this project in Unity 6000.4.1f1. Open `Assets/Scenes/MechFront.unity` and enter Play Mode. Choose **Mech Front → Build Windows x64** to build the player. The build entry point is `MechFront.WindowsBuild.Build`. It copies `PLAY.txt` and the Barlow font license into the output directory.
+
+The assets are included. To regenerate the current combat import, use Python 3.12 with UnityPy 1.25.4, Pillow and NumPy from the project directory with Unity closed. The preserved files are outside the source ZIP.
+
+```powershell
+$installed = "../Tu-lieu/DeviceImport/4.9.18/BlueStacks-760"
+python Tools/import_live_combat.py $installed
+python Tools/import_live_panels.py $installed
+python Tools/import_live_hangar.py $installed
+python Tools/import_live_equipment.py $installed
+python Tools/import_live_presentation.py $installed
+python Tools/import_live_objectives.py $installed
+```
+
+The snapshot has an immutable base index, a supplement, SHA-256 records, raw bundles, component trees and decoded views. Its transfer directory contains a searchable SQLite database of the assets and all 438 decoded tables. The verified import skips the cached copies of `initui` and `preload/fightpreload` that failed size and CRC checks. It uses the matching copies inside the installed pack. See `Logs/Combat760.json` for the precise runtime sources and per-mech lookups.
+
+To preserve new downloads after the game has loaded more content, run `python Tools/pull_live.py <path-to-adb.exe> <installed-directory>` while the same Pie64 instance is connected at 127.0.0.1 port 5555. This only reads published game bundles. New transfers land in timestamped subdirectories. Run `Tools/index_mech.py` on a transfer containing the full configuration tables. Run `Tools/complete_live_index.py` on the installed directory for the secondary dependency list. Adding a new mesh to the PC game requires checking its geometry, rig and materials separately.
+
+The commands below document older imports. They are unnecessary for building or updating the current combat pack.
+
+```powershell
+python Tools/import_archive.py "../Tu-lieu/Crisis-Action_7th-Anniversary_4.9.18.xapk"
+python Tools/import_mech_rigs.py "../Tu-lieu/DeviceImport/4.9.18/20261213-053403-898"
+python Tools/import_doors.py "../Tu-lieu/Mech-4.9.18/623b07716849748b"
+```
+
+The importer reads data tables without executing Android code. It refreshes rules, audio, heavy motion, the flag arena, HUD and equipment proxies. Earlier project assets are already included separately.
+
+| Source | Responsibility |
+| --- | --- |
+| `CombatLibrary.cs`, `Assets/Resources/Combat760` | Installed combat assets, motion settings and sound mappings |
+| `Assets/Scripts/Archive49.cs`, `Assets/Resources/Archive49` | Imported match and loadout data |
+| `Workshop.cs`, `WorkshopView.cs`, `HangarView.cs`, `MechHangar.cs` | Equipment, upgrades, store and selection |
+| `Arena.cs`, `FieldEffects.cs` | Route graph, movement bounds and shot effects |
+| `BattleHud.cs`, `CombatControls.cs`, `MechSelect.cs`, `FieldHud.cs`, `RaidHud.cs` | Combat panels, game state and raid cockpit |
+| `FieldGame.cs`, `MatchRules.cs`, `BaseObjective.cs` | Match flow, objectives and input |
+| `Mech.cs`, `MechModel.cs`, `HeavyMotion.cs`, `RaidLoadout.cs`, `ActionArt.cs` | Mech behavior, rigs, motion and first-person equipment |
+| `DragonRaid.cs`, `OwnedRaid.cs`, `DragonBoss.cs`, `RaidSequence.cs` | Hatch timing, raid progression and boss behavior |
+
+The scripts in `Tools/Verification` are Unity Pipeline script-eval snippets for Play Mode on an isolated project copy with a disposable profile. They write captures and reports one directory above that copy. They select chassis and change test state. Keep them outside Assets. The 15 checks cover eleven rule and arena combinations, three raid configurations and a reserve change. `PortraitChecks.cs` measures the visible bounds of 16 chassis portraits, verifies both hangar selectors, and exercises all six battle slots. `GripChecks.cs` checks all 414 loadouts, all 73 landing samples per chassis and generation, and 4:3, 16:9 and 21:9 first-person framing. Its numerical tolerance measures drift relative to the selected palm anchors. The anchors and the first-person framing were fitted locally. The two additional runs exercise a timed bot match and a Normal raid with automated aiming and skill use. The Windows startup check runs the unpacked player separately.
+
+See `Logs/Release-0.10.0.txt`, `Logs/GripChecks-0.10.0.txt`, `Logs/GarageRaidChecks-0.10.0.txt`, `Logs/OwnedRaidChecks-0.10.0.txt`, `Logs/Release-0.9.1.txt`, `Logs/ResourceChecks-0.9.1.txt`, `Logs/RotaryChecks-0.9.1.txt`, `Logs/EquipmentChecks-0.9.1.txt`, `Logs/CombatRulesChecks-0.9.0.txt`, `Logs/Passages-0.6.0.txt` and `Logs/BodyChecks-0.6.0.txt`. The passage checks use Mech.Drive with other actors' controllers disabled. The live bot runs keep all participants active.

@@ -1,0 +1,124 @@
+{
+ "list": [
+  {
+   "name": "120cannon_fire",
+   "level": 0.5
+  },
+  {
+   "name": "23mm_fire",
+   "level": 0.5
+  },
+  {
+   "name": "37mm_fire",
+   "level": 0.5
+  },
+  {
+   "name": "3gatlin_fire",
+   "level": 0.5
+  },
+  {
+   "name": "6gatlin_fire",
+   "level": 0.5
+  },
+  {
+   "name": "bmachinegun_fire",
+   "level": 0.5
+  },
+  {
+   "name": "boss_warning",
+   "level": 2.0
+  },
+  {
+   "name": "cannon_fire",
+   "level": 0.5
+  },
+  {
+   "name": "danger_heavy",
+   "level": 0.15
+  },
+  {
+   "name": "danger_light",
+   "level": 0.15
+  },
+  {
+   "name": "danger_middle",
+   "level": 0.15
+  },
+  {
+   "name": "doublerifle_fire",
+   "level": 0.5
+  },
+  {
+   "name": "engine_heavy",
+   "level": 0.15
+  },
+  {
+   "name": "engine_light",
+   "level": 0.15
+  },
+  {
+   "name": "engine_middle",
+   "level": 0.15
+  },
+  {
+   "name": "guide_24",
+   "level": 1.5
+  },
+  {
+   "name": "guide_26",
+   "level": 3.0
+  },
+  {
+   "name": "gunguard_fire",
+   "level": 0.5
+  },
+  {
+   "name": "howitzer_fire",
+   "level": 0.5
+  },
+  {
+   "name": "mech_fly",
+   "level": 3.0
+  },
+  {
+   "name": "mech_run1",
+   "level": 0.5
+  },
+  {
+   "name": "mech_run2",
+   "level": 0.5
+  },
+  {
+   "name": "mech_run3",
+   "level": 0.5
+  },
+  {
+   "name": "occupy",
+   "level": 2.0
+  },
+  {
+   "name": "rifle_fire",
+   "level": 0.5
+  },
+  {
+   "name": "scorpion_fire_1",
+   "level": 2.0
+  },
+  {
+   "name": "shotgun_fire",
+   "level": 0.5
+  },
+  {
+   "name": "tankman_die",
+   "level": 2.0
+  },
+  {
+   "name": "tankman_fire",
+   "level": 2.0
+  },
+  {
+   "name": "tankman_fire_1",
+   "level": 2.0
+  }
+ ]
+}

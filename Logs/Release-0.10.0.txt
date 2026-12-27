@@ -1,0 +1,20 @@
+Mech Front 0.10.0   /   Windows x64   /   Unity 6000.4.1f1
+
+Garage raid
+PVE > SELECT MECH > QUICK BATTLE uses the current serviceable suit, paint, weapons, skill, core and upgrades. This mode preserves the six PvP lineup positions. EQUIPMENT opens the active loadout and returning from the garage keeps the mission selection. EXP and durability changes go to the deployed suit. Hellfire supports an optional CLASSIC KIT. USE MY GEAR restores the garage loadout.
+
+Character and cockpit
+The combat animation and garage landing now use Bone_S_weapon with the rotation from the archived deployment attachment. Local right-hand anchors compensate for different wrist offsets on the eight bodies and between clips. The original six-part mesh retains its handle. Tools/import_live_equipment.py isolates the handle from the supplied deployment scene for other illustrated items. Grip.bytes contains 414 vertices and 484 triangles. The cockpit uses separate framing for the two lenses and aligns each model's visual endpoint. The crosshair ray is independent. The stand-alone classic landing retains the two original attachments. The original unarmed lobby is unchanged.
+
+Scene and feedback
+Integrated the original crystal pedestals and indicators, control point states, hangar and shop imagery, grade tags, sound cues and projected damage. See Equipment760.json, Scene760.json and Presentation760.json.
+
+Verification
+The 17 check reports contain 174 PASS records. The 33 runtime scripts and 158 Combat760 resources match the isolated QA project by content. Unity ended with no errors or warnings in the QA console. Play Mode stopped, automatic ticks were disabled and the test editor closed normally.
+GripChecks covers 414 equipment rows, 1242 first-person projections in 4:3, 16:9 and 21:9, and 1886 grip samples including 73 frames for each of 16 equipped deployment variants. Anchor deviation measures attachment stability relative to the fitted grip center. It does not measure similarity to a missing game model.
+All 16 base and upgraded raid variants completed the entry, combat, skill and respawn checks. GarageRaidChecks verified 8 level-30 second-generation suits with store equipment and Steel Body. Verification covers 11 map and mode pairings, three classic raid difficulties and a reserve switch. The passage suite passed 932 of 932 movement trials with the other colliders isolated.
+PowerRun reached Results on Powerstation with a 30 to 18 team score. OwnedRaidRun reached Results in Normal with Hunter-E after 512.7 game seconds, 56 enemies and the fifth boss phase. This stationary automated run used aiming assistance, active skill use and 21 respawns. These matches ran in Unity Play Mode with a disposable profile.
+The Windows build succeeded. All 150 archived player files passed CRC and matched the build by SHA-256 after extraction. The extracted player initialized Direct3D 12, remained responsive for 15 seconds and logged no startup errors. The Windows executable received a startup check only.
+
+Scope
+This is a local PC adaptation with bots. The original raid tables supply one fixed raid suit. Garage raid balance, camera framing and retargeting are local choices. The inspected package and cache lack 31 first-person model bundles referenced by the selected equipment, and the complete cabin shells. Reconstructed meshes and visual timing remain approximate. Previous exports and the versioned 0.9.1 packages are retained.

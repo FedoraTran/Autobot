@@ -1,0 +1,33 @@
+MECH FRONT 0.14.0, 27/12/2026
+=============================
+
+Phần lớn luật của bản này đọc thẳng từ mã chương trình của client 4.9.18. Các bản trước đo chúng từ video.
+
+MỚI TRONG TRẬN
+- Chạy, dốc, rơi, phản lực, bay, nhiệt, tản, giật và tâm ngắm dùng đúng công thức của client.
+- Dấu trúng đạn, thanh máu, bộ phận hỏng và huy hiệu hạ địch giữ đúng thời gian và màu gốc.
+- Âm lượng, nhịp và tầm nghe của mọi tiếng theo bảng gốc, đã so từng dạng sóng với video.
+- Bỏ thanh "Invincible Time": client từ năm 2023 không hiện nó cho người lái mech.
+- Tên kỹ năng lấy từ đúng bảng mà client hiển thị (12 tên khác bản trước).
+
+MỚI TRONG DRAGON STRIKE
+- Rồng và quái đánh theo bảng gốc. Cầu lửa, cột lửa, phim và cái chết của rồng dựng theo từng khung hình
+  của video, bằng các mảnh hiệu ứng gốc.
+- Ánh sáng gốc của Lava Base, không còn sương mù.
+- Cửa sổ BF MALL bán năm mech khác và túi cứu thương; mech mới tới sau 0,75 giây.
+- Trạng thái Rage ở chuỗi 25, 55 và 95 mạng: 15 giây, đạn mạnh hơn 30 %.
+- Lần bị hạ đầu tiên miễn phí và tức thì. Ba lần sau tự đứng dậy sau 10 giây. Từ lần thứ năm phải
+  trả xu hồi sinh hoặc kim cương trong 15 giây.
+- Hồi sinh đúng bệ tròn phía vực núi, giữ hướng nhìn cũ.
+- Thẻ thưởng, hạng B đến SS, bảng kết quả và kỷ lục.
+- Bỏ hai "trạm sửa chữa" tự chế của các bản trước.
+
+KIỂM TRA
+- Verification-0.14.0.txt: 254 mục đạt, không mục nào hỏng, không lỗi trong bảng điều khiển.
+- 11 trận máy trọn vẹn trên mọi bản đồ, không trận nào kẹt.
+- Bản build thử tự chơi mọi menu, sáu trận và trọn nhiệm vụ rồng theo thời gian thực trong cửa sổ
+  1600 x 900: 200 đến 239 khung hình mỗi giây, tải trận 0,1 đến 0,3 giây, không lỗi.
+- Bản phát hành mở được, nạp đúng hồ sơ chơi cũ và thoát sạch, nhật ký không có lỗi.
+
+CÒN KHÁC BẢN GỐC
+- Xem mục "Còn phỏng đoán" trong Mechanics-0.14.0.md và "Still different" trong README.md.

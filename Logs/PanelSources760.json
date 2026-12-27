@@ -1,0 +1,185 @@
+{
+  "bundles": {
+    "preload/fightpreload": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "ef273174ea3627b2b76d2b56ac100164150d1ded16045000c4d9409a8e1439ed",
+      "crc": 1905714110,
+      "bytes": 13199538
+    },
+    "preload/atlas": {
+      "source": "20261213T063144060151Z",
+      "sha256": "8d29b30bd9cb4faf230d14494bc9b158c69fe5ea3262ae8a3eae8809f606c21f",
+      "crc": 382509147,
+      "bytes": 10831688
+    },
+    "preload/fonts": {
+      "source": "20261213T063144060151Z",
+      "sha256": "423e349f0f33c276188689ea02e93214ec5800cf4076acaa43622b6c47051527",
+      "crc": 965607559,
+      "bytes": 271502
+    },
+    "ui/images/icon/mecha/btn_jumpbg": {
+      "source": "20261213T170151992357Z",
+      "sha256": "c345314df180e65f6401769f1ffd9f52c917e8b76274e273b023c948a09e8416",
+      "crc": 2130860563,
+      "bytes": 9675
+    },
+    "ui/images/icon/mecha/icon_radar": {
+      "source": "20261213T170151992357Z",
+      "sha256": "1daba6073cf9dc2889394f26af2080ef8c4127521aa854622a4a1da983319b19",
+      "crc": 2762299822,
+      "bytes": 8821
+    },
+    "ui/images/icon/mecha/normalattack": {
+      "source": "20261213T170151992357Z",
+      "sha256": "89b1b2647fb5be5bdebf710ec4ad22604584b64480c649cb91d6e9442a52e5aa",
+      "crc": 3434262419,
+      "bytes": 10276
+    },
+    "ui/images/icon/mecha/icon_mechelite": {
+      "source": "20261213T063144060151Z",
+      "sha256": "e730ebfcfa6415df3e653866dfec89c29055168a2fa4f74343d658ae785ece1e",
+      "crc": 3097281882,
+      "bytes": 19882
+    },
+    "ui/images/pvenotice/bg_pvetitle": {
+      "source": "20261213T063144060151Z",
+      "sha256": "0e21a8ba82a0df8d3400f546c49f9ed73e00388aa67ac6a450962963ea6280d5",
+      "crc": 2930629259,
+      "bytes": 5252
+    },
+    "ui/images/rolehead/icon_dragon": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "80c7df787000022cbb48ff8df331d55f06e12cadd8550c22fab25e5b05559148",
+      "crc": 4196359132,
+      "bytes": 10856
+    },
+    "ui/images/icon/mechselecticon/icon_mechsketch": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "95ad496e5e0b1056422e4faf9777914684719d2a9620b43130a737afc371ab77",
+      "crc": 2654059396,
+      "bytes": 9205
+    },
+    "ui/images/icon/mecha/icon_crystal": {
+      "source": "20261213T170151992357Z",
+      "sha256": "a3aef06aded3c663950546a2def42c81ee831b74bef3eaf867247d3083c9b1a1",
+      "crc": 966480329,
+      "bytes": 23922
+    },
+    "ui/images/icon/mecha/skill_h_battery": {
+      "source": "20261213T063144060151Z",
+      "sha256": "42c73590e26410ef60ffbccf01b365840a2343833eeb182c74562477388ba245",
+      "crc": 1534548421,
+      "bytes": 45286
+    },
+    "ui/images/icon/mecha/skill_heavy": {
+      "source": "20261213T063144060151Z",
+      "sha256": "1e3cb43e51cb6557052d957bbecb8ae5a7b10a8e090705d40c5b780edfc4efac",
+      "crc": 3144687920,
+      "bytes": 56678
+    },
+    "ui/images/icon/mecha/skill_light": {
+      "source": "20261213T063144060151Z",
+      "sha256": "730de38d31a793d9ee08088030486247a97296555c1e33d0bdd587e0d31943d0",
+      "crc": 1320437152,
+      "bytes": 50512
+    },
+    "ui/images/icon/mecha/skill_m_mine": {
+      "source": "20261213T063144060151Z",
+      "sha256": "9a67fcc8ca0944108f7ebfc99381116924614c2ae94acdd7a916047cb2159515",
+      "crc": 2573767576,
+      "bytes": 56479
+    },
+    "ui/images/icon/mecha/skill_middle": {
+      "source": "20261213T063144060151Z",
+      "sha256": "1098bd51644dcc387faea5e9e0694dcb1381c9a6a3478aadcf013f2fb2d84e59",
+      "crc": 2254172202,
+      "bytes": 46660
+    },
+    "model/tpsanim/rw_lightspy": {
+      "source": "20261213T063144060151Z",
+      "sha256": "6752eb3d54dc6e8765b17fcc0d8081358e690e253f032f8a3f1844ac58e57688",
+      "crc": 306536969,
+      "bytes": 896842
+    },
+    "model/tpsanim/rw_mainbattle": {
+      "source": "20261213T063144060151Z",
+      "sha256": "dbb07a060cc794ca33e27996f93f0b89f0011f484635be314c2e3621da9368d2",
+      "crc": 2960860322,
+      "bytes": 350026
+    },
+    "model/tpsanim/rw_heavyshock": {
+      "source": "20261213T063144060151Z",
+      "sha256": "d0c0236e52cc2d85ee3d5a29ead4cb22d1edda2c1b8ad30d247fb3286a33f4c4",
+      "crc": 2694042971,
+      "bytes": 593644
+    }
+  },
+  "shared": {
+    "FatChar_EN": "972cfca1254c2fdb2c486bc2e1b76f2cdec9a76778c4fd544d57fd69739f23ff",
+    "MYH": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+    "AtlasUI": "23de2eeca49d0898cd761e24a9e5b1b42a7c12474f1f196ea6d1b54b7d7540be",
+    "GameAtlas": "c5895a4caf9124680928c4b2027d785c7537a4561786eb639bf91465f88e763b",
+    "ExtraAtlas": "c617a80d855b6577e1b19abd9ef373ad66e6004906e4171fdf28747e82c1c25f",
+    "btn_jumpbg": "299b8b29bb60a413af9da57078752ffc790feaae79dbd6e83a544ca39470e58d",
+    "icon_radar": "45ae79aaf2b8467f897a76eb27cb8bce8d84f13a574e50bd9e57b3ae465c06e7",
+    "normalattack": "6462b0567ec8a2fe861c85fe5a3c9fbe44daeb14786723969ca23a9e9220469b"
+  },
+  "missing": [
+    "skill_l_invisible",
+    "skill_m_suspendmine",
+    "s_heavy_1",
+    "s_heavy_2",
+    "s_heavy_3",
+    "s_initial_1",
+    "s_light_1",
+    "s_light_2",
+    "s_middle_1",
+    "s_middle_2"
+  ],
+  "crystal": "icon_crystal",
+  "motion": {
+    "rw_lightspy": [
+      "Damage_Arm_DH",
+      "Damage_Arm_FK",
+      "Damage_Arm_FKDH",
+      "Damage_Arm_L",
+      "Damage_Leg_DH",
+      "Damage_Leg_L",
+      "Die_Back_DH",
+      "Die_Back_L",
+      "Die_Front_DH",
+      "Die_Front_L",
+      "Hit02_Back_DH",
+      "Hit02_Back_FK",
+      "Hit02_Back_FKDH",
+      "Hit02_Back_L",
+      "Hit02_Front_DH",
+      "Hit02_Front_FK",
+      "Hit02_Front_FKDH",
+      "Hit02_Front_L"
+    ],
+    "rw_mainbattle": [
+      "Damage_Arm_L",
+      "Damage_Leg_L",
+      "Die_Back_L",
+      "Die_Front_L",
+      "Hit02_Back_L",
+      "Hit02_Front_L"
+    ],
+    "rw_heavyshock": [
+      "Damage_Arm_HSL",
+      "Damage_Arm_L",
+      "Damage_Leg_HSL",
+      "Damage_Leg_L",
+      "Die_Back_L",
+      "Die_Front_L",
+      "Hit02_Back",
+      "Hit02_Back_HSL",
+      "Hit02_Back_L",
+      "Hit02_Front_L"
+    ]
+  },
+  "skillCount": 87,
+  "widgetCount": 458
+}

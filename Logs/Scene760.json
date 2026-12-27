@@ -1,0 +1,124 @@
+{
+  "assets": {
+    "objObject137": {
+      "mesh": "objObject137",
+      "vertices": 41,
+      "triangles": 52,
+      "texture": "AO",
+      "sha256": "91ede86c1831b75dec8e46c72dcdb41b88af4beb198cd8edfb94fe7e6584bd0a"
+    },
+    "objObject140": {
+      "mesh": "objObject140",
+      "vertices": 2348,
+      "triangles": 2700,
+      "texture": "AO",
+      "sha256": "c4ec7a05ffc81f1719bb655697ca1f0759994c0d9e2c305f04abda82ac4cfccb"
+    },
+    "T_JiJia001_cx": {
+      "scene": "scene/mech_pvp_city_ctf",
+      "sha256": "202d0001bc1e44d16be429cb48dd4b573681f0d8ea9296d652a996275a0ff1eb",
+      "size": [
+        128,
+        128
+      ]
+    },
+    "T_JiJia002_cx": {
+      "scene": "scene/mech_pvp_city_ctf",
+      "sha256": "6bf3f4e11abe8ed3bc11eb317445ba121637fbe43401b8ff5e37769868c33bb3",
+      "size": [
+        128,
+        128
+      ]
+    },
+    "T_JiJia003_cx": {
+      "scene": "scene/mech_pvp_city_ctf",
+      "sha256": "b9944aa1b130c8165328aeb284216e9aa2111eb853ae82c6c44030731c630d70",
+      "size": [
+        128,
+        128
+      ]
+    },
+    "T_JiJia004_cx": {
+      "scene": "scene/mech_pvp_city_ctf",
+      "sha256": "d56911d0ac1cd1fdb58cc045bd569638e314cb21cb4c296ef533e8620cfd469f",
+      "size": [
+        128,
+        128
+      ]
+    },
+    "T_Shuijing003_cx": {
+      "scene": "scene/mech_pvp_city_ctf",
+      "sha256": "8717d85d61163b9be6858482d472f0e3890a43ff8ec000adebb0ea6a5bed6660",
+      "size": [
+        256,
+        256
+      ]
+    },
+    "T_Shuijing004_cx": {
+      "scene": "scene/mech_pvp_city_ctf",
+      "sha256": "b6ba82e692274f65f94174f598c9f5d898ac328202063a781e8ef47ca3866a2b",
+      "size": [
+        256,
+        256
+      ]
+    },
+    "BG_MainWindow4": {
+      "scene": "scene/mainui",
+      "sha256": "37fbf5bc15450ad21cd78faab1adc48bab5481b90bc9a4c104d83f1e3e524124",
+      "size": [
+        1024,
+        512
+      ]
+    },
+    "GFX_T_Gunfire002_cx": {
+      "scene": "scene/pve_mechkill_dragon",
+      "sha256": "94e7f447111431c412ab1d2d7fe846f0085ddec9e37fd6c0212ec3ad96ef605a",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "gunfire_05": {
+      "scene": "preload/fightpreload",
+      "sha256": "6c8d414db936338c6b0b212e9233aaee0b0106da0a73774e4521ff6691072d04",
+      "size": [
+        256,
+        256
+      ]
+    },
+    "flash003": {
+      "scene": "preload/fightpreload",
+      "sha256": "072962c4ac7b6150b2b5dabf390ab89a62927eb71f50e0f7430d4a3c8a6f21d4",
+      "size": [
+        256,
+        256
+      ]
+    }
+  },
+  "verified": {
+    "scene/mech_pvp_city_ctf": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "500da9aa5432f1fa2271c6bd2fe6f67856aaf77581b6a72c205bde5a58a76972",
+      "crc": 2276985187,
+      "bytes": 8355390
+    },
+    "scene/mainui": {
+      "source": "20261213T063144060151Z",
+      "sha256": "390e235f4cd65124a43b7a5f435313907fe1ca9f62c55e3e0dea6d8c3c33ba9e",
+      "crc": 2196833526,
+      "bytes": 38708858
+    },
+    "scene/pve_mechkill_dragon": {
+      "source": "20261213T063144060151Z",
+      "sha256": "3816ad02a6e7f5461c30b32292837bde301c16713c954305975f152cdde278af",
+      "crc": 2278727098,
+      "bytes": 8361453
+    },
+    "preload/fightpreload": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "ef273174ea3627b2b76d2b56ac100164150d1ded16045000c4d9409a8e1439ed",
+      "crc": 1905714110,
+      "bytes": 13199538
+    }
+  }
+}

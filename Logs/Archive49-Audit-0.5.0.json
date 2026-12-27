@@ -1,0 +1,620 @@
+{
+  "player": "Mech Front 0.5.0",
+  "source": {
+    "candidateContainers": 1725,
+    "containerErrors": {},
+    "containers": 10250,
+    "decodedTables": 438,
+    "rawOnlyTables": {},
+    "sha256": "623b07716849748bf9940b6f69ad36febd3d511b1f0acc30f1eb0f1b47997483",
+    "source": "Crisis-Action_7th-Anniversary_4.9.18.xapk",
+    "verifiedAssets": 10572
+  },
+  "pvpRuleIds": [
+    25001,
+    25002,
+    25003,
+    25004,
+    25005,
+    25008,
+    27001,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "raidRuleIds": [
+    20303,
+    20302,
+    20301
+  ],
+  "chassisIds": [
+    10001,
+    10002,
+    10003,
+    10004,
+    11001,
+    11002,
+    11101,
+    11102,
+    11103,
+    11104,
+    12001,
+    12002,
+    12003,
+    12004,
+    12005,
+    12006
+  ],
+  "pvpLoadouts": 414,
+  "reticles": [
+    "CannonCrosshair",
+    "GatlinCrosshair1",
+    "GatlinCrosshair2",
+    "MachineGunCrosshair",
+    "MechHeavyCannon",
+    "MechLightningGun",
+    "MechNormalCrosshair",
+    "MechShot",
+    "RifleCrosshair"
+  ],
+  "hud": {
+    "widgets": 309,
+    "sprites": 169
+  },
+  "waveFiles": 71,
+  "shopListings": 68,
+  "localExchangeListings": [
+    3001,
+    3002,
+    3015,
+    3016
+  ],
+  "sourceBodies": [
+    {
+      "body": "RW_LightSpy001",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_LightSpy001Death.prefab"
+        ],
+        "contentHash": "530ade13e3a52fa542cf8d3a40528fec",
+        "expectedBytes": 590416,
+        "key": "model/death/rw_lightspy001death",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "embeddedReferences": [],
+      "id": 10001,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_LightSpy/RW_LightSpy001.prefab"
+        ],
+        "contentHash": "ecdbd4ab7b94d2038b5c688d1585bb62",
+        "expectedBytes": 809775,
+        "key": "model/tpsrole/rw_lightspy001",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Hawk H3N3-MK1",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_LightSpy001Phy.prefab"
+        ],
+        "contentHash": "a29ecf0eed23494f97e556cfb1760f54",
+        "expectedBytes": 4732,
+        "key": "model/colliders/rw_lightspy001phy",
+        "listed": true,
+        "present": true,
+        "sha256": "531cd052596179b4bf97dac6abbe4be93314d24d83ae4a4bfb89c4c3c8ecdbb2"
+      }
+    },
+    {
+      "body": "RW_LightSpy003",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_LightSpy003Death.prefab"
+        ],
+        "contentHash": "16cc9cfaede191cc3c4615e4370ff3e6",
+        "expectedBytes": 580308,
+        "key": "model/death/rw_lightspy003death",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "embeddedReferences": [],
+      "id": 10003,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_LightSpy/RW_LightSpy003.prefab"
+        ],
+        "contentHash": "2b4c925b6be1bafb900efaabb1d8220f",
+        "expectedBytes": 804992,
+        "key": "model/tpsrole/rw_lightspy003",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Siren KE-I",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_LightSpy003Phy.prefab"
+        ],
+        "contentHash": "499917f113b8013f83788f6d0827addb",
+        "expectedBytes": 4660,
+        "key": "model/colliders/rw_lightspy003phy",
+        "listed": true,
+        "present": true,
+        "sha256": "d984586926192303b68933f3f893fcbc18b1fdb6bef453bb4c374d794cc86fb8"
+      }
+    },
+    {
+      "body": "RW_MainBattle002",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_MainBattle002Death.prefab"
+        ],
+        "contentHash": "6c88562289fe4a7b2fc96732a1f557ea",
+        "expectedBytes": 482628,
+        "key": "model/death/rw_mainbattle002death",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "embeddedReferences": [],
+      "id": 11001,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_MainBattle/RW_MainBattle002.prefab"
+        ],
+        "contentHash": "4e3485b30d85afeb1ac03e28277160ed",
+        "expectedBytes": 681466,
+        "key": "model/tpsrole/rw_mainbattle002",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Hunter-E",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_MainBattle002Phy.prefab"
+        ],
+        "contentHash": "330723ea7cf60fe09ff928a9eda38b83",
+        "expectedBytes": 4761,
+        "key": "model/colliders/rw_mainbattle002phy",
+        "listed": true,
+        "present": true,
+        "sha256": "606665517e26e2922b1bba1fc085a52bad94cdb3f99240c6ed193a0555f65fb9"
+      }
+    },
+    {
+      "body": "RW_MainBattle001",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_MainBattle001Death.prefab"
+        ],
+        "contentHash": "ca3cee1dd7ca94f870397036856c5a4f",
+        "expectedBytes": 557010,
+        "key": "model/death/rw_mainbattle001death",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "embeddedReferences": [
+        {
+          "key": "scene/pve_mechkill_dragon",
+          "names": {
+            "Material": [
+              "RW_MainBattle001_D",
+              "RW_MainBattle001_D_1"
+            ],
+            "Texture2D": [
+              "RW_MainBattle001_D"
+            ]
+          }
+        }
+      ],
+      "id": 11101,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_MainBattle/RW_MainBattle001.prefab"
+        ],
+        "contentHash": "c40e5a18537a11e975761b2b842e82f8",
+        "expectedBytes": 764310,
+        "key": "model/tpsrole/rw_mainbattle001",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Hellfire F80-MK1",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_MainBattle001Phy.prefab"
+        ],
+        "contentHash": "780c25d7977b83e7d9d52857f1644218",
+        "expectedBytes": 4777,
+        "key": "model/colliders/rw_mainbattle001phy",
+        "listed": true,
+        "present": true,
+        "sha256": "45e6c11cd907e5ae54085ca20ad6af49efa565034aacf6bc0d281b0b76e4ba7b"
+      }
+    },
+    {
+      "body": "RW_MainBattle003",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_MainBattle003Death.prefab"
+        ],
+        "contentHash": "2120ae3e39a0b381e14f296c97a70309",
+        "expectedBytes": 570984,
+        "key": "model/death/rw_mainbattle003death",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "embeddedReferences": [],
+      "id": 11103,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_MainBattle/RW_MainBattle003.prefab"
+        ],
+        "contentHash": "72abc732a5aa3d6137e186d63fa08257",
+        "expectedBytes": 773514,
+        "key": "model/tpsrole/rw_mainbattle003",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Odyssey CHI-I",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_MainBattle003Phy.prefab"
+        ],
+        "contentHash": "9034eff270b7f5b4e3275487ae7a9c1a",
+        "expectedBytes": 4780,
+        "key": "model/colliders/rw_mainbattle003phy",
+        "listed": true,
+        "present": true,
+        "sha256": "2e138465a09261e3fd847ad79afae22df349a10b313b32667eb7df65d2b9fe9a"
+      }
+    },
+    {
+      "body": "RW_HeavyShock001",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_HeavyShock001Death.prefab"
+        ],
+        "contentHash": "14b2e72e8f9be03e4f7df028252b9dfa",
+        "expectedBytes": 470651,
+        "key": "model/death/rw_heavyshock001death",
+        "listed": true,
+        "present": true,
+        "sha256": "54162f5447e1f6ec6ce584f1cef623eaaf1b09a36bf4ce898e51df5ad9bc568d"
+      },
+      "embeddedReferences": [
+        {
+          "key": "model/death/rw_heavyshock001death",
+          "names": {
+            "GameObject": [
+              "RW_HeavyShock001_HZ",
+              "RW_HeavyShock001Death",
+              "RW_HeavyShock001"
+            ],
+            "Material": [
+              "RW_HeavyShock001"
+            ],
+            "Mesh": [
+              "RW_HeavyShock001",
+              "RW_HeavyShock001",
+              "RW_HeavyShock001_HZ",
+              "RW_HeavyShock001_HZ"
+            ],
+            "Texture2D": [
+              "RW_HeavyShock001_D"
+            ]
+          }
+        }
+      ],
+      "id": 12001,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_HeavyShock/RW_HeavyShock001.prefab"
+        ],
+        "contentHash": "3f61fcf05a1d352d25f3584f93ad751b",
+        "expectedBytes": 671324,
+        "key": "model/tpsrole/rw_heavyshock001",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Titan T1-MK1",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_HeavyShock001Phy.prefab"
+        ],
+        "contentHash": "b2126163e3f2b711e4ec16f097f0d5ac",
+        "expectedBytes": 4965,
+        "key": "model/colliders/rw_heavyshock001phy",
+        "listed": true,
+        "present": true,
+        "sha256": "2c468869a746305668e8e5390479ef788316e9f8926b5e81279ed3a02d11f1e4"
+      }
+    },
+    {
+      "body": "RW_HeavyShock003",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_HeavyShock003Death.prefab"
+        ],
+        "contentHash": "e12d3be7a3a4a914091507c150bf353d",
+        "expectedBytes": 537153,
+        "key": "model/death/rw_heavyshock003death",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "embeddedReferences": [],
+      "id": 12003,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_HeavyShock/RW_HeavyShock003.prefab"
+        ],
+        "contentHash": "cb5265efa77c4aac9805bfce9bba9069",
+        "expectedBytes": 748232,
+        "key": "model/tpsrole/rw_heavyshock003",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Troy HO-I",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_HeavyShock003Phy.prefab"
+        ],
+        "contentHash": "5f9ed43c8d46abf08172ef09bf110bc4",
+        "expectedBytes": 4986,
+        "key": "model/colliders/rw_heavyshock003phy",
+        "listed": true,
+        "present": true,
+        "sha256": "012e1f87e256ddcc35a0e49981db62614813e3d7777c9718e7243f8f7edb0268"
+      }
+    },
+    {
+      "body": "RW_HeavyShock004",
+      "death": {
+        "assets": [
+          "Assets/Role/Death/RW_HeavyShock004Death.prefab"
+        ],
+        "contentHash": "1359263c60abc0efe49d859a9cc29b3e",
+        "expectedBytes": 1112353,
+        "key": "model/death/rw_heavyshock004death",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "embeddedReferences": [],
+      "id": 12005,
+      "model": {
+        "assets": [
+          "Assets/Models/RW/RW_HeavyShock/RW_HeavyShock004.prefab"
+        ],
+        "contentHash": "b92fd9f36b8d9f658d482ccedbe8c76e",
+        "expectedBytes": 1328786,
+        "key": "model/tpsrole/rw_heavyshock004",
+        "listed": true,
+        "present": false,
+        "sha256": null
+      },
+      "name": "Mammoth MP",
+      "physics": {
+        "assets": [
+          "Assets/Colliders/RW_HeavyShock004Phy.prefab"
+        ],
+        "contentHash": "b11084b05eab9d774c9416964e74fc5d",
+        "expectedBytes": 4983,
+        "key": "model/colliders/rw_heavyshock004phy",
+        "listed": true,
+        "present": true,
+        "sha256": "67139f6e79fd378dff211defc66972ecbe2df46643d01d1769a788e4ccf43d0f"
+      }
+    }
+  ],
+  "outputSha256": {
+    "Assets/Resources/Archive49/Heavy.bytes": "c78c33ee770a5e6911656a698a15310fcabb7902db1b95b383fbf83fd0fd9cb7",
+    "Assets/Resources/Archive49/Hud/AtlasUI.png": "23de2eeca49d0898cd761e24a9e5b1b42a7c12474f1f196ea6d1b54b7d7540be",
+    "Assets/Resources/Archive49/Hud/bg_allianceanni.png": "f832984adef3cab120bb06bc51e9ba8c23b473c4485e89d1fea060dd6f469df0",
+    "Assets/Resources/Archive49/Hud/bg_alliancenormal.png": "e34fda77ae79ef890d9520ae1fc563e576f89ee790775bd22309d3dbacf7709b",
+    "Assets/Resources/Archive49/Hud/bg_capturedprogress.png": "7a8ec3ed1bde50767d8a13183bbe58ea27f3d4a1614469cff5f41cacf31a5cbd",
+    "Assets/Resources/Archive49/Hud/bg_rebelanni.png": "46cd6acc76e880fe7e602557893da467cc5959ed82126f5a3f31ac4335977213",
+    "Assets/Resources/Archive49/Hud/bg_rebelnormal.png": "01e76ae485ffd5c663412ad49ebd820e69c455a3ee7da5e8daf56a220083c944",
+    "Assets/Resources/Archive49/Hud/btn_jumpbg.png": "299b8b29bb60a413af9da57078752ffc790feaae79dbd6e83a544ca39470e58d",
+    "Assets/Resources/Archive49/Hud/ExtraAtlas.png": "c617a80d855b6577e1b19abd9ef373ad66e6004906e4171fdf28747e82c1c25f",
+    "Assets/Resources/Archive49/Hud/FatChar_EN.ttf": "972cfca1254c2fdb2c486bc2e1b76f2cdec9a76778c4fd544d57fd69739f23ff",
+    "Assets/Resources/Archive49/Hud/FriendMark.png": "bd05b8a46ee2bf580c8b82395f50e32b72147e8de7d0bbe2990d0c4722f8b159",
+    "Assets/Resources/Archive49/Hud/GameAtlas.png": "c5895a4caf9124680928c4b2027d785c7537a4561786eb639bf91465f88e763b",
+    "Assets/Resources/Archive49/Hud/h_1.png": "3549d269e9432a901f48c47c4e76b163d4a5dea8dce434b39be3f0e0335fdd04",
+    "Assets/Resources/Archive49/Hud/h_2.png": "f0fa8b8974207009a5ed4b496a814fecda10006ef2c8c4beebd2f3bdbe9c8dde",
+    "Assets/Resources/Archive49/Hud/h_3.png": "4410e06566ee262958a415fa36890d13d3a590298ab1d8e3cab6cb799c769bd6",
+    "Assets/Resources/Archive49/Hud/icon_heavy2_1.png": "4a852520bdfac8ffd7327aef4c3f62282e83099c333fc292b18755e2c917b106",
+    "Assets/Resources/Archive49/Hud/icon_heavy2_2.png": "b3e62146cc3bc6c3bb42ab7b09770c8904a3e8cd1d89717b7baf410b36f32260",
+    "Assets/Resources/Archive49/Hud/icon_heavy3_1.png": "0135a579fa4b5682fe57df366be6d64d307a0d8802f3f2a2c95867980e3d4a94",
+    "Assets/Resources/Archive49/Hud/icon_heavy3_2.png": "76ee16015cb0689a086fd835493bb2a36218ab2b5ff9487b0eecbc62d0e0c2d4",
+    "Assets/Resources/Archive49/Hud/icon_heavy_1.png": "229cf09bde20d9afd061e3b97bec07497f9646351b392c772a70ac33af5adef2",
+    "Assets/Resources/Archive49/Hud/icon_heavy_2.png": "f3166347731af48a103e9bc0e86b80da7f797a454d3bf49b94f5006400dd0ace",
+    "Assets/Resources/Archive49/Hud/icon_light2_1.png": "e68da85d3bd0a4c6f3a64a6033a61bb62eac4d2429865fc8a45a5ce556e0a49b",
+    "Assets/Resources/Archive49/Hud/icon_light2_2.png": "65596a1bf8c4bf1bd5d801bd8d47c3f815fe3d42cd82d2958d8ea69319dac2d3",
+    "Assets/Resources/Archive49/Hud/icon_light_1.png": "0bf9fb6b1fa58e0b08fc3d32d72ae2d3d9fdbe5cbf7bd80efd7b7bb65666fba0",
+    "Assets/Resources/Archive49/Hud/icon_light_2.png": "4d8e18830ad9927bd6402e5fc67d01f1ee2ce52cc8387eb32907002541e3fde4",
+    "Assets/Resources/Archive49/Hud/icon_material1.png": "da0d015d5159d75c36a7e31474f751b4666766d2aa7c35343b4488e8eceb9699",
+    "Assets/Resources/Archive49/Hud/icon_material10.png": "6dd1221fba0576b2ff91da9c7f140eea3a48db6192f157d3b4ff8a252a0854de",
+    "Assets/Resources/Archive49/Hud/icon_material11.png": "4b7cc7c70522e876b4fa868b1956acff9af4aa588da78910f90dca29b4ed3ec0",
+    "Assets/Resources/Archive49/Hud/icon_material12.png": "1d90400f3ac0f7511780605311b019b4653e1095c7ac612080447535769f468c",
+    "Assets/Resources/Archive49/Hud/icon_material2.png": "2881a106960ca82bb0b357efe7fdb17e83dcae291d30705402579897395b983c",
+    "Assets/Resources/Archive49/Hud/icon_material3.png": "dd53f9c6add754ed8cdc3360ad27edd0f1a625ace9bed4f3c07d4bab9ed9d60f",
+    "Assets/Resources/Archive49/Hud/icon_material4.png": "6bf2b6cb7b0401bea3629c109771b2caff87bc21f2fa2beee5a2037ac2a94c3e",
+    "Assets/Resources/Archive49/Hud/icon_material5.png": "5bda3144d4b7cac596c864fa2f14294ce67d89b9d28ef6c93859cf5475ee4efa",
+    "Assets/Resources/Archive49/Hud/icon_material6.png": "c17c0fe1b867a39f197b482566d736b8dd74dbfeb521c2348f99199192db9630",
+    "Assets/Resources/Archive49/Hud/icon_material7.png": "ab06740a7dc79665f75c81efc6c9b7fd1a5039fd21570b5216a511b1bbd09827",
+    "Assets/Resources/Archive49/Hud/icon_material8.png": "fddfda442782b9732e1ba636c67c816defdc478e7549a2f2968c0d1c640e16ea",
+    "Assets/Resources/Archive49/Hud/icon_material9.png": "c4d6a5592398b0b3047dfe400556eb7cff5643fe02b7de8a9561ebc8bfcf0377",
+    "Assets/Resources/Archive49/Hud/icon_mechexp1.png": "40da0767cbdc31405157245578b3865d8fc4973bedc9f9bf7ecbf67094e9695d",
+    "Assets/Resources/Archive49/Hud/icon_mechexp2.png": "b618b22f5f40809b808e18c248a991c50f0a515e9c7a12d8bc88ab53d7b42945",
+    "Assets/Resources/Archive49/Hud/icon_mechexp3.png": "5a2bf5daf6e06c77d1a013a8e1106eb51e7c0a433409d3b127110b99d209a61a",
+    "Assets/Resources/Archive49/Hud/icon_mechflag.png": "0a9b4c3b653d24543f30575c56a19e16b638d6b12b95d682a6d9d1d26817da84",
+    "Assets/Resources/Archive49/Hud/icon_middle2_1.png": "dd80aca2e6d9a91245c56e17cc5dc813f3b357c9cd0bd5b118b5332e63eea91c",
+    "Assets/Resources/Archive49/Hud/icon_middle2_2.png": "9d590372073d7793e75eca05a4bf8bf3364518f2aa75de694fad3fc398c2b6d4",
+    "Assets/Resources/Archive49/Hud/icon_middle_1.png": "47d56c4e5ba996ca75907408ba7c4310e127c8c8ebee61557002122a95e0db8c",
+    "Assets/Resources/Archive49/Hud/icon_middle_2.png": "39b28c2c53690ee95867176709791d9938aa7ab18fb924efd70bba8199db2a92",
+    "Assets/Resources/Archive49/Hud/icon_number0.png": "00ca0811c6438e6eae5e26590223ecd086e5aa95d0f1acda0de856f339c5b3d9",
+    "Assets/Resources/Archive49/Hud/icon_number1.png": "4b9969b4918a38ce4c157a12e87030b5ea89a068d4fe039db6175725e327bb59",
+    "Assets/Resources/Archive49/Hud/icon_number2.png": "cd6ace55ee001d59ec2107679ccb17ef2df868574cd2d21a1e118cfe1cb775a7",
+    "Assets/Resources/Archive49/Hud/icon_number3.png": "1aacff1ca265eb58bbe0006d445bb7f7742e1bf0c8c81afa5d0573ff95fa160a",
+    "Assets/Resources/Archive49/Hud/icon_overtime.png": "eec0daa5ebc7bcc0aa7e4ad879c4cf82bcdafa0f79f0e6ec06597f678fbb5ebc",
+    "Assets/Resources/Archive49/Hud/icon_pack_heavy.png": "3a78bd5dfb4627db5b3c5abe3e4baca2ad3ef733a52ab0799d8c74a955955ea6",
+    "Assets/Resources/Archive49/Hud/icon_pack_heavy2.png": "03bb9b2a99f52c1c62780b1e05b7ae989169ed794b1a82e66cce6d1d355adf40",
+    "Assets/Resources/Archive49/Hud/icon_pack_heavy2_2.png": "6b0f997c55ac51ea2672c2ec93b26218cdb13a29b82087a5f4432fa1cbdffdd0",
+    "Assets/Resources/Archive49/Hud/icon_pack_heavy_2.png": "692eedb63a7fa794cebda01a6bac0ce14bb943c8f5529a3642de00bcb05e952b",
+    "Assets/Resources/Archive49/Hud/icon_pack_light.png": "6c4e9d2b66a1f64e3978d9bd96cf363bf674fa4c35d217dd33ed6c84af60eae6",
+    "Assets/Resources/Archive49/Hud/icon_pack_light2.png": "f80810ef181c3e4d49e0d9e4278132a98a4c6cc25251226f951ea28daafcd660",
+    "Assets/Resources/Archive49/Hud/icon_pack_light2_2.png": "fdb4e1288ebb72fc479d442e5574def98a6806e38351bd02dddf155120b57219",
+    "Assets/Resources/Archive49/Hud/icon_pack_light_2.png": "63c465d1325a740be82a9dc15484a6afa980f98fd7a5da848d946efa4bad3c47",
+    "Assets/Resources/Archive49/Hud/icon_pack_middle.png": "af2e9c24ed570445a1ca398eb68d291a8fbc1dfdd927ddd99e4d401d626c743d",
+    "Assets/Resources/Archive49/Hud/icon_pack_middle2.png": "7f3f8f22c84c3297703128ca7879e4f6d093d14f0e6669f8fc04db389a77af99",
+    "Assets/Resources/Archive49/Hud/icon_pack_middle2_2.png": "e6f6ccc6c260e8921962dd0dcdbd7d4ff9171de6a0b7d7bb17341c4f6a67845b",
+    "Assets/Resources/Archive49/Hud/icon_pack_middle_2.png": "dc45f1e81fe41e3251dcb04442910a661c3694a7c702d558042dccedfffed62e",
+    "Assets/Resources/Archive49/Hud/icon_pack_ordinary2.png": "caa57d2439b0f316740fb650c1450da2f8d2e10c6f97a13764362fe34df989b7",
+    "Assets/Resources/Archive49/Hud/icon_radar.png": "45ae79aaf2b8467f897a76eb27cb8bce8d84f13a574e50bd9e57b3ae465c06e7",
+    "Assets/Resources/Archive49/Hud/icon_skill_4rocket_1.png": "48d900bdfe2bdc7c4cdd513784c937b15baccf25309913f31e799e87c4314a86",
+    "Assets/Resources/Archive49/Hud/icon_skill_5rocket_1.png": "4dec9ac8cfe253659f2da0b360bcae5009e32bfc6d72155158f01768952c2c98",
+    "Assets/Resources/Archive49/Hud/icon_skill_aero_1.png": "1ecd1fa743d33f37427816aef813954e509b76e70e330c1423afc0683baea0a2",
+    "Assets/Resources/Archive49/Hud/icon_skill_battery_1.png": "89064bd4351cefb692012333e85f3322744b81bc2e7a5fa79e02dd5771c49235",
+    "Assets/Resources/Archive49/Hud/icon_skill_fade_1.png": "6cf4acad8ebc0c886855b837747b3f67369cabc7c4fb7351e6cba0e3b093618b",
+    "Assets/Resources/Archive49/Hud/icon_skill_mine_1.png": "57151b0cf1e6902936c6c6835c17a939ae7089d2fd4948bf12e5a89896a6495f",
+    "Assets/Resources/Archive49/Hud/icon_skill_shield_1.png": "0c88786d7fb9c0162707b8260c20ad4de7e9a04c7404c5fc178a73246e1112cb",
+    "Assets/Resources/Archive49/Hud/icon_wp_120cannon_1.png": "5ce554835c7af563c2c892b4851393751f52d65ecb2acd10b85cd86c153c80e0",
+    "Assets/Resources/Archive49/Hud/icon_wp_23autocannon_1.png": "bb95617731b73a55b810cf4a88e4d20fc3d335c7aacd5b7a46be37b5020a73f3",
+    "Assets/Resources/Archive49/Hud/icon_wp_23autocannon_2.png": "3936078aee683ae26d8a52759a435b2306d737db4b3e3a026e2aa52e6dba68ec",
+    "Assets/Resources/Archive49/Hud/icon_wp_37autocannon_1.png": "e51ead87a49c3ee50bdd3f7f0511c7e265c28f12f0fde301ea3899bbe4098b41",
+    "Assets/Resources/Archive49/Hud/icon_wp_37autocannon_2.png": "3158823527fe575ed5fa50316b0e98045294e71c8ae30bce885f98cf3791b654",
+    "Assets/Resources/Archive49/Hud/icon_wp_3gatlin_1.png": "7c63fb49e363732c7deb0df047abe676392f2ee504db4484d6c5f41df231799c",
+    "Assets/Resources/Archive49/Hud/icon_wp_3gatlin_2.png": "c939fe05d91ec4babf03b7fa5b496dcc3257d4ee2354f29c33c3276b9e619f6f",
+    "Assets/Resources/Archive49/Hud/icon_wp_6gatlin_1.png": "43f5a10cf6f5e9687937e9ce5d96298b909efd95b5623e63937cdb4725b854fb",
+    "Assets/Resources/Archive49/Hud/icon_wp_6gatlin_2.png": "0b9b3e926ca1815a49ae32a1cffc9fa3ca74a38cb1e4e13b9c1ace94e4f592d6",
+    "Assets/Resources/Archive49/Hud/icon_wp_cannon_1.png": "4a7ce1a5aee10ce08e0becef9e4604733f72b056282c00faa8caebb8c74525a7",
+    "Assets/Resources/Archive49/Hud/icon_wp_cannon_2.png": "8e3f4d3d8afa41d3ca391aed86a30c32872f73dc1393ee7ef348499a70897345",
+    "Assets/Resources/Archive49/Hud/icon_wp_drilfe_1.png": "4c81d783c81e11d41df3fd8ca3e6d83699fb95172d15240fd48f89fa8031dc9f",
+    "Assets/Resources/Archive49/Hud/icon_wp_drilfe_2.png": "3bb8808d8adaea2b07133150813793fa67388a3e986bdde2e2f383f18928d3c2",
+    "Assets/Resources/Archive49/Hud/icon_wp_howitzer_1.png": "faefa8739a68a3fa460d35c191f5562bfd2163a660d89c3de00aecfc487db068",
+    "Assets/Resources/Archive49/Hud/icon_wp_rilfe_1.png": "9f480a006f20707c7134f4e631fff87de12f4787e7016c5857b035de2335d4e0",
+    "Assets/Resources/Archive49/Hud/icon_wp_rilfe_2.png": "ab33a6c660cdf2ff96830fa2110867b8098bafd8e1c99b0417d17556335b6f08",
+    "Assets/Resources/Archive49/Hud/icon_wp_shotgun_1.png": "73864b41618ae7fd6f0e98341603f3bf4531ad907e52a9cb1e7b54a72e5839b2",
+    "Assets/Resources/Archive49/Hud/l_1.png": "18440a8d09668f00fc6a490f9c6a0d872abe071e893993704b22a60b9627e7a8",
+    "Assets/Resources/Archive49/Hud/l_2.png": "7a560b0e45d107bd98e87e59b0d1efdb8f9d3811bfac48fb2644eb6a84649fe7",
+    "Assets/Resources/Archive49/Hud/m_1.png": "ce6427f9d3d03b1f60f68f32a931d28f9026923111a58487549d029ef2345069",
+    "Assets/Resources/Archive49/Hud/m_2.png": "5ffc635e251082d6ad1ab2bb87c2da996c2eb1ccc17f895235c04ae2b570420c",
+    "Assets/Resources/Archive49/Hud/MYH.ttf": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+    "Assets/Resources/Archive49/Hud/normalattack.png": "6462b0567ec8a2fe861c85fe5a3c9fbe44daeb14786723969ca23a9e9220469b",
+    "Assets/Resources/Archive49/Hud/o_1.png": "3598cab28945033bb287a39cbc80a34485434f4469e057fa3eac8301c52ebfae",
+    "Assets/Resources/Archive49/Hud/Panels.json": "57cab06b9902fd5c4fa3d435f912791a980e61e2d046c06f494c2c48fb71f515",
+    "Assets/Resources/Archive49/Hud/sketch_skill_5rocket_2.png": "c1d33e3afd8a2878d4746c9109f53ef80809008f46fd409f20f531fd61ae7e5e",
+    "Assets/Resources/Archive49/Hud/sketch_wp_3gatlin_3.png": "51978869bb660e89219aac1b3dfbeec4f456d3537230670acb47524d96bd7627",
+    "Assets/Resources/Archive49/Rules.json": "7d216b8606964b269412dc5c072574c87faebc452b681e085d8677945aab1465",
+    "Assets/Resources/Archive49/Shapes/icon_skill_4rocket_1.bytes": "8c0a455586d56a1d1177802ce2c50016e0396df40dcd589a2bba007336e14db4",
+    "Assets/Resources/Archive49/Shapes/icon_skill_5rocket_1.bytes": "fb4a66391122cf262189726ce94acd190a2442698a80d837e666649c5ccea6a5",
+    "Assets/Resources/Archive49/Shapes/icon_skill_battery_1.bytes": "4a0307d336547e699bc31cd07d959188ce9e8f10f2a1d45f914d103f4cebac6a",
+    "Assets/Resources/Archive49/Shapes/icon_skill_shield_1.bytes": "2558906f7130e0cb188ab2c0fa935654f89b6fe2f6da1d4876914655623051e3",
+    "Assets/Resources/Archive49/Shapes/icon_wp_120cannon_1.bytes": "b18d737894128ce4de299ef22197b32426c6e485c85f954fb8a2d875d86c51b7",
+    "Assets/Resources/Archive49/Shapes/icon_wp_23autocannon_1.bytes": "7d89b3c9722c13a33bbc53342f39ceb1a8ad01d31cab485a4803cdfd0cf08105",
+    "Assets/Resources/Archive49/Shapes/icon_wp_23autocannon_2.bytes": "c57b4a6cc5789b75475687451c4960173d716f346320c160971460d11046fb81",
+    "Assets/Resources/Archive49/Shapes/icon_wp_37autocannon_1.bytes": "5550f21e319faf4b714ca380fb840352135f125a1c8296205b4d5afbc960d48a",
+    "Assets/Resources/Archive49/Shapes/icon_wp_37autocannon_2.bytes": "63376ca9efb90318a87e462e375ad69da7232f58c8bfcaee91ae3ccb93bfb5be",
+    "Assets/Resources/Archive49/Shapes/icon_wp_3gatlin_1.bytes": "6cdf574fd38c89abea663b1a417686566192354bd822b883bb0b3321810bb968",
+    "Assets/Resources/Archive49/Shapes/icon_wp_3gatlin_2.bytes": "7883744c5c881aea84860d4aa03f43cb4899749a64edc4b2ab40f586eebde4e6",
+    "Assets/Resources/Archive49/Shapes/icon_wp_6gatlin_1.bytes": "b3e2d9ade622b163ac124d778743554c778f8307c84186dc612d06dce0a8307d",
+    "Assets/Resources/Archive49/Shapes/icon_wp_6gatlin_2.bytes": "faacd97df07e130ffab9630d4e61cb20fc2b8c81597580302c1dae698a47db12",
+    "Assets/Resources/Archive49/Shapes/icon_wp_cannon_1.bytes": "b2055d9aa6b8b02b8f7408ba090e7e90c9a455b558cfaf4d53a09addadd402dc",
+    "Assets/Resources/Archive49/Shapes/icon_wp_cannon_2.bytes": "237144ecccd6aab512b3b97a2c615fd32e83cd3fd7c3d44db68b56ff2a73a010",
+    "Assets/Resources/Archive49/Shapes/icon_wp_drilfe_1.bytes": "ecad5717aada3a0923a850130eb5e77c979c657d6d0c9a305403500738694fae",
+    "Assets/Resources/Archive49/Shapes/icon_wp_drilfe_2.bytes": "46e728a198019a4b3208bd812e2853e31da720a0b39750949336e68713116f83",
+    "Assets/Resources/Archive49/Shapes/icon_wp_howitzer_1.bytes": "fd4878f4e0ca4cb9ab9e437c013b3e86f2fdd9c5742144fa3d2665c507d090d7",
+    "Assets/Resources/Archive49/Shapes/icon_wp_rilfe_1.bytes": "acf06efb2dac1f796cbeb880346d3cad1c7e684ace5dd54605319ae84bf3f9be",
+    "Assets/Resources/Archive49/Shapes/icon_wp_rilfe_2.bytes": "a38f98008a1cc61e1507b532d79d307a78345963126137e5740cb2d8a4423fc9",
+    "Assets/Resources/Archive49/Shapes/icon_wp_shotgun_1.bytes": "edeb584655f8f09859f20094b81e84f8de08a47e8d4e7244ea14f1a90ed9485b",
+    "Assets/Resources/Archive49/Shapes/paodan_huojiandan.bytes": "835b165de40251eeaaf58366e5a21fff4a713f90866ddafeb8512f033f8c20e4",
+    "Assets/Resources/Archive49/Shapes/paodan_jianong.bytes": "835b165de40251eeaaf58366e5a21fff4a713f90866ddafeb8512f033f8c20e4",
+    "Assets/Resources/Archive49/Shapes/paodan_jipao.bytes": "4617a6b8d36b2f325560adfda4a408038b423c6d669787a37acd5a262fa09206",
+    "Assets/Resources/Archive49/Shapes/RW_Mine_A01.bytes": "0f7967f08e4e33a8cb921171da3d3bc43d79591bd5510694eb9e12a913a75438",
+    "Assets/Resources/Archive49/Sound/120cannon_fire.wav": "1d6998a81d04ac8c924eb13bd23ff7dc17981859156710d7e1261ce42013b475",
+    "Assets/Resources/Archive49/Sound/120cannon_overheat.wav": "f34a3842b0b02da6455fd6801a712522dac2f465d7a9df9d469c52ed6c04deda",
+    "Assets/Resources/Archive49/Sound/23mm_fire.wav": "0993b2694614a2709896f7247b61083e01634dcb3dac8d339b647287db7ade37",
+    "Assets/Resources/Archive49/Sound/23mm_overheat.wav": "122525b282912e65c7fd222c1ec1eebd5d1321b4f88b6012a708776c76c7cbd8",
+    "Assets/Resources/Archive49/Sound/37mm_fire.wav": "e23b563fc3be1cb3415117ebf25d57d952ed00970c26187e93375113e205149d",
+    "Assets/Resources/Archive49/Sound/37mm_overheat.wav": "6e3916f728fa7d57743532b5f3442321747d7fb867a72968b979258b44432123",
+    "Assets/Resources/Archive49/Sound/3gatlin_fire.wav": "f0cba8bdefe9deec3f14d0d1b3e8705b150f5bf9847e6005ba75d61e44949695",
+    "Assets/Resources/Archive49/Sound/3gatlin_overheat.wav": "22a0074d35b8f9bdab1a050ba8219b9dbc5eb896eab55078eeb04b71dd477ac7",
+    "Assets/Resources/Archive49/Sound/6gatlin_fire.wav": "96734e08a76635da67d42f37f1b1a7e915a26b22f00550e96f757825f73eaedd",
+    "Assets/Resources/Archive49/Sound/6gatlin_overheat.wav": "065411cce1eaff41f3cb8c3a29a92567b9bcf59c6f9f85aa6ac7dda658d390a8",
+    "Assets/Resources/Archive49/Sound/addtime_start.wav": "87ec5c628c05597ba1d29e1992c3dc3109b87537e1bb5ed257ec139e5498e55d",
+    "Assets/Resources/Archive49/Sound/autocannon_blast.wav": "f3ae4042b3859f38e1678200466b95fc98f29bc9c8be2b943edc676173f46802",
+    "Assets/Resources/Archive49/Sound/bgm_addtime.wav": "20eb59a92994069f58e0b49d55031ed9063cf4fc0dc38835b2a85b8a9c9e8ca1",
+    "Assets/Resources/Archive49/Sound/bgm_dragon_boss.wav": "327a656f10e8f6a2e380a2276ccc70dbbdc02608a9220e5e328880e1baaf5e89",
+    "Assets/Resources/Archive49/Sound/bgm_dragon_combat.wav": "adbe1bb158c60904d58ec9f93fee2598d9595ce8c0bfff932b110f42e21e9d7e",
+    "Assets/Resources/Archive49/Sound/bgm_intro.wav": "75d2ce50b97e26ab9b5150caf41413154fcff416da3128be404fc0eabee86a73",
+    "Assets/Resources/Archive49/Sound/bgm_loop.wav": "08681c242585f5da1c13bd4158897e42bc5c953c05ddaf42cd5fc3e124e88cda",
+    "Assets/Resources/Archive49/Sound/bmachinegun_fire.wav": "c7fd08339a203e42978ab54189b713723f181998bc9353ef9db91cac064efb91",
+    "Assets/Resources/Archive49/Sound/bmachinegun_install.wav": "64b4d37d5d274e09c65fdd24ee58b45d6993ab59ac9de2bcb46e910754711aad",
+    "Assets/Resources/Archive49/Sound/cannon_blast.wav": "00954680915db626a7014fa393d3b60d4760f7f10d282af5bbec8586e31f4f4e",
+    "Assets/Resources/Archive49/Sound/cannon_fire.wav": "8cb5cacea5685e1997277fe85f576c60f98150137ec72a2be536e4ad1f8cf055",
+    "Assets/Resources/Archive49/Sound/crystal_on.wav": "ab5727339bb5b18f4809f92f9503419ad06d0ab2809104f71233b95a983c8cae",
+    "Assets/Resources/Archive49/Sound/danger_heavy.wav": "073843a4caa64387712d1309e58c2af62cec0befccec0c76401be81999b238f4",
+    "Assets/Resources/Archive49/Sound/danger_light.wav": "f3e32147b4ade253713370e244280dd93e880711d6a5c249dcce7fcd321dbbcd",
+    "Assets/Resources/Archive49/Sound/danger_middle.wav": "5fcb796bea5c4fb1774cd199a0dfa6835b41a0607f32c4aa6aa98e9d59a5b9f6",
+    "Assets/Resources/Archive49/Sound/doublerifle_fire.wav": "6c524b413c492f0ade804bf341e667f4a3b3d57876c9d8a51f972036f31f175c",
+    "Assets/Resources/Archive49/Sound/doublerifle_overheat.wav": "96be6c478396b5ec43c23537312db1b7554d3e062a22bca26ce6a45772648335",
+    "Assets/Resources/Archive49/Sound/dragon_callup.wav": "31eca73c64df7be26dfb6f7ce57fbf797605bda7c9c3e8047ec9ade933f9db13",
+    "Assets/Resources/Archive49/Sound/dragon_claw.wav": "ae8958d4f2eceb73ba82ec6b8883438fa04e99fdfccba682f5d279a703bdbe52",
+    "Assets/Resources/Archive49/Sound/dragon_death.wav": "cb18d10c1fbf0458837c4479105997be42cfa599c405c2fb68d40ea442e71559",
+    "Assets/Resources/Archive49/Sound/dragon_fire.wav": "8f280710fef70c618cabcce2af780283ef04ef8966f77a3f3e2a13ec5ff6f8b5",
+    "Assets/Resources/Archive49/Sound/dragon_fireball.wav": "ee75ee89c884c403a3ead7fd34ce274d72b36578cee9f28d92351d6e897a6484",
+    "Assets/Resources/Archive49/Sound/dragon_plate.wav": "ed8e1f75fd51ca42b950d958125ff6cadf53b89c649b0c33ca8af16d40dec4c6",
+    "Assets/Resources/Archive49/Sound/dragon_show.wav": "3d347dda57e2cd714f255d02dd414c25e646b4b7abce5ab874b85e194b0a2080",
+    "Assets/Resources/Archive49/Sound/dragon_trample.wav": "3a33f836e7a3bd4949fcf673aed4c454e2656020e9ce1e654e1769317327b674",
+    "Assets/Resources/Archive49/Sound/dragon_whipping.wav": "72336fdbc4022ea30393bba8ba6d14312e16968054d648a2aeafd5331d4538cc",
+    "Assets/Resources/Archive49/Sound/engine_heavy.wav": "91dd0abfd15b2af055ebf9c91c45991f0d7711f48d4a92d677cd6753c86770e4",
+    "Assets/Resources/Archive49/Sound/engine_light.wav": "814b5ad09d647ed2183a6831eaa101caa5226c50bf23a7e4a40c1f940088a82d",
+    "Assets/Resources/Archive49/Sound/engine_middle.wav": "4eb4f09dd349f331f12289ee4d6ca894760d951d8ef7f357a7c605349d30f064",
+    "Assets/Resources/Archive49/Sound/howitzer_fire.wav": "155c2b0b95948e0b72883daa19192bcd4f9d1ac9c72251040c482ca53fe8cd21",
+    "Assets/Resources/Archive49/Sound/howitzer_overheat.wav": "c0fee8f2eed77c78523d776186d0a3d217b665223290cbafb6327fc9a42a43f8",
+    "Assets/Resources/Archive49/Sound/kill.wav": "33205b384cc3a4bbe5475090fce0dbd4aed77c36a541bba1bd36dd7e04c01737",
+    "Assets/Resources/Archive49/Sound/kill_2.wav": "c36b588d6cc10025f02b5b679dc66c2d9b25db8a2ec5ccfc85d2c481f94d828e",
+    "Assets/Resources/Archive49/Sound/kill_3.wav": "5f83ea06c88825b40765a291af9372b57a791acbc92832faf27c35b5ba584d94",
+    "Assets/Resources/Archive49/Sound/kill_4.wav": "57eabc3c36bccc7ab099e7abc81806e52c5d7d02e8e10d4ca7b33b47e099c2a7",
+    "Assets/Resources/Archive49/Sound/kill_5.wav": "1a11698239c342a54c1cc70ee3b25a60fbde6834f0570f449b470dd66a415268",
+    "Assets/Resources/Archive49/Sound/kill_6.wav": "46a758aa6647a2acf86d10f85881d8fdefad8007fa1c6dabb2aa8e6d2b1a3cb5",
+    "Assets/Resources/Archive49/Sound/kill_7.wav": "9f8eb4361eb93a3d293ffa651bebeed135c97c18c9e9474da66d99a189cddc2c",
+    "Assets/Resources/Archive49/Sound/kill_8.wav": "b2562650f5c76f430637c6ee94d04d5cce5685c9d9385978bda1d3c0739a16fc",
+    "Assets/Resources/Archive49/Sound/mech_assassin_start.wav": "3febaee7a0c312e19d3c45cca30f70abd423715dff6246fe1c41cbd125affda0",
+    "Assets/Resources/Archive49/Sound/mech_death.wav": "aaeb48a73b556eb621f26d62d0f96a6e2855a1831e64a61406aba826fab9283a",
+    "Assets/Resources/Archive49/Sound/mech_fade.wav": "ed3e16659b4b3be2ecb17a559f8ba7408adb3a82e8c05fd7b45434cbc6c79d11",
+    "Assets/Resources/Archive49/Sound/mech_run1.wav": "8fbb52277fbda92f4f27f3772717d125dfca321b414de8e131ba3e5acc77b387",
+    "Assets/Resources/Archive49/Sound/mech_run2.wav": "6cd05f398da354c339dc9e5ca05a9983cf9aea172d0f0ecc3d39509393fd70f8",
+    "Assets/Resources/Archive49/Sound/mech_run3.wav": "8b350513e15c9c11418e615b1caebf88bbf45318aa46070f9bb8bdbfa7cdec64",
+    "Assets/Resources/Archive49/Sound/mine_blast.wav": "ab90f7d026615bd9a0c6a3ce52a0a2543042ac96e7760e27b3a4728be206d91c",
+    "Assets/Resources/Archive49/Sound/mine_install.wav": "0272ed896b230e5a1a425c854dc01e2e74324ca4e54a3f02ec3424c2f9634211",
+    "Assets/Resources/Archive49/Sound/occ_success.wav": "416e7d91b19ea1d7f694f7b7a01c6fc62d92ae2136e47b9a0dab5ec27563a58b",
+    "Assets/Resources/Archive49/Sound/occupy.wav": "7999c7ec97efc75a413b39e337be4fdbe6aefdcb631b5531776f5a0b9cce0dbf",
+    "Assets/Resources/Archive49/Sound/our_back.wav": "49899c3a93990b28141a8e6cd2a8e7c39dd10fb2eafb34c309695f9f7b738fb0",
+    "Assets/Resources/Archive49/Sound/our_lost.wav": "83356632aef38064b29f8e79cfb83b3226f54c7b57a05d5022214261884be800",
+    "Assets/Resources/Archive49/Sound/rifle_fire.wav": "5e3e6f7b7ebc69517d576a2c798859713d5d89c7909f8e92cf497942fa1f86f3",
+    "Assets/Resources/Archive49/Sound/rifle_overheat.wav": "3a06f44a0fd2defe51ed69a7489407a8438adc4470d227d6971f6161c8f0bf8e",
+    "Assets/Resources/Archive49/Sound/rocket_bomb.wav": "af8f2f674d9e4fd44c1ae3b5fb6e64ec136bb17b0391ef9fba683ad1435b8990",
+    "Assets/Resources/Archive49/Sound/round_lose.wav": "3a20a1639f2c11f45c0559754c775e5e457d88cde32e33eada9a15511a8672ba",
+    "Assets/Resources/Archive49/Sound/round_win.wav": "447640521585ad670a0522efc05eb0e4a7dbd7cf344cbf687f9e36c75e5cdd12",
+    "Assets/Resources/Archive49/Sound/shield_hit.wav": "638bbc269b07380a10385877f702b48402db622628f0ff3f4bc2429f377a7b19",
+    "Assets/Resources/Archive49/Sound/shotgun_fire.wav": "ad83a66f54e5e028afc5ce414cbf114b35f8dd95ff56cd39c86767404e6e763d",
+    "Assets/Resources/Archive49/Sound/shotgun_overheat.wav": "d3655381590d5831cc73c8050b3c2adeb519e897694a0a0c3599f923a5225301",
+    "Assets/Resources/Archive49/Sound/their_back.wav": "d21c3bb2e967f3b3f3da8df5700273389c53d89db82ff85ce24687b925db14a1",
+    "Assets/Resources/Archive49/Sound/their_lost.wav": "41b395bffcd08083cc2b9af900eb9ffb15ab25aa21652f2b12ac87535a9ec361"
+  }
+}

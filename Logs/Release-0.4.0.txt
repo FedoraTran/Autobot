@@ -1,0 +1,40 @@
+Mech Front 0.4.0   |   Windows x64   |   Unity 6000.4.1f1
+
+SOURCE AND BUILD
+The import audit is in Archive49-Audit.json. Archive49-Catalog.jsonl.gz
+contains the per-container asset index. Entries record input paths,
+hashes and selected Unity object names. The original XAPK is separate.
+The Unity build completed successfully. The build CLI reported zero
+editor errors. The final project and isolated Play Mode copy had matching
+non-meta files across Assets.
+
+PLAY MODE
+FullCheck ran 15 cases on the final project assets. The console reported
+zero errors and zero warnings. The checks cover 11 PvP rule and arena
+combinations, three raid difficulties and a reserve change. They include
+simulated transitions and explicit state changes to reach later phases.
+See PlayChecks-0.4.0.txt.
+
+Two longer automated runs took place before the final PvP presentation
+changes. The logged times measure simulated match seconds.
+
+  Mech Team      Results at 120.7 seconds, 30 to 18, nine bots.
+  Normal raid    Results at 564.0 seconds, 56 enemies and the boss
+                 defeated, boss HP 0, five phases, 21 player deaths.
+                 The script tracked targets and triggered the salvo.
+                 The actual game systems applied damage and respawns.
+
+WINDOWS STARTUP
+MechFront-Windows-x64.zip passed the ZIP CRC scan. The extracted set of
+150 files matched the player directory by SHA-256. A separate hidden
+player launched from this extraction ran for 10 seconds. The log showed
+graphics, Mono and physics initialization without load errors or exceptions.
+The test ended that process. Combat checks were run in the Editor.
+
+Windows ZIP SHA-256
+8e7f1ba26dd0f047a466dc0521612fe03b303b77ac11b78d51a468b2725ff88c
+Assembly-CSharp.dll SHA-256
+17d31bc9ef9b7db3d36cfc0b5e20257f413f8738589da39c4c7086b412074d8d
+
+These checks verify the local build. The original live service is not
+available for an end-to-end comparison of timing, behavior or rendering.

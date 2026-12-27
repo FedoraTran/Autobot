@@ -1,0 +1,2373 @@
+{
+ "fps": [
+  {
+   "name": "RW_3Gatlin_A01_HeavyShock",
+   "vertices": 1470,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Skill": 0.667,
+    "Reload": 1.533,
+    "TakeIn": 1.2,
+    "Heat": 2.0,
+    "Idle_HSL": 0.033,
+    "Reload_HSL": 1.534,
+    "Off_HSL": 0.267,
+    "Fire_HSL": 0.267,
+    "Fire": 0.267,
+    "On": 0.267
+   },
+   "size": 178542
+  },
+  {
+   "name": "RW_3Gatlin_A01_LightSpy",
+   "vertices": 1470,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Fire": 0.267,
+    "TakeIn": 1.2,
+    "Heat": 2.0,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "Reload": 1.533
+   },
+   "size": 157726
+  },
+  {
+   "name": "RW_3Gatlin_A01_MainBattle",
+   "vertices": 1470,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.0,
+    "Idle": 0.033,
+    "Reload": 1.533,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "TakeIn": 1.2
+   },
+   "size": 157726
+  },
+  {
+   "name": "RW_3Gatlin_A02_HeavyShock",
+   "vertices": 1536,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload": 1.533,
+    "Fire_HSL": 0.267,
+    "TakeIn": 1.2,
+    "Heat": 2.0,
+    "Off_HSL": 0.267,
+    "On": 0.267,
+    "Idle": 0.033,
+    "Skill": 0.667,
+    "Fire": 0.267,
+    "Reload_HSL": 1.534,
+    "Idle_HSL": 0.033
+   },
+   "size": 183690
+  },
+  {
+   "name": "RW_3Gatlin_A02_LightSpy",
+   "vertices": 1536,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Fire": 0.267,
+    "Heat": 2.0,
+    "Reload": 1.533,
+    "TakeIn": 1.2,
+    "Skill": 0.667,
+    "Idle": 0.033
+   },
+   "size": 162874
+  },
+  {
+   "name": "RW_3Gatlin_A02_MainBattle",
+   "vertices": 1536,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload": 1.533,
+    "Idle": 0.033,
+    "Skill": 0.667,
+    "Heat": 2.0,
+    "Fire": 0.267,
+    "TakeIn": 1.2
+   },
+   "size": 162874
+  },
+  {
+   "name": "RW_3Gatlin_A03_HeavyShock",
+   "vertices": 2412,
+   "bones": [
+    "Bone01",
+    "Bone04",
+    "BoneWeapon",
+    "Bone03",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Off_HSL": 0.267,
+    "Idle": 0.033,
+    "Reload_HSL": 1.534,
+    "Fire_HSL": 0.267,
+    "On": 0.267,
+    "Idle_HSL": 0.033,
+    "Fire": 0.267,
+    "TakeIn": 1.2,
+    "Reload": 1.533,
+    "Heat": 2.0,
+    "Skill": 0.667
+   },
+   "size": 246582
+  },
+  {
+   "name": "RW_3Gatlin_A03_LightSpy",
+   "vertices": 2412,
+   "bones": [
+    "Bone01",
+    "Bone04",
+    "BoneWeapon",
+    "Bone03",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.0,
+    "Idle": 0.033,
+    "Reload": 1.533,
+    "Skill": 0.667,
+    "TakeIn": 1.2,
+    "Fire": 0.267
+   },
+   "size": 225766
+  },
+  {
+   "name": "RW_3Gatlin_A03_MainBattle",
+   "vertices": 2412,
+   "bones": [
+    "Bone01",
+    "Bone04",
+    "BoneWeapon",
+    "Bone03",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Fire": 0.267,
+    "Reload": 1.533,
+    "TakeIn": 1.2,
+    "Heat": 2.0,
+    "Idle": 0.033,
+    "Skill": 0.667
+   },
+   "size": 225766
+  },
+  {
+   "name": "RW_3Gatlin_A04_HeavyShock",
+   "vertices": 2058,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "On": 0.267,
+    "Heat": 2.0,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "Off_HSL": 0.267,
+    "Reload": 1.533,
+    "Reload_HSL": 1.534,
+    "Idle": 0.033,
+    "Fire_HSL": 0.267,
+    "Idle_HSL": 0.033,
+    "TakeIn": 1.2
+   },
+   "size": 222798
+  },
+  {
+   "name": "RW_3Gatlin_A04_LightSpy",
+   "vertices": 2058,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload": 1.533,
+    "Idle": 0.033,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "TakeIn": 1.2,
+    "Heat": 2.0
+   },
+   "size": 201982
+  },
+  {
+   "name": "RW_3Gatlin_A04_MainBattle",
+   "vertices": 2058,
+   "bones": [
+    "Bone01",
+    "Bone03",
+    "Bone04",
+    "BoneWeapon",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.0,
+    "TakeIn": 1.2,
+    "Fire": 0.267,
+    "Idle": 0.033,
+    "Skill": 0.667,
+    "Reload": 1.533
+   },
+   "size": 201982
+  },
+  {
+   "name": "RW_4RPG_L_A01_MainBattle",
+   "vertices": 1474,
+   "bones": [
+    "BoneWeapon",
+    "Dummy01",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.3,
+    "TakeIn": 0.6,
+    "Idle": 0.033,
+    "TakeOut": 0.367
+   },
+   "size": 116425
+  },
+  {
+   "name": "RW_4RPG_L_A02_MainBattle",
+   "vertices": 1415,
+   "bones": [
+    "BoneWeapon",
+    "Dummy01",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "TakeOut": 0.367,
+    "TakeIn": 0.6,
+    "Idle": 0.033,
+    "Fire": 0.3
+   },
+   "size": 112649
+  },
+  {
+   "name": "RW_5RPG_L_A01_MainBattle",
+   "vertices": 1739,
+   "bones": [
+    "BoneWeapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "TakeOut": 0.367,
+    "Fire": 0.267,
+    "TakeIn": 0.6,
+    "Idle": 0.033
+   },
+   "size": 131662
+  },
+  {
+   "name": "RW_5RPG_L_A02_MainBattle",
+   "vertices": 1427,
+   "bones": [
+    "BoneWeapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "TakeOut": 0.367,
+    "Idle": 0.033,
+    "TakeIn": 0.6,
+    "Fire": 0.267
+   },
+   "size": 109234
+  },
+  {
+   "name": "RW_6Gatlin_A01_HeavyShock",
+   "vertices": 2416,
+   "bones": [
+    "Dummy01",
+    "BoneWeapon",
+    "Bone05",
+    "Bone06",
+    "Bone03",
+    "Dummy02",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Off_HSL": 0.267,
+    "Idle_HSL": 0.033,
+    "Heat": 2.0,
+    "Reload": 1.533,
+    "TakeIn": 1.2,
+    "On": 0.267,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "Reload_HSL": 1.533,
+    "Fire_HSL": 0.267,
+    "Fire": 0.267
+   },
+   "size": 263180
+  },
+  {
+   "name": "RW_6Gatlin_A01_LightSpy",
+   "vertices": 2493,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone05",
+    "Dummy02",
+    "Bone06",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.0,
+    "Fire": 0.267,
+    "TakeIn": 1.2,
+    "Idle": 0.033,
+    "Reload": 1.533,
+    "Skill": 0.667
+   },
+   "size": 241652
+  },
+  {
+   "name": "RW_6Gatlin_A01_MainBattle",
+   "vertices": 2493,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone05",
+    "Dummy02",
+    "Bone06",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload": 1.533,
+    "Skill": 0.667,
+    "Heat": 2.0,
+    "Idle": 0.033,
+    "Fire": 0.267,
+    "TakeIn": 1.2
+   },
+   "size": 241652
+  },
+  {
+   "name": "RW_6Gatlin_A02_HeavyShock",
+   "vertices": 2420,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Bone05",
+    "Dummy02",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle_HSL": 0.033,
+    "Reload_HSL": 1.533,
+    "Reload": 1.533,
+    "Skill": 0.667,
+    "Fire": 0.267,
+    "Idle": 0.033,
+    "Fire_HSL": 0.267,
+    "Heat": 2.0,
+    "On": 0.267,
+    "Off_HSL": 0.267,
+    "TakeIn": 1.2
+   },
+   "size": 260419
+  },
+  {
+   "name": "RW_6Gatlin_A02_LightSpy",
+   "vertices": 2420,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Bone05",
+    "Dummy02",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Skill": 0.667,
+    "Fire": 0.267,
+    "Reload": 1.533,
+    "TakeIn": 1.2,
+    "Heat": 2.0
+   },
+   "size": 234419
+  },
+  {
+   "name": "RW_6Gatlin_A02_MainBattle",
+   "vertices": 2420,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Bone05",
+    "Dummy02",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "TakeIn": 1.2,
+    "Heat": 2.0,
+    "Fire": 0.267,
+    "Reload": 1.533,
+    "Idle": 0.033,
+    "Skill": 0.667
+   },
+   "size": 234419
+  },
+  {
+   "name": "RW_6Gatlin_A03_HeavyShock",
+   "vertices": 3767,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Dummy02",
+    "Bone05",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Idle_HSL": 0.033,
+    "Idle": 0.033,
+    "Fire": 0.267,
+    "Reload": 1.533,
+    "Fire_HSL": 0.267,
+    "Reload_HSL": 1.533,
+    "Off_HSL": 0.267,
+    "On": 0.267,
+    "Heat": 2.0,
+    "TakeIn": 1.2
+   },
+   "size": 356141
+  },
+  {
+   "name": "RW_6Gatlin_A03_LightSpy",
+   "vertices": 3767,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Dummy02",
+    "Bone05",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "TakeIn": 1.2,
+    "Reload": 1.533,
+    "Heat": 2.0,
+    "Skill": 0.667,
+    "Fire": 0.267,
+    "Idle": 0.033
+   },
+   "size": 330131
+  },
+  {
+   "name": "RW_6Gatlin_A03_MainBattle",
+   "vertices": 3767,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Dummy02",
+    "Bone05",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Heat": 2.0,
+    "Fire": 0.267,
+    "Idle": 0.033,
+    "TakeIn": 1.2,
+    "Reload": 1.533
+   },
+   "size": 330131
+  },
+  {
+   "name": "RW_6Gatlin_A04_HeavyShock",
+   "vertices": 3771,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Dummy02",
+    "Bone05",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload_HSL": 1.533,
+    "TakeIn": 1.2,
+    "Idle": 0.033,
+    "Fire_HSL": 0.267,
+    "Off_HSL": 0.267,
+    "Heat": 0.4,
+    "Idle_HSL": 0.033,
+    "On": 0.267,
+    "Skill": 0.667,
+    "Reload": 1.533,
+    "Fire": 0.267
+   },
+   "size": 341347
+  },
+  {
+   "name": "RW_6Gatlin_A04_LightSpy",
+   "vertices": 4241,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Dummy02",
+    "Bone05",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Heat": 2.0,
+    "Reload": 1.533,
+    "Fire": 0.267,
+    "Idle": 0.033,
+    "TakeIn": 1.2
+   },
+   "size": 364151
+  },
+  {
+   "name": "RW_6Gatlin_A04_MainBattle",
+   "vertices": 4241,
+   "bones": [
+    "Dummy01",
+    "Bone03",
+    "BoneWeapon",
+    "Bone06",
+    "Dummy02",
+    "Bone05",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Fire": 0.267,
+    "TakeIn": 1.2,
+    "Skill": 0.667,
+    "Heat": 2.0,
+    "Reload": 1.533,
+    "Idle": 0.033
+   },
+   "size": 364151
+  },
+  {
+   "name": "RW_6RPG_L_A01_MainBattle",
+   "vertices": 1251,
+   "bones": [
+    "BoneWeapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.267,
+    "TakeOut": 0.367,
+    "TakeIn": 0.6
+   },
+   "size": 94574
+  },
+  {
+   "name": "RW_AKStyle_A01_LightSpy",
+   "vertices": 2589,
+   "bones": [
+    "Bone02",
+    "BoneWeapon",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.0,
+    "Skill": 0.667,
+    "TakeIn": 1.2,
+    "Reload": 1.533,
+    "Idle": 0.033,
+    "Fire": 0.267
+   },
+   "size": 224704
+  },
+  {
+   "name": "RW_AKStyle_A02_LightSpy",
+   "vertices": 3056,
+   "bones": [
+    "BoneWeapon",
+    "Bone03",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Fire": 0.267,
+    "Reload": 1.533,
+    "Idle": 0.033,
+    "Heat": 2.0,
+    "TakeIn": 1.2
+   },
+   "size": 257952
+  },
+  {
+   "name": "RW_AKStyle_A03_LightSpy",
+   "vertices": 3041,
+   "bones": [
+    "BoneWeapon",
+    "Bone03",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Fire": 0.267,
+    "Heat": 2.0,
+    "Reload": 1.533,
+    "TakeIn": 1.2,
+    "Idle": 0.033
+   },
+   "size": 255864
+  },
+  {
+   "name": "RW_AKStyle_A04_LightSpy",
+   "vertices": 3436,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.0,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "TakeIn": 1.2,
+    "Fire": 0.267,
+    "Reload": 1.533
+   },
+   "size": 283052
+  },
+  {
+   "name": "RW_Cannon23_A01_HeavyShock",
+   "vertices": 2367,
+   "bones": [
+    "BoneWeapon",
+    "Bone04",
+    "Bone03",
+    "Bone05",
+    "Bone02",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "TakeIn": 1.2,
+    "Idle_HSL": 0.033,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "On": 0.267,
+    "Reload_HSL": 1.533,
+    "Fire_HSL": 0.267,
+    "Idle": 0.033,
+    "Reload": 1.533,
+    "Heat": 3.333,
+    "Off_HSL": 0.267
+   },
+   "size": 266340
+  },
+  {
+   "name": "RW_Cannon23_A01_MainBattle",
+   "vertices": 2367,
+   "bones": [
+    "BoneWeapon",
+    "Bone04",
+    "Bone03",
+    "Bone05",
+    "Bone02",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Heat": 3.333,
+    "TakeIn": 1.2,
+    "Idle": 0.033,
+    "Reload": 1.533,
+    "Fire": 0.267
+   },
+   "size": 242932
+  },
+  {
+   "name": "RW_Cannon23_A02_HeavyShock",
+   "vertices": 1571,
+   "bones": [
+    "BoneWeapon",
+    "Bone01",
+    "Bone04",
+    "Bone03",
+    "Bone02",
+    "Bone05",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Reload_HSL": 1.533,
+    "Idle_HSL": 0.033,
+    "On": 0.267,
+    "Reload": 1.533,
+    "Off_HSL": 0.267,
+    "Fire": 0.267,
+    "TakeIn": 1.2,
+    "Heat": 3.333,
+    "Fire_HSL": 0.267,
+    "Skill": 0.667
+   },
+   "size": 202004
+  },
+  {
+   "name": "RW_Cannon23_A02_MainBattle",
+   "vertices": 1571,
+   "bones": [
+    "BoneWeapon",
+    "Bone01",
+    "Bone04",
+    "Bone03",
+    "Bone02",
+    "Bone05",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload": 1.533,
+    "Idle": 0.033,
+    "Heat": 3.333,
+    "Skill": 0.667,
+    "Fire": 0.267,
+    "TakeIn": 1.2
+   },
+   "size": 178596
+  },
+  {
+   "name": "RW_Cannon23_A03_HeavyShock",
+   "vertices": 3337,
+   "bones": [
+    "BoneWeapon",
+    "Bone01",
+    "Bone04",
+    "Bone03",
+    "Bone05",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "On": 0.267,
+    "Reload": 1.533,
+    "Idle": 0.033,
+    "Idle_HSL": 0.033,
+    "Heat": 3.333,
+    "Fire": 0.267,
+    "Off_HSL": 0.267,
+    "TakeIn": 1.2,
+    "Fire_HSL": 0.267,
+    "Reload_HSL": 1.533,
+    "Skill": 0.667
+   },
+   "size": 337132
+  },
+  {
+   "name": "RW_Cannon23_A03_MainBattle",
+   "vertices": 3337,
+   "bones": [
+    "BoneWeapon",
+    "Bone01",
+    "Bone04",
+    "Bone03",
+    "Bone05",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Heat": 3.333,
+    "Reload": 1.533,
+    "Fire": 0.267,
+    "Idle": 0.033,
+    "TakeIn": 1.2
+   },
+   "size": 313724
+  },
+  {
+   "name": "RW_Cannon23_A04_HeavyShock",
+   "vertices": 2453,
+   "bones": [
+    "BoneWeapon",
+    "Bone01",
+    "Bone04",
+    "Bone03",
+    "Bone05",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Fire": 0.267,
+    "Idle_HSL": 0.033,
+    "Skill": 0.667,
+    "Reload_HSL": 1.533,
+    "Idle": 0.033,
+    "Off_HSL": 0.267,
+    "Reload": 1.533,
+    "TakeIn": 1.2,
+    "Fire_HSL": 0.267,
+    "Heat": 3.333
+   },
+   "size": 262749
+  },
+  {
+   "name": "RW_Cannon23_A04_MainBattle",
+   "vertices": 2453,
+   "bones": [
+    "BoneWeapon",
+    "Bone01",
+    "Bone04",
+    "Bone03",
+    "Bone05",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload": 1.533,
+    "Heat": 3.333,
+    "Fire": 0.267,
+    "Idle": 0.033,
+    "Skill": 0.667,
+    "TakeIn": 1.2
+   },
+   "size": 242232
+  },
+  {
+   "name": "RW_Cannon37_A01_HeavyShock",
+   "vertices": 2289,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Dummy01",
+    "Bone03",
+    "Bone05",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Fire_HSL": 0.267,
+    "Fire": 0.267,
+    "Idle_HSL": 0.033,
+    "Reload": 1.567,
+    "TakeIn": 1.2,
+    "Heat": 2.0,
+    "Skill": 0.667,
+    "Off_HSL": 0.267,
+    "Reload_HSL": 1.567,
+    "On": 0.267,
+    "Idle": 0.033
+   },
+   "size": 235818
+  },
+  {
+   "name": "RW_Cannon37_A01_MainBattle",
+   "vertices": 2289,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Dummy01",
+    "Bone03",
+    "Bone05",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Heat": 3.0,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "TakeIn": 1.2,
+    "Reload": 1.567
+   },
+   "size": 222682
+  },
+  {
+   "name": "RW_Cannon37_A02_HeavyShock",
+   "vertices": 2954,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Dummy01",
+    "Bone05",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "On": 0.267,
+    "Fire_HSL": 0.267,
+    "Heat": 2.0,
+    "Idle_HSL": 0.033,
+    "TakeIn": 1.2,
+    "Idle": 0.033,
+    "Reload_HSL": 1.567,
+    "Off_HSL": 0.267,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "Reload": 1.567
+   },
+   "size": 283610
+  },
+  {
+   "name": "RW_Cannon37_A02_MainBattle",
+   "vertices": 2954,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Dummy01",
+    "Bone05",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "TakeIn": 1.2,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "Reload": 1.567,
+    "Idle": 0.033,
+    "Heat": 3.0
+   },
+   "size": 270474
+  },
+  {
+   "name": "RW_Cannon37_A03_HeavyShock",
+   "vertices": 3642,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Dummy01",
+    "Bone03",
+    "Bone05",
+    "Bone06",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "TakeIn": 1.2,
+    "Idle_HSL": 0.033,
+    "Reload_HSL": 1.567,
+    "Skill": 0.667,
+    "On": 0.267,
+    "Reload": 1.567,
+    "Fire_HSL": 0.267,
+    "Fire": 0.267,
+    "Heat": 2.0,
+    "Off_HSL": 0.267,
+    "Idle": 0.033
+   },
+   "size": 350528
+  },
+  {
+   "name": "RW_Cannon37_A03_MainBattle",
+   "vertices": 3642,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Dummy01",
+    "Bone03",
+    "Bone05",
+    "Bone06",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Reload": 1.567,
+    "Fire": 0.267,
+    "TakeIn": 1.2,
+    "Heat": 3.0,
+    "Skill": 0.667
+   },
+   "size": 334128
+  },
+  {
+   "name": "RW_Cannon37_A04_HeavyShock",
+   "vertices": 4120,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Bone05",
+    "Bone06",
+    "Bone01",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle_HSL": 0.033,
+    "Reload_HSL": 1.567,
+    "Fire": 0.267,
+    "Off_HSL": 0.267,
+    "Idle": 0.033,
+    "Heat": 2.0,
+    "TakeIn": 1.2,
+    "On": 0.267,
+    "Fire_HSL": 0.267,
+    "Reload": 1.567,
+    "Skill": 0.667
+   },
+   "size": 375328
+  },
+  {
+   "name": "RW_Cannon37_A04_MainBattle",
+   "vertices": 4120,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Bone05",
+    "Bone06",
+    "Bone01",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.267,
+    "Skill": 0.667,
+    "Heat": 3.0,
+    "TakeIn": 1.2,
+    "Reload": 1.567
+   },
+   "size": 360560
+  },
+  {
+   "name": "RW_DAKStyle_A01_LightSpy",
+   "vertices": 3099,
+   "bones": [
+    "BoneWeapon",
+    "Bone03",
+    "Dummy01",
+    "Bone05",
+    "Bone07",
+    "Bone08",
+    "Bone06",
+    "Bone04",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Skill": 0.667,
+    "Reload": 1.233,
+    "TakeIn": 1.2,
+    "Heat": 2.267,
+    "Fire": 0.7
+   },
+   "size": 308203
+  },
+  {
+   "name": "RW_DAKStyle_A02_LightSpy",
+   "vertices": 3269,
+   "bones": [
+    "BoneWeapon",
+    "Bone05",
+    "Bone04",
+    "Bone06",
+    "Bone07",
+    "Bone02",
+    "Bone08",
+    "Bone03",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.267,
+    "Reload": 1.233,
+    "Fire": 0.7,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "TakeIn": 1.2
+   },
+   "size": 314715
+  },
+  {
+   "name": "RW_DAKStyle_A03_LightSpy",
+   "vertices": 3210,
+   "bones": [
+    "BoneWeapon",
+    "Bone03",
+    "Bone05",
+    "Bone02",
+    "Bone06",
+    "Bone04",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Heat": 2.267,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "Fire": 0.7,
+    "TakeIn": 1.2,
+    "Reload": 1.267
+   },
+   "size": 297353
+  },
+  {
+   "name": "RW_DAKStyle_A04_LightSpy",
+   "vertices": 3229,
+   "bones": [
+    "BoneWeapon",
+    "Bone03",
+    "Bone05",
+    "Bone06",
+    "Bone02",
+    "Bone04",
+    "Dummy01",
+    "Bone01",
+    "FirePoint",
+    "MuzzleFlash",
+    "HotLight"
+   ],
+   "clips": {
+    "Reload": 1.267,
+    "TakeIn": 1.2,
+    "Skill": 0.667,
+    "Fire": 0.7,
+    "Heat": 2.267,
+    "Idle": 0.033
+   },
+   "size": 303875
+  },
+  {
+   "name": "RW_Dao01_A01_HeavyShock",
+   "vertices": 1012,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.5,
+    "Idle": 0.033
+   },
+   "size": 75203
+  },
+  {
+   "name": "RW_Dao01_A01_LightSpy",
+   "vertices": 1012,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.5,
+    "Idle": 0.033
+   },
+   "size": 75203
+  },
+  {
+   "name": "RW_Dao01_A01_MainBattle",
+   "vertices": 1012,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.5
+   },
+   "size": 75203
+  },
+  {
+   "name": "RW_Dao01_A02_HeavyShock",
+   "vertices": 2187,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.5
+   },
+   "size": 161107
+  },
+  {
+   "name": "RW_Dao01_A02_LightSpy",
+   "vertices": 2187,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.5,
+    "Idle": 0.033
+   },
+   "size": 161107
+  },
+  {
+   "name": "RW_Dao01_A02_MainBattle",
+   "vertices": 2187,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.5
+   },
+   "size": 161107
+  },
+  {
+   "name": "RW_Dao01_A03_HeavyShock",
+   "vertices": 2859,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.5,
+    "Idle": 0.033
+   },
+   "size": 210007
+  },
+  {
+   "name": "RW_Dao01_A03_LightSpy",
+   "vertices": 2859,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.5,
+    "Idle": 0.033
+   },
+   "size": 210007
+  },
+  {
+   "name": "RW_Dao01_A03_MainBattle",
+   "vertices": 2859,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.5
+   },
+   "size": 210007
+  },
+  {
+   "name": "RW_Dao01_A04_HeavyShock",
+   "vertices": 2674,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.5
+   },
+   "size": 196823
+  },
+  {
+   "name": "RW_Dao01_A04_LightSpy",
+   "vertices": 2674,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.5,
+    "Idle": 0.033
+   },
+   "size": 196823
+  },
+  {
+   "name": "RW_Dao01_A04_MainBattle",
+   "vertices": 2674,
+   "bones": [
+    "Bone_S_weapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Fire": 0.5
+   },
+   "size": 196823
+  },
+  {
+   "name": "RW_Howitzer_A01_MainBattle",
+   "vertices": 1780,
+   "bones": [
+    "Bone01",
+    "BoneWeapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Fire_B": 0.5,
+    "TakeIn": 0.667,
+    "Idle": 0.033,
+    "Reload": 1.867,
+    "Fire_E": 0.4,
+    "Fire": 0.4,
+    "Heat": 1.0
+   },
+   "size": 157235
+  },
+  {
+   "name": "RW_Howitzer_A02_MainBattle",
+   "vertices": 2172,
+   "bones": [
+    "Bone01",
+    "BoneWeapon",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "TakeIn": 0.667,
+    "Fire": 0.4,
+    "Idle": 0.033,
+    "Reload": 1.867,
+    "Fire_E": 0.4,
+    "Heat": 1.0,
+    "Fire_B": 0.5
+   },
+   "size": 185659
+  },
+  {
+   "name": "RW_Howitzer_A03_MainBattle",
+   "vertices": 3078,
+   "bones": [
+    "Bone01",
+    "BoneWeapon",
+    "WeaponDummy02",
+    "WeaponDummy01",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire_B": 0.5,
+    "Reload": 1.867,
+    "Skill": 0.667,
+    "Heat": 1.0,
+    "Idle": 0.033,
+    "Fire": 0.4,
+    "TakeIn": 0.667,
+    "Fire_E": 0.4
+   },
+   "size": 264271
+  },
+  {
+   "name": "RW_Howitzer_A04_MainBattle",
+   "vertices": 3717,
+   "bones": [
+    "Bone01",
+    "BoneWeapon",
+    "WeaponDummy01",
+    "WeaponDummy02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire_B": 0.5,
+    "Skill": 0.667,
+    "Fire_E": 0.4,
+    "Fire": 0.4,
+    "TakeIn": 0.667,
+    "Heat": 1.0,
+    "Reload": 1.867,
+    "Idle": 0.033
+   },
+   "size": 311479
+  },
+  {
+   "name": "RW_JiaNongPao120_A01_HeavyShock",
+   "vertices": 1314,
+   "bones": [
+    "BoneWeapon",
+    "Bone05",
+    "Bone04",
+    "Bone06",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.6,
+    "Skill": 0.667,
+    "Fire_HSL": 0.6,
+    "Idle": 0.033,
+    "Reload": 1.333,
+    "Off_HSL": 0.267,
+    "Heat": 1.333,
+    "Idle_HSL": 0.033,
+    "TakeIn": 0.833,
+    "On": 0.267,
+    "Reload_HSL": 1.333
+   },
+   "size": 151905
+  },
+  {
+   "name": "RW_JiaNongPao120_A02_HeavyShock",
+   "vertices": 1868,
+   "bones": [
+    "BoneWeapon",
+    "Bone04",
+    "Bone06",
+    "Bone03",
+    "Bone05",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Reload": 1.333,
+    "Heat": 1.333,
+    "Idle": 0.033,
+    "On": 0.267,
+    "Reload_HSL": 1.333,
+    "Idle_HSL": 0.033,
+    "Fire_HSL": 0.6,
+    "Off_HSL": 0.267,
+    "Skill": 0.667,
+    "TakeIn": 0.833,
+    "Fire": 0.6
+   },
+   "size": 192845
+  },
+  {
+   "name": "RW_JiaNongPao120_A03_HeavyShock",
+   "vertices": 2239,
+   "bones": [
+    "BoneWeapon",
+    "Bone05",
+    "Bone06",
+    "Bone04",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Reload": 1.333,
+    "Heat": 1.333,
+    "Fire": 0.6,
+    "TakeIn": 0.833,
+    "Reload_HSL": 1.333,
+    "Off_HSL": 0.267,
+    "On": 0.267,
+    "Fire_HSL": 0.6,
+    "Skill": 0.667,
+    "Idle_HSL": 0.033,
+    "Idle": 0.033
+   },
+   "size": 220201
+  },
+  {
+   "name": "RW_JiaNongPao120_A04_HeavyShock",
+   "vertices": 2773,
+   "bones": [
+    "BoneWeapon",
+    "Bone04",
+    "Bone05",
+    "Bone06",
+    "Bone03",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle_HSL": 0.033,
+    "Heat": 1.333,
+    "Fire": 0.6,
+    "Reload": 1.333,
+    "TakeIn": 0.833,
+    "Reload_HSL": 1.333,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "Fire_HSL": 0.6,
+    "On": 0.267,
+    "Off_HSL": 0.267
+   },
+   "size": 259813
+  },
+  {
+   "name": "RW_JiaNongPao90_A01_HeavyShock",
+   "vertices": 1969,
+   "bones": [
+    "Bone02",
+    "BoneWeapon",
+    "Bone07",
+    "Bone06",
+    "Bone03",
+    "Dummy01",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "TakeIn": 1.0,
+    "Fire": 1.0,
+    "Reload": 1.567,
+    "Reload_HSL": 1.533,
+    "Idle_HSL": 0.033,
+    "Fire_HSL": 1.0,
+    "Skill": 0.667,
+    "Off_HSL": 0.267,
+    "On": 0.267,
+    "Idle": 0.033
+   },
+   "size": 211159
+  },
+  {
+   "name": "RW_JiaNongPao90_A02_HeavyShock",
+   "vertices": 2757,
+   "bones": [
+    "BoneWeapon",
+    "Bone02",
+    "Bone07",
+    "Bone06",
+    "Bone03",
+    "Dummy01",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 1.0,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "Reload_HSL": 1.533,
+    "Reload": 1.567,
+    "TakeIn": 1.0,
+    "Idle_HSL": 0.033,
+    "On": 0.267,
+    "Off_HSL": 0.267,
+    "Fire_HSL": 1.0
+   },
+   "size": 270603
+  },
+  {
+   "name": "RW_JiaNongPao90_A03_HeavyShock",
+   "vertices": 2749,
+   "bones": [
+    "Bone03",
+    "BoneWeapon",
+    "Dummy01",
+    "Bone07",
+    "Bone06",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Reload_HSL": 1.533,
+    "On": 0.267,
+    "Fire_HSL": 1.0,
+    "Fire": 1.0,
+    "Off_HSL": 0.267,
+    "Idle_HSL": 0.033,
+    "Idle": 0.033,
+    "TakeIn": 1.0,
+    "Reload": 1.567
+   },
+   "size": 276590
+  },
+  {
+   "name": "RW_JiaNongPao90_A04_HeavyShock",
+   "vertices": 2884,
+   "bones": [
+    "Bone03",
+    "BoneWeapon",
+    "Bone02",
+    "Bone06",
+    "Bone07",
+    "Dummy01",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Reload": 1.567,
+    "Idle_HSL": 0.033,
+    "Reload_HSL": 1.533,
+    "Idle": 0.033,
+    "Off_HSL": 0.267,
+    "On": 0.267,
+    "Skill": 0.667,
+    "Fire": 1.0,
+    "TakeIn": 1.0,
+    "Fire_HSL": 1.0
+   },
+   "size": 277783
+  },
+  {
+   "name": "RW_Shotgun_A01_LightSpy",
+   "vertices": 1396,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "TakeIn": 0.667,
+    "Heat": 1.0,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "Fire": 0.333,
+    "Reload": 1.767
+   },
+   "size": 133925
+  },
+  {
+   "name": "RW_Shotgun_A01_MainBattle",
+   "vertices": 1396,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "Heat": 1.0,
+    "Reload": 1.767,
+    "TakeIn": 0.667,
+    "Idle": 0.033,
+    "Fire": 0.333
+   },
+   "size": 133925
+  },
+  {
+   "name": "RW_Shotgun_A02_LightSpy",
+   "vertices": 2124,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.333,
+    "Heat": 1.0,
+    "Reload": 1.767,
+    "Skill": 0.667,
+    "Idle": 0.033,
+    "TakeIn": 0.667
+   },
+   "size": 188053
+  },
+  {
+   "name": "RW_Shotgun_A02_MainBattle",
+   "vertices": 2124,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Heat": 1.0,
+    "Idle": 0.033,
+    "Reload": 1.767,
+    "Skill": 0.667,
+    "TakeIn": 0.667,
+    "Fire": 0.333
+   },
+   "size": 188053
+  },
+  {
+   "name": "RW_Shotgun_A03_LightSpy",
+   "vertices": 3024,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "TakeIn": 0.667,
+    "Fire": 0.333,
+    "Skill": 0.667,
+    "Reload": 1.767,
+    "Heat": 1.0,
+    "Idle": 0.033
+   },
+   "size": 255301
+  },
+  {
+   "name": "RW_Shotgun_A03_MainBattle",
+   "vertices": 3024,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Idle": 0.033,
+    "Reload": 1.767,
+    "Skill": 0.667,
+    "Fire": 0.333,
+    "TakeIn": 0.667,
+    "Heat": 1.0
+   },
+   "size": 255301
+  },
+  {
+   "name": "RW_Shotgun_A04_LightSpy",
+   "vertices": 3367,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Skill": 0.667,
+    "TakeIn": 0.667,
+    "Idle": 0.033,
+    "Reload": 1.767,
+    "Fire": 0.333,
+    "Heat": 1.0
+   },
+   "size": 280793
+  },
+  {
+   "name": "RW_Shotgun_A04_MainBattle",
+   "vertices": 3367,
+   "bones": [
+    "BoneWeapon",
+    "Dummy03",
+    "Bone01",
+    "Bone02",
+    "FirePoint",
+    "MuzzleFlash"
+   ],
+   "clips": {
+    "Fire": 0.333,
+    "TakeIn": 0.667,
+    "Idle": 0.033,
+    "Reload": 1.767,
+    "Heat": 1.0,
+    "Skill": 0.667
+   },
+   "size": 280793
+  }
+ ],
+ "held": [
+  {
+   "name": "RW_3Gatlin_A01",
+   "vertices": 1964,
+   "size": 79782
+  },
+  {
+   "name": "RW_3Gatlin_A02",
+   "vertices": 2052,
+   "size": 83366
+  },
+  {
+   "name": "RW_3Gatlin_A03",
+   "vertices": 2184,
+   "size": 87890
+  },
+  {
+   "name": "RW_3Gatlin_A04",
+   "vertices": 2325,
+   "size": 92414
+  },
+  {
+   "name": "RW_4RPG_L_A01",
+   "vertices": 2176,
+   "size": 87633
+  },
+  {
+   "name": "RW_4RPG_L_A02",
+   "vertices": 2138,
+   "size": 86753
+  },
+  {
+   "name": "RW_5RPG_L_A01",
+   "vertices": 2779,
+   "size": 113985
+  },
+  {
+   "name": "RW_5RPG_L_A02",
+   "vertices": 2935,
+   "size": 120753
+  },
+  {
+   "name": "RW_6Gatlin_A01",
+   "vertices": 3420,
+   "size": 136912
+  },
+  {
+   "name": "RW_6Gatlin_A02",
+   "vertices": 4239,
+   "size": 169600
+  },
+  {
+   "name": "RW_6Gatlin_A03",
+   "vertices": 5158,
+   "size": 205008
+  },
+  {
+   "name": "RW_6Gatlin_A04",
+   "vertices": 43,
+   "size": 1860
+  },
+  {
+   "name": "RW_6RPG_L_A01",
+   "vertices": 2446,
+   "size": 96033
+  },
+  {
+   "name": "RW_AKStyle_A01",
+   "vertices": 2292,
+   "size": 89426
+  },
+  {
+   "name": "RW_AKStyle_A02",
+   "vertices": 3022,
+   "size": 118138
+  },
+  {
+   "name": "RW_AKStyle_A03",
+   "vertices": 3688,
+   "size": 144538
+  },
+  {
+   "name": "RW_AKStyle_A04",
+   "vertices": 20,
+   "size": 846
+  },
+  {
+   "name": "RW_Cannon23_A01",
+   "vertices": 2036,
+   "size": 83097
+  },
+  {
+   "name": "RW_Cannon23_A02",
+   "vertices": 2388,
+   "size": 97481
+  },
+  {
+   "name": "RW_Cannon23_A03",
+   "vertices": 2996,
+   "size": 122937
+  },
+  {
+   "name": "RW_Cannon23_A04",
+   "vertices": 26,
+   "size": 1161
+  },
+  {
+   "name": "RW_Cannon37_A01",
+   "vertices": 1811,
+   "size": 73293
+  },
+  {
+   "name": "RW_Cannon37_A02",
+   "vertices": 2515,
+   "size": 101053
+  },
+  {
+   "name": "RW_Cannon37_A03",
+   "vertices": 3294,
+   "size": 131717
+  },
+  {
+   "name": "RW_Cannon37_A04",
+   "vertices": 4379,
+   "size": 175677
+  },
+  {
+   "name": "RW_DAKStyle_A01",
+   "vertices": 2622,
+   "size": 104264
+  },
+  {
+   "name": "RW_DAKStyle_A02",
+   "vertices": 2981,
+   "size": 119268
+  },
+  {
+   "name": "RW_DAKStyle_A03",
+   "vertices": 2853,
+   "size": 115184
+  },
+  {
+   "name": "RW_DAKStyle_A04",
+   "vertices": 34,
+   "size": 1556
+  },
+  {
+   "name": "RW_Dao01_A01",
+   "vertices": 1116,
+   "size": 44458
+  },
+  {
+   "name": "RW_Dao01_A02",
+   "vertices": 1939,
+   "size": 77586
+  },
+  {
+   "name": "RW_Dao01_A03",
+   "vertices": 2727,
+   "size": 108850
+  },
+  {
+   "name": "RW_Dao01_A04",
+   "vertices": 2727,
+   "size": 108850
+  },
+  {
+   "name": "RW_Howitzer_A01",
+   "vertices": 1988,
+   "size": 83427
+  },
+  {
+   "name": "RW_Howitzer_A02",
+   "vertices": 2355,
+   "size": 96995
+  },
+  {
+   "name": "RW_Howitzer_A03",
+   "vertices": 2410,
+   "size": 97663
+  },
+  {
+   "name": "RW_Howitzer_A04",
+   "vertices": 2816,
+   "size": 113823
+  },
+  {
+   "name": "RW_JiaNongPao120_A01",
+   "vertices": 1461,
+   "size": 60594
+  },
+  {
+   "name": "RW_JiaNongPao120_A02",
+   "vertices": 2244,
+   "size": 91482
+  },
+  {
+   "name": "RW_JiaNongPao120_A03",
+   "vertices": 2405,
+   "size": 98422
+  },
+  {
+   "name": "RW_JiaNongPao120_A04",
+   "vertices": 246,
+   "size": 10698
+  },
+  {
+   "name": "RW_JiaNongPao90_A01",
+   "vertices": 1926,
+   "size": 83945
+  },
+  {
+   "name": "RW_JiaNongPao90_A02",
+   "vertices": 1702,
+   "size": 72673
+  },
+  {
+   "name": "RW_JiaNongPao90_A03",
+   "vertices": 2378,
+   "size": 100329
+  },
+  {
+   "name": "RW_JiaNongPao90_A04",
+   "vertices": 26,
+   "size": 1209
+  },
+  {
+   "name": "RW_Shotgun_A01",
+   "vertices": 1575,
+   "size": 66588
+  },
+  {
+   "name": "RW_Shotgun_A02",
+   "vertices": 2151,
+   "size": 89520
+  },
+  {
+   "name": "RW_Shotgun_A03",
+   "vertices": 2585,
+   "size": 106708
+  },
+  {
+   "name": "RW_Shotgun_A04",
+   "vertices": 2651,
+   "size": 109144
+  }
+ ],
+ "cabins": [
+  {
+   "name": "Cabin_HeavyShock",
+   "paints": [
+    1,
+    2,
+    7
+   ],
+   "size": 64428
+  },
+  {
+   "name": "Cabin_HeavyShock02",
+   "paints": [
+    1,
+    2
+   ],
+   "size": 64428
+  },
+  {
+   "name": "Cabin_LightSpy",
+   "paints": [
+    1,
+    2,
+    7
+   ],
+   "size": 46940
+  },
+  {
+   "name": "Cabin_LightSpy02",
+   "paints": [
+    1,
+    2
+   ],
+   "size": 46940
+  },
+  {
+   "name": "Cabin_MainBattle",
+   "paints": [
+    1,
+    2,
+    7
+   ],
+   "size": 81180
+  },
+  {
+   "name": "Cabin_MainBattle02",
+   "paints": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "size": 84332
+  },
+  {
+   "name": "Cabin_MainBattle03",
+   "paints": [
+    1,
+    2
+   ],
+   "size": 81180
+  }
+ ],
+ "probes": [
+  {
+   "stage": "Energy",
+   "probes": 964,
+   "cells": 5478,
+   "ambient": [
+    0.478,
+    0.478,
+    0.478
+   ],
+   "mean": [
+    0.528,
+    0.522,
+    0.625
+   ]
+  },
+  {
+   "stage": "Headquarters",
+   "probes": 1367,
+   "cells": 7982,
+   "ambient": [
+    0.039,
+    0.039,
+    0.039
+   ],
+   "mean": [
+    0.782,
+    0.908,
+    0.948
+   ]
+  },
+  {
+   "stage": "Depot",
+   "probes": 1502,
+   "cells": 8438,
+   "ambient": [
+    0.309,
+    0.309,
+    0.309
+   ],
+   "mean": [
+    0.414,
+    0.424,
+    0.498
+   ]
+  },
+  {
+   "stage": "Service",
+   "probes": 396,
+   "cells": 2129,
+   "ambient": [
+    0.294,
+    0.294,
+    0.294
+   ],
+   "mean": [
+    0.408,
+    0.661,
+    0.875
+   ]
+  },
+  {
+   "stage": "Griffin",
+   "probes": 822,
+   "cells": 4886,
+   "ambient": [
+    0.309,
+    0.309,
+    0.309
+   ],
+   "mean": [
+    0.494,
+    0.454,
+    0.425
+   ]
+  },
+  {
+   "stage": "GriffinCTF",
+   "probes": 822,
+   "cells": 4786,
+   "ambient": [
+    0.294,
+    0.294,
+    0.294
+   ],
+   "mean": [
+    0.389,
+    0.319,
+    0.214
+   ]
+  },
+  {
+   "stage": "Dragon",
+   "probes": 2046,
+   "cells": 11843,
+   "ambient": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mean": [
+    0.99,
+    0.618,
+    0.589
+   ]
+  }
+ ]
+}

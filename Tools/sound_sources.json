@@ -1,0 +1,357 @@
+{
+ "120cannon_fire": {
+  "bundle": "sound/weapon/mech/cannon/120cannon_fire",
+  "seconds": 1.9999319314956665,
+  "sha256": "1d6998a81d04ac8c924eb13bd23ff7dc17981859156710d7e1261ce42013b475"
+ },
+ "120cannon_overheat": {
+  "bundle": "sound/weapon/mech/cannon/120cannon_overheat",
+  "seconds": 2.006870746612549,
+  "sha256": "f34a3842b0b02da6455fd6801a712522dac2f465d7a9df9d469c52ed6c04deda"
+ },
+ "23mm_fire": {
+  "bundle": "sound/weapon/mech/autocannon/23mm_fire",
+  "seconds": 1.8333333730697632,
+  "sha256": "0993b2694614a2709896f7247b61083e01634dcb3dac8d339b647287db7ade37"
+ },
+ "23mm_overheat": {
+  "bundle": "sound/weapon/mech/autocannon/23mm_overheat",
+  "seconds": 6.0,
+  "sha256": "122525b282912e65c7fd222c1ec1eebd5d1321b4f88b6012a708776c76c7cbd8"
+ },
+ "37mm_fire": {
+  "bundle": "sound/weapon/mech/autocannon/37mm_fire",
+  "seconds": 2.07340145111084,
+  "sha256": "e23b563fc3be1cb3415117ebf25d57d952ed00970c26187e93375113e205149d"
+ },
+ "37mm_overheat": {
+  "bundle": "sound/weapon/mech/autocannon/37mm_overheat",
+  "seconds": 2.2604761123657227,
+  "sha256": "6e3916f728fa7d57743532b5f3442321747d7fb867a72968b979258b44432123"
+ },
+ "3gatlin_fire": {
+  "bundle": "sound/weapon/mech/gatlin/3gatlin_fire",
+  "seconds": 0.7102721333503723,
+  "sha256": "f0cba8bdefe9deec3f14d0d1b3e8705b150f5bf9847e6005ba75d61e44949695"
+ },
+ "3gatlin_overheat": {
+  "bundle": "sound/weapon/mech/gatlin/3gatlin_overheat",
+  "seconds": 2.6666667461395264,
+  "sha256": "22a0074d35b8f9bdab1a050ba8219b9dbc5eb896eab55078eeb04b71dd477ac7"
+ },
+ "6gatlin_fire": {
+  "bundle": "sound/weapon/mech/gatlin/6gatlin_fire",
+  "seconds": 0.7685940861701965,
+  "sha256": "96734e08a76635da67d42f37f1b1a7e915a26b22f00550e96f757825f73eaedd"
+ },
+ "6gatlin_overheat": {
+  "bundle": "sound/weapon/mech/gatlin/6gatlin_overheat",
+  "seconds": 3.1789796352386475,
+  "sha256": "065411cce1eaff41f3cb8c3a29a92567b9bcf59c6f9f85aa6ac7dda658d390a8"
+ },
+ "addtime_start": {
+  "bundle": "sound/mech/addtime_start",
+  "seconds": 2.8333332538604736,
+  "sha256": "87ec5c628c05597ba1d29e1992c3dc3109b87537e1bb5ed257ec139e5498e55d"
+ },
+ "autocannon_blast": {
+  "bundle": "sound/mech/autocannon_blast",
+  "seconds": 1.3333333730697632,
+  "sha256": "f3ae4042b3859f38e1678200466b95fc98f29bc9c8be2b943edc676173f46802"
+ },
+ "bgm_addtime": {
+  "bundle": "sound/mech/bgm_addtime",
+  "seconds": 29.5384578704834,
+  "sha256": "20eb59a92994069f58e0b49d55031ed9063cf4fc0dc38835b2a85b8a9c9e8ca1"
+ },
+ "bgm_dragon_boss": {
+  "bundle": "sound/bgm/bgm_dragon_boss",
+  "seconds": 66.0,
+  "sha256": "327a656f10e8f6a2e380a2276ccc70dbbdc02608a9220e5e328880e1baaf5e89"
+ },
+ "bgm_dragon_combat": {
+  "bundle": "sound/bgm/bgm_dragon_combat",
+  "seconds": 116.3636245727539,
+  "sha256": "adbe1bb158c60904d58ec9f93fee2598d9595ce8c0bfff932b110f42e21e9d7e"
+ },
+ "bgm_intro": {
+  "bundle": "sound/mech/bgm_intro",
+  "seconds": 1.578956961631775,
+  "sha256": "75d2ce50b97e26ab9b5150caf41413154fcff416da3128be404fc0eabee86a73"
+ },
+ "bgm_loop": {
+  "bundle": "sound/mech/bgm_loop",
+  "seconds": 50.526302337646484,
+  "sha256": "08681c242585f5da1c13bd4158897e42bc5c953c05ddaf42cd5fc3e124e88cda"
+ },
+ "bmachinegun_fire": {
+  "bundle": "sound/weapon/mech/battery/bmachinegun_fire",
+  "seconds": 1.4359183311462402,
+  "sha256": "c7fd08339a203e42978ab54189b713723f181998bc9353ef9db91cac064efb91"
+ },
+ "bmachinegun_install": {
+  "bundle": "sound/weapon/mech/battery/bmachinegun_install",
+  "seconds": 2.665102005004883,
+  "sha256": "64b4d37d5d274e09c65fdd24ee58b45d6993ab59ac9de2bcb46e910754711aad"
+ },
+ "cannon_blast": {
+  "bundle": "sound/mech/cannon_blast",
+  "seconds": 6.0,
+  "sha256": "00954680915db626a7014fa393d3b60d4760f7f10d282af5bbec8586e31f4f4e"
+ },
+ "cannon_fire": {
+  "bundle": "sound/weapon/mech/cannon/cannon_fire",
+  "seconds": 1.3824716806411743,
+  "sha256": "8cb5cacea5685e1997277fe85f576c60f98150137ec72a2be536e4ad1f8cf055"
+ },
+ "crystal_on": {
+  "bundle": "sound/mech/crystal_on",
+  "seconds": 2.003990888595581,
+  "sha256": "ab5727339bb5b18f4809f92f9503419ad06d0ab2809104f71233b95a983c8cae"
+ },
+ "danger_heavy": {
+  "bundle": "sound/mech/danger_heavy",
+  "seconds": 2.0,
+  "sha256": "073843a4caa64387712d1309e58c2af62cec0befccec0c76401be81999b238f4"
+ },
+ "danger_light": {
+  "bundle": "sound/mech/danger_light",
+  "seconds": 1.600000023841858,
+  "sha256": "f3e32147b4ade253713370e244280dd93e880711d6a5c249dcce7fcd321dbbcd"
+ },
+ "danger_middle": {
+  "bundle": "sound/mech/danger_middle",
+  "seconds": 1.601519227027893,
+  "sha256": "5fcb796bea5c4fb1774cd199a0dfa6835b41a0607f32c4aa6aa98e9d59a5b9f6"
+ },
+ "doublerifle_fire": {
+  "bundle": "sound/weapon/mech/assaultrifle/doublerifle_fire",
+  "seconds": 1.8270068168640137,
+  "sha256": "6c524b413c492f0ade804bf341e667f4a3b3d57876c9d8a51f972036f31f175c"
+ },
+ "doublerifle_overheat": {
+  "bundle": "sound/weapon/mech/assaultrifle/doublerifle_overheat",
+  "seconds": 2.0511112213134766,
+  "sha256": "96be6c478396b5ec43c23537312db1b7554d3e062a22bca26ce6a45772648335"
+ },
+ "dragon_callup": {
+  "bundle": "sound/challenge/dragon_callup",
+  "seconds": 3.981428623199463,
+  "sha256": "31eca73c64df7be26dfb6f7ce57fbf797605bda7c9c3e8047ec9ade933f9db13"
+ },
+ "dragon_claw": {
+  "bundle": "sound/challenge/dragon_claw",
+  "seconds": 2.5454421043395996,
+  "sha256": "ae8958d4f2eceb73ba82ec6b8883438fa04e99fdfccba682f5d279a703bdbe52"
+ },
+ "dragon_death": {
+  "bundle": "sound/challenge/dragon_death",
+  "seconds": 2.929478406906128,
+  "sha256": "cb18d10c1fbf0458837c4479105997be42cfa599c405c2fb68d40ea442e71559"
+ },
+ "dragon_fire": {
+  "bundle": "sound/challenge/dragon_fire",
+  "seconds": 3.2333333492279053,
+  "sha256": "8f280710fef70c618cabcce2af780283ef04ef8966f77a3f3e2a13ec5ff6f8b5"
+ },
+ "dragon_fireball": {
+  "bundle": "sound/challenge/dragon_fireball",
+  "seconds": 2.7586395740509033,
+  "sha256": "ee75ee89c884c403a3ead7fd34ce274d72b36578cee9f28d92351d6e897a6484"
+ },
+ "dragon_plate": {
+  "bundle": "sound/challenge/dragon_plate",
+  "seconds": 7.675782203674316,
+  "sha256": "ed8e1f75fd51ca42b950d958125ff6cadf53b89c649b0c33ca8af16d40dec4c6"
+ },
+ "dragon_show": {
+  "bundle": "sound/challenge/dragon_show",
+  "seconds": 11.833457946777344,
+  "sha256": "3d347dda57e2cd714f255d02dd414c25e646b4b7abce5ab874b85e194b0a2080"
+ },
+ "dragon_trample": {
+  "bundle": "sound/challenge/dragon_trample",
+  "seconds": 2.6219727993011475,
+  "sha256": "3a33f836e7a3bd4949fcf673aed4c454e2656020e9ce1e654e1769317327b674"
+ },
+ "dragon_whipping": {
+  "bundle": "sound/challenge/dragon_whipping",
+  "seconds": 1.5712698698043823,
+  "sha256": "72336fdbc4022ea30393bba8ba6d14312e16968054d648a2aeafd5331d4538cc"
+ },
+ "engine_heavy": {
+  "bundle": "sound/mech/engine_heavy",
+  "seconds": 2.0,
+  "sha256": "91dd0abfd15b2af055ebf9c91c45991f0d7711f48d4a92d677cd6753c86770e4"
+ },
+ "engine_light": {
+  "bundle": "sound/mech/engine_light",
+  "seconds": 1.6666666269302368,
+  "sha256": "814b5ad09d647ed2183a6831eaa101caa5226c50bf23a7e4a40c1f940088a82d"
+ },
+ "engine_middle": {
+  "bundle": "sound/mech/engine_middle",
+  "seconds": 2.0,
+  "sha256": "4eb4f09dd349f331f12289ee4d6ca894760d951d8ef7f357a7c605349d30f064"
+ },
+ "howitzer_fire": {
+  "bundle": "sound/weapon/mech/howitzer/howitzer_fire",
+  "seconds": 2.3973922729492188,
+  "sha256": "155c2b0b95948e0b72883daa19192bcd4f9d1ac9c72251040c482ca53fe8cd21"
+ },
+ "howitzer_overheat": {
+  "bundle": "sound/weapon/mech/howitzer/howitzer_overheat",
+  "seconds": 2.6560544967651367,
+  "sha256": "c0fee8f2eed77c78523d776186d0a3d217b665223290cbafb6327fc9a42a43f8"
+ },
+ "kill": {
+  "bundle": "sound/mech/kill",
+  "seconds": 1.9890929460525513,
+  "sha256": "33205b384cc3a4bbe5475090fce0dbd4aed77c36a541bba1bd36dd7e04c01737"
+ },
+ "kill_2": {
+  "bundle": "sound/mech/kill_2",
+  "seconds": 1.9915872812271118,
+  "sha256": "c36b588d6cc10025f02b5b679dc66c2d9b25db8a2ec5ccfc85d2c481f94d828e"
+ },
+ "kill_3": {
+  "bundle": "sound/mech/kill_3",
+  "seconds": 1.9890929460525513,
+  "sha256": "5f83ea06c88825b40765a291af9372b57a791acbc92832faf27c35b5ba584d94"
+ },
+ "kill_4": {
+  "bundle": "sound/mech/kill_4",
+  "seconds": 1.9890929460525513,
+  "sha256": "57eabc3c36bccc7ab099e7abc81806e52c5d7d02e8e10d4ca7b33b47e099c2a7"
+ },
+ "kill_5": {
+  "bundle": "sound/mech/kill_5",
+  "seconds": 1.9890929460525513,
+  "sha256": "1a11698239c342a54c1cc70ee3b25a60fbde6834f0570f449b470dd66a415268"
+ },
+ "kill_6": {
+  "bundle": "sound/mech/kill_6",
+  "seconds": 1.9890929460525513,
+  "sha256": "46a758aa6647a2acf86d10f85881d8fdefad8007fa1c6dabb2aa8e6d2b1a3cb5"
+ },
+ "kill_7": {
+  "bundle": "sound/mech/kill_7",
+  "seconds": 1.9890929460525513,
+  "sha256": "9f8eb4361eb93a3d293ffa651bebeed135c97c18c9e9474da66d99a189cddc2c"
+ },
+ "kill_8": {
+  "bundle": "sound/mech/kill_8",
+  "seconds": 2.6307482719421387,
+  "sha256": "b2562650f5c76f430637c6ee94d04d5cce5685c9d9385978bda1d3c0739a16fc"
+ },
+ "mech_assassin_start": {
+  "bundle": "sound/mech/mech_assassin_start",
+  "seconds": 2.133333444595337,
+  "sha256": "3febaee7a0c312e19d3c45cca30f70abd423715dff6246fe1c41cbd125affda0"
+ },
+ "mech_death": {
+  "bundle": "sound/mech/mech_death",
+  "seconds": 3.43945574760437,
+  "sha256": "aaeb48a73b556eb621f26d62d0f96a6e2855a1831e64a61406aba826fab9283a"
+ },
+ "mech_fade": {
+  "bundle": "sound/mech/mech_fade",
+  "seconds": 2.0112245082855225,
+  "sha256": "ed3e16659b4b3be2ecb17a559f8ba7408adb3a82e8c05fd7b45434cbc6c79d11"
+ },
+ "mech_run1": {
+  "bundle": "sound/mech/mech_run1",
+  "seconds": 0.35272109508514404,
+  "sha256": "8fbb52277fbda92f4f27f3772717d125dfca321b414de8e131ba3e5acc77b387"
+ },
+ "mech_run2": {
+  "bundle": "sound/mech/mech_run2",
+  "seconds": 0.5784127116203308,
+  "sha256": "6cd05f398da354c339dc9e5ca05a9983cf9aea172d0f0ecc3d39509393fd70f8"
+ },
+ "mech_run3": {
+  "bundle": "sound/mech/mech_run3",
+  "seconds": 0.6815646290779114,
+  "sha256": "8b350513e15c9c11418e615b1caebf88bbf45318aa46070f9bb8bdbfa7cdec64"
+ },
+ "mine_blast": {
+  "bundle": "sound/mech/mine_blast",
+  "seconds": 2.7347166538238525,
+  "sha256": "ab90f7d026615bd9a0c6a3ce52a0a2543042ac96e7760e27b3a4728be206d91c"
+ },
+ "mine_install": {
+  "bundle": "sound/mech/mine_install",
+  "seconds": 0.6333333253860474,
+  "sha256": "0272ed896b230e5a1a425c854dc01e2e74324ca4e54a3f02ec3424c2f9634211"
+ },
+ "occ_success": {
+  "bundle": "sound/mech/occ_success",
+  "seconds": 1.4846031665802002,
+  "sha256": "416e7d91b19ea1d7f694f7b7a01c6fc62d92ae2136e47b9a0dab5ec27563a58b"
+ },
+ "occupy": {
+  "bundle": "sound/mech/occupy",
+  "seconds": 0.75,
+  "sha256": "7999c7ec97efc75a413b39e337be4fdbe6aefdcb631b5531776f5a0b9cce0dbf"
+ },
+ "our_back": {
+  "bundle": "sound/mech/our_back",
+  "seconds": 3.060657501220703,
+  "sha256": "49899c3a93990b28141a8e6cd2a8e7c39dd10fb2eafb34c309695f9f7b738fb0"
+ },
+ "our_lost": {
+  "bundle": "sound/mech/our_lost",
+  "seconds": 3.6433334350585938,
+  "sha256": "83356632aef38064b29f8e79cfb83b3226f54c7b57a05d5022214261884be800"
+ },
+ "rifle_fire": {
+  "bundle": "sound/weapon/mech/assaultrifle/rifle_fire",
+  "seconds": 1.715442180633545,
+  "sha256": "5e3e6f7b7ebc69517d576a2c798859713d5d89c7909f8e92cf497942fa1f86f3"
+ },
+ "rifle_overheat": {
+  "bundle": "sound/weapon/mech/assaultrifle/rifle_overheat",
+  "seconds": 1.8114511966705322,
+  "sha256": "3a06f44a0fd2defe51ed69a7489407a8438adc4470d227d6971f6161c8f0bf8e"
+ },
+ "rocket_bomb": {
+  "bundle": "sound/mech/rocket_bomb",
+  "seconds": 1.5,
+  "sha256": "af8f2f674d9e4fd44c1ae3b5fb6e64ec136bb17b0391ef9fba683ad1435b8990"
+ },
+ "round_lose": {
+  "bundle": "sound/mech/round_lose",
+  "seconds": 2.0,
+  "sha256": "3a20a1639f2c11f45c0559754c775e5e457d88cde32e33eada9a15511a8672ba"
+ },
+ "round_win": {
+  "bundle": "sound/mech/round_win",
+  "seconds": 2.0,
+  "sha256": "447640521585ad670a0522efc05eb0e4a7dbd7cf344cbf687f9e36c75e5cdd12"
+ },
+ "shield_hit": {
+  "bundle": "sound/mech/shield_hit",
+  "seconds": 1.0,
+  "sha256": "638bbc269b07380a10385877f702b48402db622628f0ff3f4bc2429f377a7b19"
+ },
+ "shotgun_fire": {
+  "bundle": "sound/weapon/mech/shotgun/shotgun_fire",
+  "seconds": 1.8587528467178345,
+  "sha256": "ad83a66f54e5e028afc5ce414cbf114b35f8dd95ff56cd39c86767404e6e763d"
+ },
+ "shotgun_overheat": {
+  "bundle": "sound/weapon/mech/shotgun/shotgun_overheat",
+  "seconds": 2.713696241378784,
+  "sha256": "d3655381590d5831cc73c8050b3c2adeb519e897694a0a0c3599f923a5225301"
+ },
+ "their_back": {
+  "bundle": "sound/mech/their_back",
+  "seconds": 2.9712698459625244,
+  "sha256": "d21c3bb2e967f3b3f3da8df5700273389c53d89db82ff85ce24687b925db14a1"
+ },
+ "their_lost": {
+  "bundle": "sound/mech/their_lost",
+  "seconds": 2.96795916557312,
+  "sha256": "41b395bffcd08083cc2b9af900eb9ffb15ab25aa21652f2b12ac87535a9ec361"
+ }
+}

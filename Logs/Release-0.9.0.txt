@@ -1,0 +1,17 @@
+Mech Front 0.9.0   /   Windows x64   /   Unity 6000.4.1f1
+
+Hangar and source data
+MECH opens the chart with class filters, two-axis scrolling, eight families and the generation columns. The inspection screen has three gear panels, nine parts, an attributes panel and XP controls. It preserves the selected pilot chassis and lineup when browsing. G.I and G.II are available. G.III shows a future slot. See Hangar760.json for the imported materials. The BlueStacks build 760 snapshot, raw transfers, older XAPK and APK remain in the workspace outside the project.
+
+First-person art
+The raid descent supplies the original geometry and material slots of RW_6Gatlin_A04 and RW_4RPG_A01. The PC importer separates the housing and rotating parts for three- and six-section variants, and adapts the green skill model for combat. Raid combat has three moving sections and a white ten-cell model on the left. The raid rules still specify twelve shots. Other missing equipment uses geometry derived from the game's item art, including the AP Sword. Odyssey uses the field mesh with projected art. The shield glow and the energy highlight use the two imported combat textures with locally tuned placement and tint.
+The installed data does not contain the 31 first-person model bundles in the scoped equipment report. Equipment760.json lists the keys and separates the scene adaptations from reconstructed profiles. Cockpit shells, transitions and effects remain approximations.
+
+Combat
+Siren uses the blade throughout Optical Camo. Hold F or the left mouse button to repeat slashes. The quick sweep lasts 0.134 seconds around the configured contact time. Cloak expiration clears pending swings and restores the primary. The PC range floor for PvP primary shots is 240 world units. The test at 210 units passed through two allies, with cover stopping the same shot. Only Energy Taken shows crystal pickup. The dash ring appears from G.II. G.I recovers from the top down. The main energy arc starts at the bottom.
+
+Verification
+The 10 isolated Play Mode reports contain 104 PASS records, including 10 equipment checks, 17 gauge cases, 5 combat rule checks, 10 hangar checks and 15 mode and reserve checks. Tests covered handoff of a placed device, the six reserve cards, both generations, 414 compatible gear combinations and 72 offers. The 32 runtime scripts and 110 files in Resources/Combat760 matched the verified project copy byte for byte. The editor finished with zero console errors and warnings.
+The accelerated Powerstation bot match reached Results at 30 to 19. The automated Normal raid reached Results at 532 seconds with 57 kills, 18 losses, boss phase 5 and zero boss HP. See PowerRun-0.9.0.txt and RaidRun-0.9.0.txt.
+The Windows build succeeded. The versioned ZIP passed integrity checks. All 150 extracted files matched their build counterparts by SHA-256. The unpacked Windows executable initialized Direct3D 12 and remained responsive for 15 seconds without startup exceptions. Full matches ran in Unity Play Mode. The Windows check covers startup.
+The preview directory includes a 210-frame, 60 fps Siren example staged in Unity with reduced initial energy, two swings and synchronized audio cues. The separate full-energy test lasted 8.70 seconds and exercised 12 swings.

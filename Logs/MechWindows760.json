@@ -1,0 +1,4574 @@
+{
+ "scene/mainui/MechPVPToolbarItem": [
+  {
+   "path": "MechPVPToolbarItem"
+  },
+  {
+   "path": "MechPVPToolbarItem/Background"
+  },
+  {
+   "path": "MechPVPToolbarItem/Name",
+   "labels": [
+    "Lv.1"
+   ]
+  }
+ ],
+ "scene/mainui/MechMatchHallWindow": [
+  {
+   "path": "MechMatchHallWindow"
+  },
+  {
+   "path": "MechMatchHallWindow/Title"
+  },
+  {
+   "path": "MechMatchHallWindow/Title/bg"
+  },
+  {
+   "path": "MechMatchHallWindow/Title/bg1"
+  },
+  {
+   "path": "MechMatchHallWindow/Title/Content1",
+   "labels": [
+    "Match"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Title/Content2",
+   "labels": [
+    "Combat Hall"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons"
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/RoomLine"
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/RoomLine/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/RoomLine/Label1",
+   "labels": [
+    "Room"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/RoomLine/Label2",
+   "labels": [
+    "Route"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/Partner"
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/Partner/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/Partner/Label1",
+   "labels": [
+    "Invite"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/Partner/Label2",
+   "labels": [
+    "Teammate"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/StartMatch"
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/StartMatch/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/StartMatch/Label1",
+   "labels": [
+    "Start"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Buttons/StartMatch/Label2",
+   "labels": [
+    "Match"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Corner1"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/Vip"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/Vip/Icon"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/head"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/headFrame"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/level",
+   "labels": [
+    "LV."
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/admin"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/rank"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/PlayerName",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/Namebg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/PlayerTitle"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/MechLevel"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/MechLevel/Label",
+   "labels": [
+    "Mech Rating:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/MechLevel/Val"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/MainUsing"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/MainUsing/Label",
+   "labels": [
+    "Frequently-used:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/MainUsing/Icon1"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/Card/MainUsing/Icon2"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/NoPlayer"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/NoPlayer/NoPlayer",
+   "labels": [
+    "Waiting Teammate"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/TierBG"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member1/TierBG/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/Vip"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/Vip/Icon"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/head"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/headFrame"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/level",
+   "labels": [
+    "LV."
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/admin"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/rank"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/PlayerName",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/Namebg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/PlayerTitle",
+   "labels": [
+    "Title"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/MechLevel"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/MechLevel/Label",
+   "labels": [
+    "Mech Rating:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/MechLevel/Val"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/MainUsing"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/MainUsing/Label",
+   "labels": [
+    "Frequently-used:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/MainUsing/Icon1"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/Card/MainUsing/Icon2"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/NoPlayer"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/NoPlayer/NoPlayer",
+   "labels": [
+    "Waiting Teammate"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/TierBG"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member2/TierBG/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/Vip"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/Vip/Icon"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/head"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/headFrame"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/level",
+   "labels": [
+    "LV."
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/admin"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/rank"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/PlayerName",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/Namebg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/PlayerTitle",
+   "labels": [
+    "Title"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/MechLevel"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/MechLevel/Label",
+   "labels": [
+    "Mech Rating:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/MechLevel/Val"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/MainUsing"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/MainUsing/Label",
+   "labels": [
+    "Frequently-used:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/MainUsing/Icon1"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/Card/MainUsing/Icon2"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/NoPlayer"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/NoPlayer/NoPlayer",
+   "labels": [
+    "Waiting Teammate"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/TierBG"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member3/TierBG/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/Vip"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/Vip/Icon"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/head"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/headFrame"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/level",
+   "labels": [
+    "LV."
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/admin"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/rank"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/PlayerName",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/Namebg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/PlayerTitle",
+   "labels": [
+    "Title"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/MechLevel"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/MechLevel/Label",
+   "labels": [
+    "Mech Rating:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/MechLevel/Val"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/MainUsing"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/MainUsing/Label",
+   "labels": [
+    "Frequently-used:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/MainUsing/Icon1"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/Card/MainUsing/Icon2"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/NoPlayer"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/NoPlayer/NoPlayer",
+   "labels": [
+    "Waiting Teammate"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/TierBG"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member4/TierBG/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/Vip"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/Vip/Icon"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/head"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/headFrame"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/level",
+   "labels": [
+    "LV."
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/admin"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/rank"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/PlayerName",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/Namebg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/PlayerTitle",
+   "labels": [
+    "Title"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/MechLevel"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/MechLevel/Label",
+   "labels": [
+    "Mech Rating:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/MechLevel/Val"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/MainUsing"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/MainUsing/Label",
+   "labels": [
+    "Frequently-used:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/MainUsing/Icon1"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/Card/MainUsing/Icon2"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/NoPlayer"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/NoPlayer/NoPlayer",
+   "labels": [
+    "Waiting Teammate"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/TierBG"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/Partners/Member5/TierBG/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/BG"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/BG/bg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/BG/Corner2"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/Label",
+   "labels": [
+    "Combat rating:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/Val",
+   "labels": [
+    "1"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/Rank"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/Rank/bg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/Rank/Label",
+   "labels": [
+    "power"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/Rank/Icon"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/TeamLevel/Rank/Val",
+   "labels": [
+    "battle pts:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/BonusGamesLeft"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/BonusGamesLeft/BG"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/BonusGamesLeft/BG/bg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/BonusGamesLeft/Label",
+   "labels": [
+    "Rewarded round:"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/BonusGamesLeft/Val"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/Tips"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/Tips/bg"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/Tips/Content1",
+   "labels": [
+    "Daily first 20 combats will receive rich rewards"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/Tips/Content2",
+   "labels": [
+    "The higher rating on Mech, the richer reward will be"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/Tips/Content3",
+   "labels": [
+    "Rating output can view all available items"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/CheckReward"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/CheckReward/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/CheckReward/Label",
+   "labels": [
+    "rating rewards"
+   ]
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/ChangeSuite"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/ChangeSuite/Background"
+  },
+  {
+   "path": "MechMatchHallWindow/Center/GameInfo/ChangeSuite/Label",
+   "labels": [
+    "Change Setting"
+   ]
+  }
+ ],
+ "scene/mainui/MechMedalPanel": [
+  {
+   "path": "MechMedalPanel"
+  },
+  {
+   "path": "MechMedalPanel/Page",
+   "labels": [
+    "0/0"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Rank"
+  },
+  {
+   "path": "MechMedalPanel/Rank/BGPage"
+  },
+  {
+   "path": "MechMedalPanel/Rank/BGTitle"
+  },
+  {
+   "path": "MechMedalPanel/Rank/LastPage"
+  },
+  {
+   "path": "MechMedalPanel/Rank/LastPage/Background"
+  },
+  {
+   "path": "MechMedalPanel/Rank/LastPage/Label",
+   "labels": [
+    "Last"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Rank/NextPage"
+  },
+  {
+   "path": "MechMedalPanel/Rank/NextPage/Background"
+  },
+  {
+   "path": "MechMedalPanel/Rank/NextPage/Label",
+   "labels": [
+    "Next"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Rank/Medal",
+   "labels": [
+    "Ranking"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Rank/Name",
+   "labels": [
+    "Player"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Rank/Score",
+   "labels": [
+    "medal num"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Rank/MedalCarousel"
+  },
+  {
+   "path": "MechMedalPanel/Rank/MedalCarousel/grid"
+  },
+  {
+   "path": "MechMedalPanel/Rank/Scroll"
+  },
+  {
+   "path": "MechMedalPanel/Rank/Scroll/Background"
+  },
+  {
+   "path": "MechMedalPanel/Rank/Scroll/Foreground"
+  },
+  {
+   "path": "MechMedalPanel/Myself"
+  },
+  {
+   "path": "MechMedalPanel/Myself/MedalVal",
+   "labels": [
+    "total medal"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Myself/Name"
+  },
+  {
+   "path": "MechMedalPanel/Myself/Share"
+  },
+  {
+   "path": "MechMedalPanel/Myself/Share/Background"
+  },
+  {
+   "path": "MechMedalPanel/Myself/Share/Label",
+   "labels": [
+    "share"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Myself/TodayRanklVal",
+   "labels": [
+    "today"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Toolbar"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/AddFriend"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/AddFriend/Background"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/AddFriend/AddLabel",
+   "labels": [
+    "add friend"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/CheckEquip"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/CheckEquip/Background"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/CheckEquip/CheckLabel",
+   "labels": [
+    "View Equip"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/FindMe"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/FindMe/Background"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/FindMe/Label",
+   "labels": [
+    "my location"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/OnlyFriend"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/OnlyFriend/Background"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/OnlyFriend/Label",
+   "labels": [
+    "View Friend Only"
+   ]
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/CheckTop"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/CheckTop/Background"
+  },
+  {
+   "path": "MechMedalPanel/Toolbar/CheckTop/Label",
+   "labels": [
+    "View No.1"
+   ]
+  }
+ ],
+ "scene/mainui/MechHelpTexDlg": [
+  {
+   "path": "MechHelpTexDlg"
+  },
+  {
+   "path": "MechHelpTexDlg/Close"
+  },
+  {
+   "path": "MechHelpTexDlg/Close/Background"
+  },
+  {
+   "path": "MechHelpTexDlg/Background"
+  },
+  {
+   "path": "MechHelpTexDlg/Prev"
+  },
+  {
+   "path": "MechHelpTexDlg/Prev/Background"
+  },
+  {
+   "path": "MechHelpTexDlg/Prev/Label",
+   "labels": [
+    "Last"
+   ]
+  },
+  {
+   "path": "MechHelpTexDlg/Next"
+  },
+  {
+   "path": "MechHelpTexDlg/Next/Background"
+  },
+  {
+   "path": "MechHelpTexDlg/Next/Label",
+   "labels": [
+    "Next"
+   ]
+  },
+  {
+   "path": "MechHelpTexDlg/Tex"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/System"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/System/Background"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/System/Label",
+   "labels": [
+    "Mech System"
+   ]
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/Mech"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/Mech/Background"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/Mech/Label",
+   "labels": [
+    "Mech Battle"
+   ]
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/GameRule"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/GameRule/Background"
+  },
+  {
+   "path": "MechHelpTexDlg/Toolbar/GameRule/Label",
+   "labels": [
+    "Guide"
+   ]
+  },
+  {
+   "path": "MechHelpTexDlg/Num",
+   "labels": [
+    "3/6"
+   ]
+  }
+ ],
+ "scene/mainui/MechScorePanel": [
+  {
+   "path": "MechScorePanel"
+  },
+  {
+   "path": "MechScorePanel/Page",
+   "labels": [
+    "0/0"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Rank"
+  },
+  {
+   "path": "MechScorePanel/Rank/BGPage"
+  },
+  {
+   "path": "MechScorePanel/Rank/BGTitle"
+  },
+  {
+   "path": "MechScorePanel/Rank/LastPage"
+  },
+  {
+   "path": "MechScorePanel/Rank/LastPage/Background"
+  },
+  {
+   "path": "MechScorePanel/Rank/LastPage/Label",
+   "labels": [
+    "Last"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Rank/NextPage"
+  },
+  {
+   "path": "MechScorePanel/Rank/NextPage/Background"
+  },
+  {
+   "path": "MechScorePanel/Rank/NextPage/Label",
+   "labels": [
+    "Next"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Rank/Medal",
+   "labels": [
+    "Ranking"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Rank/Name",
+   "labels": [
+    "Player"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Rank/Score",
+   "labels": [
+    "Mech Pts"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Rank/KillCarousel"
+  },
+  {
+   "path": "MechScorePanel/Rank/KillCarousel/grid"
+  },
+  {
+   "path": "MechScorePanel/Rank/Scroll"
+  },
+  {
+   "path": "MechScorePanel/Rank/Scroll/Background"
+  },
+  {
+   "path": "MechScorePanel/Rank/Scroll/Foreground"
+  },
+  {
+   "path": "MechScorePanel/Myself"
+  },
+  {
+   "path": "MechScorePanel/Myself/RankScore",
+   "labels": [
+    "My pts"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Myself/Name"
+  },
+  {
+   "path": "MechScorePanel/Myself/Share"
+  },
+  {
+   "path": "MechScorePanel/Myself/Share/Background"
+  },
+  {
+   "path": "MechScorePanel/Myself/Share/Label",
+   "labels": [
+    "share"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Myself/TodayRanklVal",
+   "labels": [
+    "today"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Toolbar"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/AddFriend"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/AddFriend/Background"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/AddFriend/AddLabel",
+   "labels": [
+    "add friend"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Toolbar/CheckEquip"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/CheckEquip/Background"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/CheckEquip/CheckLabel",
+   "labels": [
+    "View Equip"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Toolbar/FindMe"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/FindMe/Background"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/FindMe/Label",
+   "labels": [
+    "my location"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Toolbar/OnlyFriend"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/OnlyFriend/Background"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/OnlyFriend/Label",
+   "labels": [
+    "View Friend Only"
+   ]
+  },
+  {
+   "path": "MechScorePanel/Toolbar/CheckTop"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/CheckTop/Background"
+  },
+  {
+   "path": "MechScorePanel/Toolbar/CheckTop/Label",
+   "labels": [
+    "View No.1"
+   ]
+  },
+  {
+   "path": "MechScorePanel/FilterPanel"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level/background"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level/1"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level/1/Background"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level/1/Label",
+   "labels": [
+    "Lv.1"
+   ]
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level/2"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level/2/Background"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanel/Level/2/Label",
+   "labels": [
+    "Lv.2"
+   ]
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanelActive"
+  },
+  {
+   "path": "MechScorePanel/FilterPanel/ControlPanelInactive"
+  },
+  {
+   "path": "MechScorePanel/Control"
+  },
+  {
+   "path": "MechScorePanel/Control/Background"
+  },
+  {
+   "path": "MechScorePanel/Control/Icon"
+  },
+  {
+   "path": "MechScorePanel/Control/Label",
+   "labels": [
+    "Rate\nLvl"
+   ]
+  }
+ ],
+ "scene/mainui/MechGarageWindow": [
+  {
+   "path": "MechGarageWindow"
+  },
+  {
+   "path": "MechGarageWindow/Title"
+  },
+  {
+   "path": "MechGarageWindow/Title/bg"
+  },
+  {
+   "path": "MechGarageWindow/Title/bg1"
+  },
+  {
+   "path": "MechGarageWindow/Title/mech",
+   "labels": [
+    "Mech"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Title/Garage",
+   "labels": [
+    "Depot"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Engine"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Engine/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Engine/Label",
+   "labels": [
+    "Engine"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Radiator"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Radiator/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Radiator/Label",
+   "labels": [
+    "Cooler"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Feeder"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Feeder/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Feeder/Label",
+   "labels": [
+    "Reloader"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/FireCtrl"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/FireCtrl/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/FireCtrl/Label",
+   "labels": [
+    "Fire Control"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Computer"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Computer/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Computer/Label",
+   "labels": [
+    "Airborne Computer"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Electricity"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Electricity/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Electricity/Label",
+   "labels": [
+    "Power Unit"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Trasmission"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Trasmission/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Trasmission/Label",
+   "labels": [
+    "Driver structure"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Armour"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Armour/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Armour/Label",
+   "labels": [
+    "Armor"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Mech"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Mech/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Parts/Mech/Label",
+   "labels": [
+    "Body"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons/RangedWp"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons/RangedWp/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons/RangedWp/Label",
+   "labels": [
+    "Ranged weapon"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons/MeleeWp"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons/MeleeWp/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/PanelModel/Weapons/MeleeWp/Label",
+   "labels": [
+    "Melee"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/ControlPanelActive"
+  },
+  {
+   "path": "MechGarageWindow/Left/ClipPanel/ControlPanelInactive"
+  },
+  {
+   "path": "MechGarageWindow/Left/TypeControl"
+  },
+  {
+   "path": "MechGarageWindow/Left/TypeControl/Background"
+  },
+  {
+   "path": "MechGarageWindow/Left/TypeControl/Label",
+   "labels": [
+    "Ty\npe"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Mech"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Mech/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Mech/Label",
+   "labels": [
+    "Body"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Weapon"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Weapon/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Weapon/Label",
+   "labels": [
+    "Weapon skill"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Parts"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Parts/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Parts/Label",
+   "labels": [
+    "Equip"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Units"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Units/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/Units/Label",
+   "labels": [
+    "Material"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/MechCore"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/MechCore/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/MechCore/Label",
+   "labels": [
+    "Mech core"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/DIY"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/DIY/background"
+  },
+  {
+   "path": "MechGarageWindow/Left/Toolbar/Grid/DIY/Label",
+   "labels": [
+    "Custom"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right"
+  },
+  {
+   "path": "MechGarageWindow/Right/Line"
+  },
+  {
+   "path": "MechGarageWindow/Right/BG"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Garage"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Garage/Panel"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Garage/Panel/grid"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Garage/Scroll Bar"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Garage/Scroll Bar/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Garage/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Fight"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Fight/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Fight/Label",
+   "labels": [
+    "Fight"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Rest"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Rest/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Rest/Label",
+   "labels": [
+    "Rest"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Repair"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Repair/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Normal/Repair/Label",
+   "labels": [
+    "repair"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Editing"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Editing/Confirm"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Editing/Confirm/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Editing/Confirm/Label",
+   "labels": [
+    "Comfirm Battle"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Editing/Cancel"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Editing/Cancel/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Mech/Editing/Cancel/Label",
+   "labels": [
+    "Cancel"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Scroll Bar"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Scroll Bar/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/EquipPanel"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/EquipPanel/grid"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Panel"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Panel/grid"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Normal"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Normal/Sale"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Normal/Sale/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Normal/Sale/Label",
+   "labels": [
+    "Sell"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Editing"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Editing/Confirm"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Editing/Confirm/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Editing/Confirm/Label",
+   "labels": [
+    "Confirm"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Editing/Cancel"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Editing/Cancel/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Editing/Cancel/Label",
+   "labels": [
+    "Cancel"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Expand"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Expand/Expand"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Expand/Expand/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/Expand/Expand/Label",
+   "labels": [
+    "Expand"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Next"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Next/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Next/Label",
+   "labels": [
+    "Next"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Next/Icon"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Prev"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Prev/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Prev/Label",
+   "labels": [
+    "Last"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Prev/Icon"
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/FlipOver/Num",
+   "labels": [
+    "0/0"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Item/CageRoom",
+   "labels": [
+    "Depot Carrier：50/999"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Goto"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Goto/Go"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Goto/Go/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Goto/Go/Label",
+   "labels": [
+    "Deploy"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Owned",
+   "labels": [
+    "Owned:"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Panel"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Panel/grid"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Scroll Bar"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Scroll Bar/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/MechCore/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Scroll Bar"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Scroll Bar/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Panel"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Panel/grid"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Normal"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Normal/Sale"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Normal/Sale/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Normal/Sale/Label",
+   "labels": [
+    "Sell"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Editing"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Editing/Confirm"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Editing/Confirm/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Editing/Confirm/Label",
+   "labels": [
+    "Confirm"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Editing/Cancel"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Editing/Cancel/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Editing/Cancel/Label",
+   "labels": [
+    "Cancel"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Owned",
+   "labels": [
+    "Owned: 666"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/All"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/All/Checkbox"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/All/Checkbox/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/All/Checkbox/Checkmark"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/All/Label",
+   "labels": [
+    "All"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Paints"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Paints/Checkbox"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Paints/Checkbox/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Paints/Checkbox/Checkmark"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Paints/Label",
+   "labels": [
+    "Coating"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Icons"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Icons/Checkbox"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Icons/Checkbox/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Icons/Checkbox/Checkmark"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Icons/Label",
+   "labels": [
+    "Badge"
+   ]
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Sprays"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Sprays/Checkbox"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Sprays/Checkbox/Background"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Sprays/Checkbox/Checkmark"
+  },
+  {
+   "path": "MechGarageWindow/Right/Paints/Classify/Sprays/Label",
+   "labels": [
+    "Paint"
+   ]
+  }
+ ],
+ "scene/mainui/MechPaintWindow": [
+  {
+   "path": "MechPaintWindow"
+  },
+  {
+   "path": "MechPaintWindow/Shadow"
+  },
+  {
+   "path": "MechPaintWindow/Title"
+  },
+  {
+   "path": "MechPaintWindow/Title/bg"
+  },
+  {
+   "path": "MechPaintWindow/Title/bg1"
+  },
+  {
+   "path": "MechPaintWindow/Title/Content1",
+   "labels": [
+    "Mech"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Title/Content2",
+   "labels": [
+    "Coating"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Gallery"
+  },
+  {
+   "path": "MechPaintWindow/Gallery/camera"
+  },
+  {
+   "path": "MechPaintWindow/Gallery/lightLeft"
+  },
+  {
+   "path": "MechPaintWindow/Gallery/lightRight"
+  },
+  {
+   "path": "MechPaintWindow/Gallery/lightLeft"
+  },
+  {
+   "path": "MechPaintWindow/Gallery/stage"
+  },
+  {
+   "path": "MechPaintWindow/Gallery/Connecting"
+  },
+  {
+   "path": "MechPaintWindow/Paint"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Choose"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Choose/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Help"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Help/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsList"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsList/Arrow"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsList/Arrow/Left"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsList/Arrow/bg"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsList/Arrow/Right"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsList/Panel"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsList/Panel/grid"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Property"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Property/Name"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Property/TimeStatus"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Property/Desc",
+   "labels": [
+    "Paint Attribute:"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Property/bg"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Property/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item1"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item1/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item1/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item1/Name"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Blank"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item2"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item2/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item2/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item2/Name"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item3"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item3/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item3/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item3/Name"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item4"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item4/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item4/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/SprayDemand/Item4/Name"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Compound"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Compound/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Compound/Label",
+   "labels": [
+    "Paint assembly"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Confirm"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Confirm/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Confirm/Label",
+   "labels": [
+    "Confirm coating"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Color"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Color/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Color/Label",
+   "labels": [
+    "Select Color"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/PaintsDetail/Color/CurColor"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/ColorSelect"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/ColorSelect/List"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/ColorSelect/List/Confirm"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/ColorSelect/List/Confirm/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/ColorSelect/List/Confirm/Label",
+   "labels": [
+    "Cancel"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/ColorSelect/List/grid"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/ColorSelect/List/bg"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Property"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Property/Name",
+   "labels": [
+    "Coating: [ffffff]No coating[-]"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Property/TimeStatus",
+   "labels": [
+    "15 days 22 hours"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Property/Desc",
+   "labels": [
+    "Coating Attribute: [ffffff]+10 Weapon DMG[-]"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Property/bg"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Property/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item1"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item1/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item1/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item2"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item2/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item2/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item3"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item3/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item3/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item4"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item4/Icon"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Item4/Num",
+   "labels": [
+    "[b3d465]120[-]/655"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/SprayDemand/Blank"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Color"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Color/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Color/Label",
+   "labels": [
+    "Select Color"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Content/Paints/IconsDetail/Color/CurColor"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Paints"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Paints/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Paints/Label",
+   "labels": [
+    "Coating"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Paints/Label1",
+   "labels": [
+    "PAINTING"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Icons"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Icons/Background"
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Icons/Label",
+   "labels": [
+    "Badge"
+   ]
+  },
+  {
+   "path": "MechPaintWindow/Paint/Toolbar/Icons/Label1",
+   "labels": [
+    "BADGE"
+   ]
+  }
+ ],
+ "scene/mainui/MechGuide": [
+  {
+   "path": "MechGuide"
+  },
+  {
+   "path": "MechGuide/Background"
+  },
+  {
+   "path": "MechGuide/Close"
+  },
+  {
+   "path": "MechGuide/Close/Background"
+  },
+  {
+   "path": "MechGuide/Tex"
+  },
+  {
+   "path": "MechGuide/Start"
+  },
+  {
+   "path": "MechGuide/Start/Background"
+  },
+  {
+   "path": "MechGuide/Start/Label",
+   "labels": [
+    "Start Guide"
+   ]
+  },
+  {
+   "path": "MechGuide/Skip"
+  },
+  {
+   "path": "MechGuide/Skip/Background"
+  },
+  {
+   "path": "MechGuide/Skip/Label",
+   "labels": [
+    "Not now"
+   ]
+  }
+ ],
+ "scene/mainui/MechChipWindow": [
+  {
+   "path": "MechChipWindow"
+  },
+  {
+   "path": "MechChipWindow/Title"
+  },
+  {
+   "path": "MechChipWindow/Title/bg"
+  },
+  {
+   "path": "MechChipWindow/Title/bg1"
+  },
+  {
+   "path": "MechChipWindow/Title/Content1",
+   "labels": [
+    "Mech"
+   ]
+  },
+  {
+   "path": "MechChipWindow/Title/Content2",
+   "labels": [
+    "Core"
+   ]
+  },
+  {
+   "path": "MechChipWindow/Left"
+  },
+  {
+   "path": "MechChipWindow/Left/Arrow"
+  },
+  {
+   "path": "MechChipWindow/Left/Arrow/Up"
+  },
+  {
+   "path": "MechChipWindow/Left/Arrow/Down"
+  },
+  {
+   "path": "MechChipWindow/Left/MechSuiteList"
+  },
+  {
+   "path": "MechChipWindow/Left/MechSuiteList/grid"
+  },
+  {
+   "path": "MechChipWindow/Center"
+  },
+  {
+   "path": "MechChipWindow/Center/Set"
+  },
+  {
+   "path": "MechChipWindow/Center/Set/Background"
+  },
+  {
+   "path": "MechChipWindow/Center/Set/Label",
+   "labels": [
+    "install"
+   ]
+  },
+  {
+   "path": "MechChipWindow/Center/GenerateSet"
+  },
+  {
+   "path": "MechChipWindow/Center/GenerateSet/Background"
+  },
+  {
+   "path": "MechChipWindow/Center/GenerateSet/Label",
+   "labels": [
+    "Quick install"
+   ]
+  },
+  {
+   "path": "MechChipWindow/Center/BG"
+  },
+  {
+   "path": "MechChipWindow/Center/BG/Background"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/Title"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/Title/bg"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/Title/Num",
+   "labels": [
+    "Equipped Core: 2/3"
+   ]
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/Title/Line"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/bg"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/Scroll Bar"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/Scroll Bar/Background"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/ChipList"
+  },
+  {
+   "path": "MechChipWindow/Center/Equips/ChipList/grid"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Scroll Bar"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Scroll Bar/Background"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Property"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Property/Name"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Property/Namebg"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Property/DescBG"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Property/Desc"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/ChipCageList"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/ChipCageList/grid"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Blank"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Blank/Background"
+  },
+  {
+   "path": "MechChipWindow/Center/ChipCage/Blank/Label",
+   "labels": [
+    "Get Mech Core by Update Mech Level~"
+   ]
+  }
+ ],
+ "scene/mainui/MechRoleListView": [
+  {
+   "path": "MechRoleListView"
+  },
+  {
+   "path": "MechRoleListView/grid"
+  }
+ ],
+ "scene/mainui/MechDataPanel": [
+  {
+   "path": "MechDataPanel"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/Head"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/Name",
+   "labels": [
+    "NickName: Mech Page Button"
+   ]
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/ClanName",
+   "labels": [
+    "Team: Mech Page Button"
+   ]
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/Vip"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechNum",
+   "labels": [
+    "Mech:999"
+   ]
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/WinNum",
+   "labels": [
+    "Mech:999"
+   ]
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/KillNum",
+   "labels": [
+    "Destroyed:999"
+   ]
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal/Golden"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal/Silver"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal/Brozen"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal/GoldenVal"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal/SilverVal"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal/BrozenVal"
+  },
+  {
+   "path": "MechDataPanel/PlayerInfo/MechMedal/Label",
+   "labels": [
+    "Mech"
+   ]
+  },
+  {
+   "path": "MechDataPanel/MechExhibition"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/indicator"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/indicator/Arsenal1"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/indicator/Arsenal2"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/Title"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/Title/BG"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/Title/Label",
+   "labels": [
+    "Battle Mech"
+   ]
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/BG"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Information"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Information/Type"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Information/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/BodyIcon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Generation"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Generation/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Weapon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Weapon/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Weapon/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Weapon/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Skill"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Skill/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Skill/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem1/Skill/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/BG"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Information"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Information/Type"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Information/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/BodyIcon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Generation"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Generation/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Weapon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Weapon/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Weapon/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Weapon/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Skill"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Skill/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Skill/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem2/Skill/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/BG"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Information"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Information/Type"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Information/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/BodyIcon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Generation"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Generation/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Weapon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Weapon/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Weapon/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Weapon/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Skill"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Skill/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Skill/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine1/MechCarouselItem3/Skill/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/BG"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Information"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Information/Type"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Information/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/BodyIcon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Generation"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Generation/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Weapon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Weapon/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Weapon/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Weapon/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Skill"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Skill/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Skill/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem1/Skill/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/BG"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Information"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Information/Type"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Information/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/BodyIcon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Generation"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Generation/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Weapon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Weapon/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Weapon/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Weapon/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Skill"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Skill/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Skill/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem2/Skill/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/BG"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Information"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Information/Type"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Information/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/BodyIcon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Generation"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Generation/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Weapon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Weapon/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Weapon/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Weapon/Name"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Skill"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Skill/bg"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Skill/Icon"
+  },
+  {
+   "path": "MechDataPanel/MechExhibition/MechCarousel/MechCarouselLine2/MechCarouselItem3/Skill/Name"
+  }
+ ],
+ "scene/mainui/MechUpgradeWindow": [
+  {
+   "path": "MechUpgradeWindow"
+  },
+  {
+   "path": "MechUpgradeWindow/Title"
+  },
+  {
+   "path": "MechUpgradeWindow/Title/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Title/bg1"
+  },
+  {
+   "path": "MechUpgradeWindow/Title/mech",
+   "labels": [
+    "Mech"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Title/upgrade",
+   "labels": [
+    "Upgrade"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Line"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Name"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/TypeIcon"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Preview"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Preview/Arrow"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Preview/BG"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Preview/Label",
+   "labels": [
+    "Mech Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Property"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Property/Arrow"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Property/BG"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/Property/Label",
+   "labels": [
+    "Mech Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/TimeLimit"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/TimeLimit/Time",
+   "labels": [
+    "0Day(s) 0Hour(s)"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/TimeLimit/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/Title/TimeLimit/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Items"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Items/Grid"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery/camera"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery/lightLeft"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery/lightRight"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery/lightLeft"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery/stage"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery/Connecting"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PreviewPanel/Gallery/Shadow"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/MainVal"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/MainVal/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/MainVal/Main",
+   "labels": [
+    "Main Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/WpVal"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/WpVal/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/WpVal/Main",
+   "labels": [
+    "Weapon Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/SkillVal"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/SkillVal/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/SkillVal/Main",
+   "labels": [
+    "Skill Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/PVP"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/PVP/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/PVP/Label",
+   "labels": [
+    "PVP Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/PVE"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/PVE/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Buttons/PVE/Label",
+   "labels": [
+    "PVE Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Title_Main"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Title_Main/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Title_Main/Title",
+   "labels": [
+    "Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Title_Skill"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Title_Skill/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Title_Skill/Title",
+   "labels": [
+    "Skill Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Items"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Propertys/Items/Grid"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/BG"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/BG/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/BG/Label",
+   "labels": [
+    "Ranged Weapon Attribute"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/RangedWp"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/RangedWp/Grid"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/BG"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/BG/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/BG/Label",
+   "labels": [
+    "Equip Slot"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/MeleeWp"
+  },
+  {
+   "path": "MechUpgradeWindow/Left/PropertyPanel/Weapons/MeleeWp/Grid"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Title"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Title/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Title/bg1"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Title/Label",
+   "labels": [
+    "Equip slot"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Title/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/bg1"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/Name"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/Type",
+   "labels": [
+    "<Ranged Weapon>"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/Quality"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/Fresh"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/Fresh/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/RangedWp/Fresh/Icon2"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/bg1"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/Name"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/Type",
+   "labels": [
+    "<Melee Weapon>"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/Quality"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/Fresh"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/Fresh/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/MeleeWp/Fresh/Icon2"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/bg1"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/Name"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/Type",
+   "labels": [
+    "<Skill Set>"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/Quality"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/Fresh"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/Fresh/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Weapon/Skill/Fresh/Icon2"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Parts"
+  },
+  {
+   "path": "MechUpgradeWindow/Equip/Parts/Grid"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/SprayPaint"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/SprayPaint/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/SprayPaint/CN",
+   "labels": [
+    "Paint"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LevelUp"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LevelUp/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LevelUp/CN",
+   "labels": [
+    "Use MagCard"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LevelUp/Max"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar/bg1"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar/bg"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar/Lv"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar/Exp"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar/Prog"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar/Prog/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/LvBar/Prog/Foreground"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/NextLevel"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/NextLevel/Label",
+   "labels": [
+    "Unlocked Next Lv:"
+   ]
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/NextLevel/Name"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/NextLevel/Icon"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/Buy"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/Buy/Background"
+  },
+  {
+   "path": "MechUpgradeWindow/Upgrade/Buy/CN",
+   "labels": [
+    "Buy Mech"
+   ]
+  }
+ ],
+ "scene/mainui/MechExpFillDlg": [
+  {
+   "path": "MechExpFillDlg"
+  },
+  {
+   "path": "MechExpFillDlg/Confirm"
+  },
+  {
+   "path": "MechExpFillDlg/Confirm/Background"
+  },
+  {
+   "path": "MechExpFillDlg/Confirm/Label",
+   "labels": [
+    "use"
+   ]
+  },
+  {
+   "path": "MechExpFillDlg/Cancel"
+  },
+  {
+   "path": "MechExpFillDlg/Cancel/Background"
+  },
+  {
+   "path": "MechExpFillDlg/Cancel/Label",
+   "labels": [
+    "Reset"
+   ]
+  },
+  {
+   "path": "MechExpFillDlg/Close"
+  },
+  {
+   "path": "MechExpFillDlg/Close/Close"
+  },
+  {
+   "path": "MechExpFillDlg/BG"
+  },
+  {
+   "path": "MechExpFillDlg/Title",
+   "labels": [
+    "Select MagCard"
+   ]
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/MechSelect"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/MechSelect/Background"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/MechSelect/Icon"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/MechSelect/Switch"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/Name",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/Type"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Progress Bar"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Progress Bar/Background"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Progress Bar/Foreground"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Progress Bar/Foreground1"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Lv"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Lv/Current",
+   "labels": [
+    "LV."
+   ]
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Lv/Arrow"
+  },
+  {
+   "path": "MechExpFillDlg/MechInfo/LevelDetails/Lv/Next",
+   "labels": [
+    "LV."
+   ]
+  },
+  {
+   "path": "MechExpFillDlg/Arrow"
+  },
+  {
+   "path": "MechExpFillDlg/Arrow/Left"
+  },
+  {
+   "path": "MechExpFillDlg/Arrow/Right"
+  },
+  {
+   "path": "MechExpFillDlg/ExpBagList"
+  },
+  {
+   "path": "MechExpFillDlg/ExpBagList/grid"
+  },
+  {
+   "path": "MechExpFillDlg/Blank",
+   "labels": [
+    "Get EXP MagCard from Battle or Purchase on Mall"
+   ]
+  },
+  {
+   "path": "MechExpFillDlg/Notice"
+  },
+  {
+   "path": "MechExpFillDlg/Notice/Icon"
+  },
+  {
+   "path": "MechExpFillDlg/Notice/Label",
+   "labels": [
+    "Get EXP MagCard from Battle or Purchase on Mall"
+   ]
+  }
+ ],
+ "scene/mainui/MechWindowBG": [
+  {
+   "path": "MechWindowBG"
+  }
+ ],
+ "scene/mainui/MechGetEquip": [
+  {
+   "path": "MechGetEquip"
+  },
+  {
+   "path": "MechGetEquip/BackGround"
+  },
+  {
+   "path": "MechGetEquip/Title",
+   "labels": [
+    "Get Equip"
+   ]
+  },
+  {
+   "path": "MechGetEquip/Item"
+  },
+  {
+   "path": "MechGetEquip/Item/Icon"
+  },
+  {
+   "path": "MechGetEquip/Item/Name",
+   "labels": [
+    "B.M14 Sirius 37mm"
+   ]
+  },
+  {
+   "path": "MechGetEquip/Item/TypeIcon"
+  },
+  {
+   "path": "MechGetEquip/Item/Quality"
+  },
+  {
+   "path": "MechGetEquip/Item/BG"
+  },
+  {
+   "path": "MechGetEquip/Item/BG2"
+  },
+  {
+   "path": "MechGetEquip/PickMech"
+  },
+  {
+   "path": "MechGetEquip/PickMech/TitleBG"
+  },
+  {
+   "path": "MechGetEquip/PickMech/Title",
+   "labels": [
+    "Select Mech you want to equip"
+   ]
+  },
+  {
+   "path": "MechGetEquip/PickMech/BG"
+  },
+  {
+   "path": "MechGetEquip/PickMech/ConfirmButton"
+  },
+  {
+   "path": "MechGetEquip/PickMech/ConfirmButton/Background"
+  },
+  {
+   "path": "MechGetEquip/PickMech/ConfirmButton/Label",
+   "labels": [
+    "Confirm"
+   ]
+  },
+  {
+   "path": "MechGetEquip/PickMech/CancelButton"
+  },
+  {
+   "path": "MechGetEquip/PickMech/CancelButton/Background"
+  },
+  {
+   "path": "MechGetEquip/PickMech/CancelButton/Label",
+   "labels": [
+    "Cancel"
+   ]
+  },
+  {
+   "path": "MechGetEquip/PickMech/SuitList"
+  },
+  {
+   "path": "MechGetEquip/PickMech/SuitList/Grid"
+  },
+  {
+   "path": "MechGetEquip/PickMech/MechList"
+  },
+  {
+   "path": "MechGetEquip/PickMech/MechList/Grid"
+  },
+  {
+   "path": "MechGetEquip/PickMech/MechList/Scroll Bar"
+  },
+  {
+   "path": "MechGetEquip/PickMech/MechList/Scroll Bar/Background"
+  },
+  {
+   "path": "MechGetEquip/PickMech/MechList/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechGetEquip/Close"
+  },
+  {
+   "path": "MechGetEquip/Close/Background"
+  }
+ ],
+ "scene/mainui/MechMainWindow": [
+  {
+   "path": "MechMainWindow"
+  },
+  {
+   "path": "MechMainWindow/Title"
+  },
+  {
+   "path": "MechMainWindow/Title/bg"
+  },
+  {
+   "path": "MechMainWindow/Title/bg1"
+  },
+  {
+   "path": "MechMainWindow/Title/mech",
+   "labels": [
+    "Enhance"
+   ]
+  },
+  {
+   "path": "MechMainWindow/Title/upgrade",
+   "labels": [
+    "Mech Hangar"
+   ]
+  },
+  {
+   "path": "MechMainWindow/Type"
+  },
+  {
+   "path": "MechMainWindow/Type/Grid"
+  },
+  {
+   "path": "MechMainWindow/Center"
+  },
+  {
+   "path": "MechMainWindow/Center/BG"
+  },
+  {
+   "path": "MechMainWindow/Center/BG/background"
+  },
+  {
+   "path": "MechMainWindow/Center/BG/BGTitle"
+  },
+  {
+   "path": "MechMainWindow/Center/BG/CutLine"
+  },
+  {
+   "path": "MechMainWindow/Center/Title"
+  },
+  {
+   "path": "MechMainWindow/Center/Title/Grid"
+  },
+  {
+   "path": "MechMainWindow/Center/Chart"
+  },
+  {
+   "path": "MechMainWindow/Center/Chart/Grid"
+  },
+  {
+   "path": "MechMainWindow/Center/LimitedMechList"
+  },
+  {
+   "path": "MechMainWindow/Center/LimitedMechList/grid"
+  }
+ ],
+ "scene/mainui/MechSuiteWindow": [
+  {
+   "path": "MechSuiteWindow"
+  },
+  {
+   "path": "MechSuiteWindow/Title"
+  },
+  {
+   "path": "MechSuiteWindow/Title/bg"
+  },
+  {
+   "path": "MechSuiteWindow/Title/bg1"
+  },
+  {
+   "path": "MechSuiteWindow/Title/Content1",
+   "labels": [
+    "Mech"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Title/Content2",
+   "labels": [
+    "Fight"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Left"
+  },
+  {
+   "path": "MechSuiteWindow/Left/Arrow"
+  },
+  {
+   "path": "MechSuiteWindow/Left/Arrow/Up"
+  },
+  {
+   "path": "MechSuiteWindow/Left/Arrow/Down"
+  },
+  {
+   "path": "MechSuiteWindow/Left/MechSuiteList"
+  },
+  {
+   "path": "MechSuiteWindow/Left/MechSuiteList/grid"
+  },
+  {
+   "path": "MechSuiteWindow/Center"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChangeMech"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChangeMech/Background"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChangeMech/Label",
+   "labels": [
+    "Change Setting"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/Set"
+  },
+  {
+   "path": "MechSuiteWindow/Center/Set/Background"
+  },
+  {
+   "path": "MechSuiteWindow/Center/Set/Label",
+   "labels": [
+    "Select to Battle"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/BG"
+  },
+  {
+   "path": "MechSuiteWindow/Center/BG/Background"
+  },
+  {
+   "path": "MechSuiteWindow/Center/BG/Background1"
+  },
+  {
+   "path": "MechSuiteWindow/Center/BG/Line"
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel"
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/CheckReward"
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/CheckReward/Background"
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/CheckReward/Label",
+   "labels": [
+    "rating rewards"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/Label",
+   "labels": [
+    "Battle rating:"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/Val",
+   "labels": [
+    "8"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/Match",
+   "labels": [
+    "Might encounter in ranked match:"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/MatchVal"
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/Rank"
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/Rank/Label",
+   "labels": [
+    "battle rating"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/MechLevel/Rank/Icon"
+  },
+  {
+   "path": "MechSuiteWindow/Center/Arrow"
+  },
+  {
+   "path": "MechSuiteWindow/Center/Arrow/Left"
+  },
+  {
+   "path": "MechSuiteWindow/Center/Arrow/Right"
+  },
+  {
+   "path": "MechSuiteWindow/Center/FightList"
+  },
+  {
+   "path": "MechSuiteWindow/Center/FightList/grid"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/Num",
+   "labels": [
+    "installed core: 2/3"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/Core"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/Core/Background"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/Core/Foreground"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/Label",
+   "labels": [
+    "Core"
+   ]
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/BG"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core1"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core1/Blank"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core1/Blank/bg"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core1/Blank/Icon"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core1/Icon"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core2"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core2/Blank"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core2/Blank/bg"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core2/Blank/Icon"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core2/Icon"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core3"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core3/Blank"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core3/Blank/bg"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core3/Blank/Icon"
+  },
+  {
+   "path": "MechSuiteWindow/Center/ChipConfig/CoreList/Core3/Icon"
+  }
+ ],
+ "scene/mainui/MechHomeWindow": [
+  {
+   "path": "MechHomeWindow"
+  },
+  {
+   "path": "MechHomeWindow/Gallery"
+  },
+  {
+   "path": "MechHomeWindow/Gallery/camera"
+  },
+  {
+   "path": "MechHomeWindow/Gallery/lightLeft"
+  },
+  {
+   "path": "MechHomeWindow/Gallery/lightRight"
+  },
+  {
+   "path": "MechHomeWindow/Gallery/lightLeft"
+  },
+  {
+   "path": "MechHomeWindow/Gallery/stage"
+  },
+  {
+   "path": "MechHomeWindow/Gallery/Connecting"
+  },
+  {
+   "path": "MechHomeWindow/Main"
+  },
+  {
+   "path": "MechHomeWindow/Main/Chip"
+  },
+  {
+   "path": "MechHomeWindow/Main/Chip/Icon"
+  },
+  {
+   "path": "MechHomeWindow/Main/Suite"
+  },
+  {
+   "path": "MechHomeWindow/Main/Suite/Icon"
+  },
+  {
+   "path": "MechHomeWindow/Main/Repair"
+  },
+  {
+   "path": "MechHomeWindow/Main/Repair/Icon"
+  },
+  {
+   "path": "MechHomeWindow/Main/Pandect"
+  },
+  {
+   "path": "MechHomeWindow/Main/Pandect/Icon"
+  },
+  {
+   "path": "MechHomeWindow/Main/Garage"
+  },
+  {
+   "path": "MechHomeWindow/Main/Garage/Icon"
+  },
+  {
+   "path": "MechHomeWindow/Main/Fight"
+  },
+  {
+   "path": "MechHomeWindow/Main/Fight/Icon"
+  },
+  {
+   "path": "MechHomeWindow/Main/Fight/P_JiJiaZhandou"
+  },
+  {
+   "path": "MechHomeWindow/Main/Fight/P_JiJiaZhandou/S_JiJiaZhandou"
+  },
+  {
+   "path": "MechHomeWindow/Main/Fight/P_JiJiaZhandou/S_JiJiaZhandou"
+  },
+  {
+   "path": "MechHomeWindow/Main/Fight/P_JiJiaZhandou/S_JiJiaZhandou"
+  },
+  {
+   "path": "MechHomeWindow/Main/Fight/P_JiJiaZhandou/S_JiJiaZhandou"
+  },
+  {
+   "path": "MechHomeWindow/Main/Shop"
+  },
+  {
+   "path": "MechHomeWindow/Main/Shop/Store"
+  },
+  {
+   "path": "MechHomeWindow/Main/Shop/Store/Background"
+  },
+  {
+   "path": "MechHomeWindow/Main/Shop/Store/P_JijiaJiemian07"
+  },
+  {
+   "path": "MechHomeWindow/Main/Shop/Store/P_JijiaJiemian07/NewButton05"
+  },
+  {
+   "path": "MechHomeWindow/Main/Help"
+  },
+  {
+   "path": "MechHomeWindow/Main/Help/Help"
+  },
+  {
+   "path": "MechHomeWindow/Main/Help/Help/Background"
+  },
+  {
+   "path": "MechHomeWindow/Main/Help/Help/Icon"
+  },
+  {
+   "path": "MechHomeWindow/Shadow"
+  }
+ ],
+ "scene/mainui/MechKillPanel": [
+  {
+   "path": "MechKillPanel"
+  },
+  {
+   "path": "MechKillPanel/Page",
+   "labels": [
+    "0/0"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Rank"
+  },
+  {
+   "path": "MechKillPanel/Rank/BGPage"
+  },
+  {
+   "path": "MechKillPanel/Rank/BGTitle"
+  },
+  {
+   "path": "MechKillPanel/Rank/LastPage"
+  },
+  {
+   "path": "MechKillPanel/Rank/LastPage/Background"
+  },
+  {
+   "path": "MechKillPanel/Rank/LastPage/Label",
+   "labels": [
+    "Last"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Rank/NextPage"
+  },
+  {
+   "path": "MechKillPanel/Rank/NextPage/Background"
+  },
+  {
+   "path": "MechKillPanel/Rank/NextPage/Label",
+   "labels": [
+    "Next"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Rank/Medal",
+   "labels": [
+    "Ranking"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Rank/Name",
+   "labels": [
+    "Player"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Rank/Score",
+   "labels": [
+    "Kill"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Rank/KillCarousel"
+  },
+  {
+   "path": "MechKillPanel/Rank/KillCarousel/grid"
+  },
+  {
+   "path": "MechKillPanel/Rank/Scroll"
+  },
+  {
+   "path": "MechKillPanel/Rank/Scroll/Background"
+  },
+  {
+   "path": "MechKillPanel/Rank/Scroll/Foreground"
+  },
+  {
+   "path": "MechKillPanel/Myself"
+  },
+  {
+   "path": "MechKillPanel/Myself/KillVal",
+   "labels": [
+    "Total kills"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Myself/Name"
+  },
+  {
+   "path": "MechKillPanel/Myself/Share"
+  },
+  {
+   "path": "MechKillPanel/Myself/Share/Background"
+  },
+  {
+   "path": "MechKillPanel/Myself/Share/Label",
+   "labels": [
+    "share"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Myself/TodayRanklVal",
+   "labels": [
+    "today"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Toolbar"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/AddFriend"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/AddFriend/Background"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/AddFriend/AddLabel",
+   "labels": [
+    "add friend"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Toolbar/CheckEquip"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/CheckEquip/Background"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/CheckEquip/CheckLabel",
+   "labels": [
+    "View Equip"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Toolbar/FindMe"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/FindMe/Background"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/FindMe/Label",
+   "labels": [
+    "my location"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Toolbar/OnlyFriend"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/OnlyFriend/Background"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/OnlyFriend/Label",
+   "labels": [
+    "View Friend Only"
+   ]
+  },
+  {
+   "path": "MechKillPanel/Toolbar/CheckTop"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/CheckTop/Background"
+  },
+  {
+   "path": "MechKillPanel/Toolbar/CheckTop/Label",
+   "labels": [
+    "View No.1"
+   ]
+  }
+ ],
+ "scene/mainui/MechRepairWindow": [
+  {
+   "path": "MechRepairWindow"
+  },
+  {
+   "path": "MechRepairWindow/Help"
+  },
+  {
+   "path": "MechRepairWindow/Help/Background"
+  },
+  {
+   "path": "MechRepairWindow/Title"
+  },
+  {
+   "path": "MechRepairWindow/Title/bg"
+  },
+  {
+   "path": "MechRepairWindow/Title/bg1"
+  },
+  {
+   "path": "MechRepairWindow/Title/Content1",
+   "labels": [
+    "Mech"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Title/Content2",
+   "labels": [
+    "repair"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/ToolBar"
+  },
+  {
+   "path": "MechRepairWindow/ToolBar/Myself"
+  },
+  {
+   "path": "MechRepairWindow/ToolBar/Myself/Background"
+  },
+  {
+   "path": "MechRepairWindow/ToolBar/Myself/Label",
+   "labels": [
+    "Repair Depot"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/ToolBar/Clan"
+  },
+  {
+   "path": "MechRepairWindow/ToolBar/Clan/Background"
+  },
+  {
+   "path": "MechRepairWindow/ToolBar/Clan/Label",
+   "labels": [
+    "Team repair"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/ClanAccess"
+  },
+  {
+   "path": "MechRepairWindow/ClanAccess/Background"
+  },
+  {
+   "path": "MechRepairWindow/ClanAccess/Label",
+   "labels": [
+    "Team"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Myself"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Background"
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField"
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField/Num",
+   "labels": [
+    "0/0"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField/BG"
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField/BG/bg"
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField/BG/light"
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField/BG/Title",
+   "labels": [
+    "Repair slot"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField/FieldList"
+  },
+  {
+   "path": "MechRepairWindow/Myself/RepairField/FieldList/grid"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/BG"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/BG/bg"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/BG/light"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/BG/Title",
+   "labels": [
+    "Mech Repair Depot"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/BG/Line"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/Scroll Bar"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/Scroll Bar/Background"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/RemainList"
+  },
+  {
+   "path": "MechRepairWindow/Myself/Remain/RemainList/grid"
+  },
+  {
+   "path": "MechRepairWindow/Clan"
+  },
+  {
+   "path": "MechRepairWindow/Clan/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Icon"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/BG"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/BG/bg"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/BG/light"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/BG/Title",
+   "labels": [
+    "My Repair Slot"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/ChangeMech"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/ChangeMech/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/ChangeMech/Label",
+   "labels": [
+    "Switch"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/ChangeMech/CountDown",
+   "labels": [
+    "00:00:00"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Stick"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Stick/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Stick/LeftTimes",
+   "labels": [
+    "Top My Mech(0/0)"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Stick/Symbol"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Stick/bg"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/ClanGold"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/ClanGold/Icon"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/ClanGold/Num",
+   "labels": [
+    "0"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/RepairCounts"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/RepairCounts/Icon"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/RepairCounts/Progress Bar"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/RepairCounts/Progress Bar/Foreground"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/RepairInfo/RepairCounts/Val",
+   "labels": [
+    "0"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/Blank"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/Blank/bg"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/Blank/Icon"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow01"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow02"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow03"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow05"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow06"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow07"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow08"
+  },
+  {
+   "path": "MechRepairWindow/Clan/MySite/Blank/HighLight/P_NoviceArrow/NoviceArrow09"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/Next"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/Next/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/Next/Label",
+   "labels": [
+    "Next"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/Page",
+   "labels": [
+    "1/20"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/Prev"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/Prev/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/Prev/Label",
+   "labels": [
+    "Last"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ChangePage/bg"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/BG"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/BG/bg"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/BG/light"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/BG/Title",
+   "labels": [
+    "Team Repair Depot"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/BG/Line"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/Scroll Bar"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/Scroll Bar/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ScreenOut"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ScreenOut/Checkbox"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ScreenOut/Checkbox/Background"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ScreenOut/Checkbox/Checkmark"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/ScreenOut/Checkbox/Label",
+   "labels": [
+    "Hide Repaired Mech"
+   ]
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/List"
+  },
+  {
+   "path": "MechRepairWindow/Clan/ClanSite/List/grid"
+  }
+ ],
+ "preload/fightpreload/MechPanel": [
+  {
+   "path": "MechPanel"
+  },
+  {
+   "path": "MechPanel/Scroll Bar"
+  },
+  {
+   "path": "MechPanel/Scroll Bar/Background"
+  },
+  {
+   "path": "MechPanel/Scroll Bar/Foreground"
+  },
+  {
+   "path": "MechPanel/ItemList"
+  },
+  {
+   "path": "MechPanel/ItemList/grid"
+  },
+  {
+   "path": "MechPanel/Details"
+  },
+  {
+   "path": "MechPanel/Details/Mech"
+  },
+  {
+   "path": "MechPanel/Details/Mech/MechName",
+   "labels": [
+    "MechName"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Mech/Label",
+   "labels": [
+    "Equip:"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Mech/Weapon"
+  },
+  {
+   "path": "MechPanel/Details/Mech/Weapon/Icon"
+  },
+  {
+   "path": "MechPanel/Details/Mech/Weapon/Name",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Mech/Skill"
+  },
+  {
+   "path": "MechPanel/Details/Mech/Skill/Icon"
+  },
+  {
+   "path": "MechPanel/Details/Mech/Skill/Name",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Bio"
+  },
+  {
+   "path": "MechPanel/Details/Bio/RoleName",
+   "labels": [
+    "RoleName"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill1"
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill1/Icon"
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill1/Name",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill2"
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill2/Icon"
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill2/Name",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill3"
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill3/Icon"
+  },
+  {
+   "path": "MechPanel/Details/Bio/Skill3/Name",
+   "labels": [
+    "Name"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Human"
+  },
+  {
+   "path": "MechPanel/Details/Human/RoleName",
+   "labels": [
+    "RoleName"
+   ]
+  },
+  {
+   "path": "MechPanel/Details/Human/Desc"
+  }
+ ]
+}

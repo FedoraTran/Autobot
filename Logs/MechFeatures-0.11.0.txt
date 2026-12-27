@@ -1,0 +1,50 @@
+Mech Front 0.11.0   /   MECH feature review   /   15 December 2026
+
+Evidence and limits
+
+The primary sources are the user's 4.9.18 Android package, the matching installed build 760, verified device bundles, and the archived 4.9.18 configuration tables. BlueStacks images of the Siren skill and cooler dialogs check the arrangement of the controls. Only those captured dialogs have a direct visual comparison here. The original client could not reach the lobby on the final review. No server-side operation or reward algorithm was verified.
+
+Tools/audit_mech_mode.py scans the installed main UI and fight preload, the preserved 4.9.18 and 3.57.3 object indexes, the listed packages and device inventories. MechWindows760.json retains paths and available labels for 1,254 nodes under 21 MECH-named roots. MechAudit760.json lists 31 configuration tables, 220 matching script names and 30 MECH module resource rules. Script names describe candidates for review and do not contain the original implementation. The search is name-based and may miss controls with unrelated names.
+
+Screen coverage
+
+Original root                PC path and known differences
+MechHomeWindow               Lobby with rotating preview, Hangar, Paint, Fight, Depot, Repair, Shop and Start. No server chat or account panels.
+MechWindowBG                 Scene and supplied background artwork. The PC aspect ratio and scale are adaptive.
+MechMainWindow               Hangar chart, tier filters and cards for eight chassis and two playable generations. No limited-duration rentals. G.III stays a placeholder.
+MechUpgradeWindow            Card inspection, rotation, attributes, primary, blade, skills, nine parts, EXP progress and next rewards. HOT and parts can be changed. No temporary item countdowns.
+MechExpFillDlg               EXP items use the three bag entries. Offline inventory and shop navigation.
+MechGetEquip                 Gear selection and purchasing are local. The dedicated reward animation and live draw flow remain unavailable.
+MechGarageWindow             Depot with six categories. EQUIP now opens the actual part slots. Weapon Skill opens the loadout. Local inventory has no server bag size, expansion or resale.
+MechPaintWindow              Local coat ownership and six tint presets. Full paint creation, grade changes, sales and synchronized paint are absent.
+MechChipWindow               Three core sockets, per-generation level gates, removal, selection and quick install. See the core rules below.
+MechSuiteWindow              Fight configures a six-mech squad. Core opens the shared loadout. The PC profile has one lineup. Paid additional presets and rank rewards remain unavailable.
+MechRepairWindow             Current PC repair restores durability for local gold. Clan assistance, repair history and server timers are absent.
+MechMatchHallWindow          Four PvP rule families across eleven playable map/rule pairs. Dragon Strike Ops has three difficulties. The opponents in PvP are local bots. No matchmaking or room service.
+MechPVPToolbarItem           PC mode selector and map navigation. No live queues.
+MechRoleListView             Full-body chassis cards and six reserve choices in battle.
+MechPanel                    Battle HUD, energy, jets, melee, ability icon, crystal control where applicable, selection and respawn. Auto Fire is raid-only. The PC version omits mobile movement and fire buttons.
+MechGuide                    Entry through the manual. The forced onboarding sequence is absent.
+MechHelpTexDlg               Fifteen supplied pages in three tabs. Mobile instructions in the pictures are historical.
+MechDataPanel                Local stats and model inspection. No public player data or remote exhibitions.
+MechMedalPanel               No remote medal ladder.
+MechScorePanel               Local rating and results. No server score rankings or ranked filters.
+MechKillPanel                Match kills, raid combo and results. No persistent public kill rankings.
+
+Other data
+
+The catalog contains 29 Mech records including special actors and variants. Only the 16 garage records and the separate optional classic raid suit are playable loadouts. The box, chest, card, rank, title, guide and store tables are preserved. This release has no loot draw, paid access, online account sync, rental, team repair, matchmaking or server rewards. The local shop, EP, manufacture, durability, EXP and free resources use the PC profile. In both activities, these changes affect that profile alone.
+
+Upgrade rules
+
+The nine equipment positions use MechParts positions 10001 through 10009. The data contains 720 part records including 261 bag parts. Three stock choices come from each chassis plan for each position. A standard slot advances with level unless the player picks a different item. Fitting the highest currently unlocked stock item restores that behavior. Parts affect HP, armor, movement, energy, protection and repair. Changes to spread, interval, cooling, recoil and melee use ratios to the standard kit. Some resistance and durability fields are informational. The original stat formulas and inventory consumption rules are unverified.
+
+MechSkill contains 119 records including 87 bag variants. Fourteen visible offers in the supplied Shop table have mech category 15. The skill popup uses the recorded price, weight class, generation and level. Buying and fitting are separate actions. The 73 other variants and 261 parts can be granted from ADD GEAR. This PC shortcut grants one copy of each missing item. Offline ownership can be shared by compatible loadouts. The standard and classic kits remain distinct.
+
+The supplied UI shows three core slots, install and quick install. Each of the 16 MechCore records is tied to a chassis generation at Lv.28. Previous generations stay unlocked after manufacture. Quick install fills empty slots in catalog order. The first new chip replaces a saved legacy bonus. Jet recovery uses the numeric jetrefresh field, armor thickness reduces damage while armored and the team repair property restores one integrity point after a match. These are local interpretations. Missing core pictures use text. Eight unavailable higher-grade skill icons use the available base family picture. See Extra760.json.
+
+Combat and assets
+
+Ninety-three original box and capsule shapes bind to the eight garage rigs. Four common raid actor types and the dragon contribute 78 more. HunterRig760.json records the preserved head joint of Hunter-E. These trigger volumes follow the animated joints and are isolated from the movement controllers. Automatic raid aim retains some tolerance for near misses. PvP traces pass through allies and stop at level geometry. Shell lift, camera alignment, ability movement, touch-to-PC control conversion, per-bone effects, and animation blending are local implementations. The floating grenade meshes and two sound cues are imported from verified bundles. Missing surface art uses the item image. Body and ability timing still need direct live comparison.
+
+The previous 31 first-person candidates consist of 29 published keys and two inferred names absent from the 760 manifest, rw_mine_a01_fps and rw_shield_a01_fps. No matching payload appeared in the scanned APKs, raw bundle inventories or named cache hashes. None of the 104 listed rw_*_fps bundles was located. The earlier archived transfers remain available even though the current device cache is smaller. No claim of exact game reproduction is made. The PC build still uses reconstructed first-person items and partial cockpit artwork.

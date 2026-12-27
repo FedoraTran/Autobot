@@ -1,0 +1,184 @@
+{
+  "cores": 16,
+  "parts": 720,
+  "advanced": 261,
+  "skills": 87,
+  "hot": {
+    "514003": 160,
+    "527003": 144,
+    "526003": 144,
+    "538003": 176,
+    "514010": 240,
+    "527010": 224,
+    "526010": 224,
+    "538010": 256,
+    "525104": 224,
+    "525110": 288,
+    "750004": 208,
+    "751004": 272,
+    "525304": 200,
+    "525310": 256
+  },
+  "hitShapes": {
+    "RW_LightSpy001": 11,
+    "RW_LightSpy003": 10,
+    "RW_MainBattle002": 11,
+    "RW_MainBattle001": 11,
+    "RW_MainBattle003": 11,
+    "RW_HeavyShock001": 13,
+    "RW_HeavyShock003": 13,
+    "RW_HeavyShock004": 13,
+    "AI_Z_ZBsoldier": 12,
+    "AI_Z_ZBCyborg": 11,
+    "AI_Z_ZBCrawl": 14,
+    "AI_Z_ZBFly": 9,
+    "AI_L_Boss_FlyDragon": 32
+  },
+  "iconSubstitutions": {
+    "core_blinkenergy": "",
+    "core_hp": "",
+    "core_hp_cf": "",
+    "core_averagerepair": "",
+    "core_energymax": "",
+    "core_repairspeedup_cf": "",
+    "core_amourdefence_cf": "",
+    "core_armourval_cf": "",
+    "icon_skill_aero_2": "icon_skill_aero_1",
+    "icon_skill_fade_2": "icon_skill_fade_1",
+    "icon_skill_4rocket_2": "icon_skill_4rocket_1",
+    "icon_skill_5rocket_2": "icon_skill_5rocket_1",
+    "icon_skill_floating_2": "icon_skill_floating_1",
+    "icon_skill_mine_2": "icon_skill_mine_1",
+    "icon_skill_shield_2": "icon_skill_shield_1",
+    "icon_skill_battery_2": "icon_skill_battery_1"
+  },
+  "bundles": {
+    "ui/images/icon/mechchips/core_repairspeedup": {
+      "source": "20261213T063144060151Z",
+      "sha256": "1fb46a2df1f016876f3cf089c7dd34c98c419169646c642b7ceda416bcac59ef",
+      "crc": 3928387198,
+      "bytes": 28889
+    },
+    "ui/images/icon/mechchips/core_energyrecover": {
+      "source": "20261213T063144060151Z",
+      "sha256": "231732fa6827f6ecc257fe6db01ad446b13911db59e01d03c3c4f67b3e4f5a66",
+      "crc": 3158151921,
+      "bytes": 32956
+    },
+    "ui/images/icon/mechchips/core_armourval": {
+      "source": "20261213T063144060151Z",
+      "sha256": "84e58322444a64353960bc111d69d2dd948ad8c22340309bea5a41c3df7a8a0c",
+      "crc": 3409556992,
+      "bytes": 24984
+    },
+    "ui/images/icon/mechchips/core_amourdefence": {
+      "source": "20261213T063144060151Z",
+      "sha256": "ccc0aa7c0b1353064a6980fcc6d93983eb7a1659cde227db09af059dc374a234",
+      "crc": 1638803475,
+      "bytes": 24341
+    },
+    "model/colliders/rw_lightspy001phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "531cd052596179b4bf97dac6abbe4be93314d24d83ae4a4bfb89c4c3c8ecdbb2",
+      "crc": 1560662833,
+      "bytes": 4732
+    },
+    "model/colliders/rw_lightspy003phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "d984586926192303b68933f3f893fcbc18b1fdb6bef453bb4c374d794cc86fb8",
+      "crc": 1757596141,
+      "bytes": 4660
+    },
+    "model/colliders/rw_mainbattle002phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "606665517e26e2922b1bba1fc085a52bad94cdb3f99240c6ed193a0555f65fb9",
+      "crc": 1077417110,
+      "bytes": 4761
+    },
+    "model/colliders/rw_mainbattle001phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "45e6c11cd907e5ae54085ca20ad6af49efa565034aacf6bc0d281b0b76e4ba7b",
+      "crc": 331559113,
+      "bytes": 4777
+    },
+    "model/colliders/rw_mainbattle003phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "2e138465a09261e3fd847ad79afae22df349a10b313b32667eb7df65d2b9fe9a",
+      "crc": 4187725508,
+      "bytes": 4780
+    },
+    "model/colliders/rw_heavyshock001phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "2c468869a746305668e8e5390479ef788316e9f8926b5e81279ed3a02d11f1e4",
+      "crc": 3517391700,
+      "bytes": 4965
+    },
+    "model/colliders/rw_heavyshock003phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "012e1f87e256ddcc35a0e49981db62614813e3d7777c9718e7243f8f7edb0268",
+      "crc": 3407304941,
+      "bytes": 4986
+    },
+    "model/colliders/rw_heavyshock004phy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "67139f6e79fd378dff211defc66972ecbe2df46643d01d1769a788e4ccf43d0f",
+      "crc": 466468185,
+      "bytes": 4983
+    },
+    "model/colliders/ai_z_zbsoldierphy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "61a6c89330c7395a89e32439b935a72d4134d5d40d06039a0ac1c611689a92f4",
+      "crc": 590166929,
+      "bytes": 4850
+    },
+    "model/colliders/ai_z_zbcyborgphy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "2be8c394a52f7b23f99318d8129cabfdb18df9c2ea28995baaf40c274d445b27",
+      "crc": 3182565882,
+      "bytes": 4725
+    },
+    "model/colliders/ai_z_zbcrawlphy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "e70ac49f63612cfc633c769b8f7637cde11fda6814207474182f5c26aa8c7fdf",
+      "crc": 3263425160,
+      "bytes": 5050
+    },
+    "model/colliders/ai_z_zbflyphy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "1888aaea79df3ba6648c4ad30620075521fb4c58dce8afc84d6ea10db2ae6f10",
+      "crc": 950159368,
+      "bytes": 4500
+    },
+    "model/colliders/ai_l_boss_flydragonphy": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "87423265b1c11b224c37ff9fb43c9dc0f1acd9cac6f93d1dc32de7db701d7aaf",
+      "crc": 3250258982,
+      "bytes": 7194
+    },
+    "sound/mech/float_install": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "f8ef72ce717d5d19f6b37e57785b39405cff12d8a8ca94634c9870231f03c13b",
+      "crc": 4140275070,
+      "bytes": 22882
+    },
+    "sound/mech/float_blast": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "f694610e852a7843621cac692ba86f8fda75dc74a92bc977d46a103ec63ff154",
+      "crc": 3230725273,
+      "bytes": 11911
+    },
+    "model/gun/rw_floating_a01": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "9e218f23f0bd8ffa39d5f02bf890e2ddc825e30b535c71b967ba63a04a526da5",
+      "crc": 159597099,
+      "bytes": 14464
+    },
+    "model/gun/rw_floating_a02": {
+      "source": "split_assetpackqzdny.apk",
+      "sha256": "9b814e051b3f332b9e4ab103037c92201aee876407d85e5502ff66e6ba72b490",
+      "crc": 2332699005,
+      "bytes": 16141
+    }
+  },
+  "tableSource": "20261213T063144060151Z"
+}

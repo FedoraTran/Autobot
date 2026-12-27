@@ -1,0 +1,14 @@
+Mech Front 0.9.1   /   Windows x64   /   Unity 6000.4.1f1
+
+Local shop
+HangarProfile.cs adds Gold, Gems and EP to the existing local profile using the existing save key. Each addition is free, repeatable and saved immediately. Credits stop at 999,999,999 per currency and preserve larger existing balances. This does not change supply, match rewards, ownership, prices or progression requirements.
+HangarView.cs and WorkshopView.cs add the + RESOURCES button, individual credits and ADD ALL. The chosen amounts are 250,000 Gold, 50,000 Gems and 1,000,000 EP. DONE, Esc or the backdrop returns to the same shop context. Opening the panel disarms pending confirmations.
+
+Equipment
+The previous three-part visual still used the six-part housing. ModelLibrary.cs, MechModel.cs and RaidLoadout.cs now select separate meshes and finishes by model ID for the A01 and A02 PvP variants and the A04 combat variant in Dragon Strike Ops. The six-part choice and the original landing remain intact. The old Held3 asset remains in the project for comparison.
+Tools/import_live_equipment.py and Tools/mech_rotary_art.py generate the replacement art. See Equipment760.json for the source keys. These are independent reconstructions using the installed item illustrations and profile sketches. The exact FPS models are missing. The A04 entry refers to sketch 3. Its color treatment uses the fourth G3 illustration because the third color image is missing.
+
+Verification
+The Unity Pipeline script eval runs used an isolated project with a separate company and product name. The eight reports contain 61 PASS records. ResourceChecks tested the actual menu callbacks, repeated credits, cancellation, retained page and quantity, purchases with all three currencies, saving, reloading, unchanged unrelated fields and upper limits. RotaryChecks checked 414 records, 12 distinct rotary IDs, first- and third-person G3 geometry, visible transitions and raid art. WorkshopTest covered 72 offers and all compatible configurations. EquipmentChecks, ActionChecks, CombatChecks, FullCheck and HangarChecks passed.
+All 32 runtime scripts and 117 Combat760 resource files match the tested project copy by content. Unity console status ended at zero errors and zero warnings. Play Mode was stopped, auto tick disabled and the test editor closed normally.
+The Windows x64 build succeeded. All 150 files from the ZIP matched the build by SHA-256. The extracted player initialized Direct3D 12 and responded for 15 seconds with no startup errors. Gameplay and purchase checks ran in Unity Play Mode. No credits were applied to the user's profile during testing.

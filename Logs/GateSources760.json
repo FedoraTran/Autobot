@@ -1,0 +1,157 @@
+{
+  "Energy": {
+    "scene": "jijia_pvp_nengyuanzhan",
+    "sha256": "41ff2c8f59738424f10c82e6047b063188862766afc533a075b9f4e383bd0fc5",
+    "gates": [
+      {
+        "name": "jijia_nyz_M1",
+        "move": [
+          0.0,
+          1.539,
+          0.0
+        ],
+        "boxes": 1,
+        "parts": 2
+      },
+      {
+        "name": "jijia_nyz_M1_01",
+        "move": [
+          0.0,
+          -1.423,
+          0.0
+        ],
+        "boxes": 1,
+        "parts": 2
+      },
+      {
+        "name": "jijia_nyz_Men1",
+        "move": [
+          0.0,
+          1.638,
+          0.0
+        ],
+        "boxes": 1,
+        "parts": 2
+      },
+      {
+        "name": "jijia_nyz_Men1_01",
+        "move": [
+          0.0,
+          -1.431,
+          0.0
+        ],
+        "boxes": 1,
+        "parts": 2
+      },
+      {
+        "name": "jijia_nyz_M01",
+        "move": [
+          0.986,
+          0.0,
+          2.475
+        ],
+        "boxes": 1,
+        "parts": 2
+      },
+      {
+        "name": "jijia_nyz_M01_01",
+        "move": [
+          -0.978,
+          0.0,
+          -2.297
+        ],
+        "boxes": 1,
+        "parts": 2
+      },
+      {
+        "name": "jijia_nyz_MA1_01",
+        "move": [
+          0.993,
+          0.0,
+          -2.344
+        ],
+        "boxes": 1,
+        "parts": 2
+      },
+      {
+        "name": "jijia_nyz_MA1",
+        "move": [
+          -0.924,
+          0.0,
+          2.355
+        ],
+        "boxes": 1,
+        "parts": 2
+      }
+    ]
+  },
+  "Griffin": {
+    "scene": "mech_pvp_city",
+    "sha256": "fbd3bcd47cb5a649eabd9efa11297a176d87201774597ebefca24ad0e7771ba6",
+    "gates": [
+      {
+        "name": "P_Men1",
+        "move": [
+          0.0,
+          -6.88,
+          0.0
+        ],
+        "boxes": 2,
+        "parts": 4
+      },
+      {
+        "name": "P_Men2",
+        "move": [
+          0.0,
+          -6.837,
+          0.0
+        ],
+        "boxes": 2,
+        "parts": 4
+      },
+      {
+        "name": "T_Men1",
+        "move": [
+          0.0,
+          -6.88,
+          0.0
+        ],
+        "boxes": 2,
+        "parts": 4
+      },
+      {
+        "name": "T_Men2",
+        "move": [
+          0.0,
+          -6.837,
+          0.0
+        ],
+        "boxes": 2,
+        "parts": 4
+      }
+    ]
+  },
+  "GriffinCTF": {
+    "scene": "mech_pvp_city_ctf",
+    "sha256": "7ae17ffaf8cf0ba47634b9576b8dc060ba61cab1d9a9547482b2d9077a3a8efa",
+    "gates": [
+      {
+        "name": "Door",
+        "move": [
+          0.0,
+          -3.655,
+          0.0
+        ],
+        "boxes": 4,
+        "parts": 16
+      }
+    ]
+  },
+  "textures": [
+    "T_Arrow006_cx",
+    "T_Dust002_cx",
+    "T_M1928_L_Knight_004_cx",
+    "T_MallButton004_cx",
+    "T_Paokujiantou002_cx"
+  ]
+}

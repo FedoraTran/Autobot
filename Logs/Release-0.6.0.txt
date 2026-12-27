@@ -1,0 +1,21 @@
+Mech Front 0.6.0   /   Windows x64   /   Unity 6000.4.1f1
+
+Device import
+The user-supplied 4.9.18 installation on the Android 9 emulator contained the missing body bundles in the Unity download cache. All 17 inputs in UnityRigs-0.6.0.json were checked by cache identifier, compressed length and uncompressed CRC against the archived manifest. Eight distinct meshes (52,846 vertices), original skeletons, skin weights and textures replace the old lobby and PvP shells. The three motion banks include 182 combat clips and six UI clips. Motion selection, interpolation, materials and framing are implemented in the PC project. Some equipment and first-person assets remain reconstructions.
+
+Map and movement checks
+Powerstation and Griffin Mansion each had four open entrances with two closed collision boxes per opening in the combined static geometry. The metadata in MovingDoors-0.6.0.json identifies the specific scene objects and face ranges. Filters apply only to those two geometry exports. The original source meshes remain intact. The PvP collision capsule uses the original grounded top and radius at the map scale. The raid retains its separate dimensions.
+
+The prior Powerstation build failed all 24 Titan crossing attempts. The new controller passed 192 gate crossings with eight chassis, four doors, three offsets and both directions. The two ramps and bridge passed another 144. Across seven level layouts, 932 scripted drives passed. An additional 48 runs on the Command Post ramp passed. The tests disable collisions with other units. They check selected passages, not every possible line through the scenery.
+
+The separate seven-step navigation grid sample missed three targets on edge transitions. All three were also missed by the old controller. No previously successful sample regressed. The Command Post ledge has a vertical side and a traversable slope. See StepDetails, LedgeCheck and Ramp. A wall or the side of a raised platform may still block a straight path.
+
+Editor runs on an isolated copy
+- All eight lobby models passed mesh, texture, skeleton, motion and view-frustum checks across 37 orientations at 17 sampled times each.
+- 15 gameplay checks and 9 action checks passed. The workshop checks covered 72 offers, manufacturing, persistence and 414 compatible equipment combinations.
+- Powerstation team match finished at 30 to 20. The Command Post team match finished at 30 to 18. Bots were active during both.
+- Normal Dragon Strike Ops reached Results at 57 kills with the fifth boss phase completed and zero boss HP.
+- The final Play Mode console contained zero errors and warnings. The QA Editor closed cleanly.
+
+Windows player
+Unity reported a successful Windows build. All 150 files from the ZIP matched their source by SHA-256. The unpacked Windows player initialized Direct3D and remained active for the 13-second startup check without an exception. The full runs were in the Editor.
