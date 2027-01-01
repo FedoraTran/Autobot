@@ -1,4 +1,4 @@
-MECH FRONT    /    WINDOWS x64    /    0.14.0
+MECH FRONT    /    WINDOWS x64    /    0.15.0
 ============================================
 
 Extract the entire ZIP to one folder and run MechFront.exe. Keep the
@@ -36,10 +36,12 @@ CONTROLS
   Esc > RECORD   Radar, hints and Lens Shift, which smooths the aim
 
 MODES
-  Mech Occupy     The point opens after 25 seconds. Hold it to 100 %.
+  Mech Occupy     The point opens after 25 seconds. A mech takes it in 8
+                  seconds, or in 17 from the enemy. Hold it to 100 %.
                   A contested point runs into overtime.
-  Mech Hunt       Destroy the other team or its core. Nobody returns before
-                  the next round. Three rounds win.
+  Mech Hunt       Destroy the other team or take its base, which falls in 33
+                  seconds, faster with more mechs. Nobody returns before the
+                  next round. Three rounds win.
   Energy Taken    Carry the enemy crystal to your own base. Three win.
   Mech Team       30 kills, or the lead after 10 minutes.
   Dragon Strike   Clear the waves, then bring down Yogda-Soto. Leave the
@@ -54,8 +56,8 @@ MODES
                   a day are rewarded.
 
 ACCOUNT
-  Every match and mission earns experience for your level. The best three
-  of a team earn a gold, silver or bronze medal.
+  Every match and mission earns experience for your level. 17 medals wait
+  for special deeds, for example five kills in a row with a light mech.
 
 HANGAR
   MECH       All mechs. A card opens guns, sword, skill and the nine parts.

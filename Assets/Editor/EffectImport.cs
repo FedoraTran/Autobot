@@ -435,6 +435,68 @@ namespace MechFront
             AssetDatabase.SaveAssets();
             Debug.Log(Report=log.ToString());
         }
+        // The lights of the windows and of the battle interface. One unit of the interface is 1/384 of a metre there. Each effect
+        // is stored in metres around its own place, and Flare puts it back on the canvas.
+        private static readonly string[] Lights={
+            "gameui CapturedScoreBoard/ProgressBoard/CapturedProgress/P_JijiaJiemian11","gameui CapturedScoreBoard/ProgressBoard/CapturedProgress/P_JijiaJiemian12",
+            "gameui CapturedScoreBoard/ProgressBoard/OverTime/P_Overtime","gameui AnnihalationScoreBoard/Alliance/OccupyProgress/P_JijiaJiemian14",
+            "gameui CrystalCollecting/ProgressBar/P_Caijizhong","gameui Opers/PickUp/P_JingtiKuang","gameui Opers/Skill/P_JijiaSkill",
+            "gameui MechFx/P_Jingti_Hong","gameui MechFx/P_Jingti_Lv",
+            "gameui DragonPVE/PVEShop/P_PVEShop1","gameui DragonPVE/PVEConsumeAid/P_PVECDOver","gameui DragonKillPanel/P_PVEKillALL",
+            "gameui Reborn/P_ResurrectionButton","gameui Relive/Relive1/P_ResurrectionPlayer",
+            "mainui EFF_WuQiGuang","mainui MechHomeWindow/Main/Fight/P_JiJiaZhandou","mainui Main/Shop/Store/P_JijiaJiemian07",
+            "mainui BottomLeft/MechaShop/P_JijiaJiemian08","mainui MechSuiteListItem/InFight/P_JijiaJiemian04",
+            "mainui NewPvEReward/FX/P_B_PVEHL","mainui NewPvEReward/FX/P_A_PVEHL","mainui NewPvEReward/FX/P_S_PVEHL","mainui NewPvEReward/FX/P_SS_PVEHL",
+            "mainui Card1/Front/FX/P_PveChouKa_Hong","mainui Card1/Front/FX/P_PveChouKa_Huang","mainui Card1/Front/FX/P_PveChouKa_Lan"};
+        [MenuItem("Mech Front/Import the lights of the interface")]
+        public static async void RunInterface()
+        {
+            Report="running";
+            if(!Application.isPlaying){Report="The scenes only open in Play Mode.";Debug.LogError(Report);return;}
+            log=new StringBuilder();
+            place=Parts+"Interface/";
+            foreach(var folder in new[]{"Textures","Materials","Meshes","Clips"})Directory.CreateDirectory(place+folder);
+            Directory.CreateDirectory(Output+"Interface");
+            materials.Clear();pictures.Clear();meshes.Clear();clips.Clear();same.Clear();used.Clear();
+            string live=Archive()+"/BlueStacks-760/Raw/LiveGame/assets/bundles/";
+            var shared=AssetBundle.LoadFromFile(live+"preload/fightpreload");
+            static string Way(Transform t)=>t.parent?Way(t.parent)+"/"+t.name:t.name;
+            try
+            {
+                foreach(var scene in new[]{"gameui","mainui"})await Open(live+"scene/"+scene,_=>
+                {
+                    // Windows that the client copies while it runs are no part of the scene, only of its bundle.
+                    var all=Resources.FindObjectsOfTypeAll<Transform>().Where(t=>t.name.StartsWith("P_",StringComparison.Ordinal) || t.name.StartsWith("EFF_",StringComparison.Ordinal))
+                        .Where(t=>!EditorUtility.IsPersistent(t) || string.IsNullOrEmpty(AssetDatabase.GetAssetPath(t))).Select(t=>(node:t,way:Way(t))).ToArray();
+                    foreach(var light in Lights.Where(l=>l.StartsWith(scene+" ",StringComparison.Ordinal)).Select(l=>l[(scene.Length+1)..]))
+                    {
+                        var fx=all.Where(t=>t.way==light || t.way.EndsWith("/"+light,StringComparison.Ordinal)).Select(t=>t.node)
+                            .OrderByDescending(t=>t.GetComponentsInChildren<Renderer>(true).Length).FirstOrDefault();
+                        if(!fx){log.AppendLine("MISSING "+light);continue;}
+                        // Clips move the parts in units of the interface, so every scale stays where it is. The frame stands for the
+                        // parent and puts the resting place of the effect into the middle.
+                        var above=fx.parent;
+                        float unit=(fx.root.name is "GameUI" or "MainUI"?fx.root.localScale.x:1)*384;
+                        var made=new GameObject(fx.name);
+                        var frame=new GameObject("Frame").transform;
+                        frame.SetParent(made.transform,false);
+                        frame.localRotation=above?above.rotation:Quaternion.identity;
+                        frame.localScale=(above?above.lossyScale:Vector3.one)/unit;
+                        frame.localPosition=-(frame.localRotation*Vector3.Scale(frame.localScale,fx.localPosition));
+                        var copy=Object.Instantiate(fx.gameObject,frame,false).transform;
+                        copy.name=fx.name;
+                        copy.gameObject.SetActive(true);
+                        Clean(copy,false);
+                        Store(made,"Interface/");
+                    }
+                });
+            }
+            catch(Exception problem){log.AppendLine(problem.ToString());}
+            finally{shared.Unload(true);place=Parts;}
+            AssetDatabase.SaveAssets();
+            log.AppendLine($"{materials.Count} materials, {pictures.Count} pictures, {meshes.Count} meshes, {clips.Count} clips");
+            Debug.Log(Report=log.ToString());
+        }
         private static async Awaitable Open(string path,Action<GameObject[]> read)
         {
             var bundle=AssetBundle.LoadFromFile(path);
@@ -574,12 +636,12 @@ namespace MechFront
             }
             bundle.Unload(true);
         }
-        private static void Store(GameObject made)
+        private static void Store(GameObject made,string folder="")
         {
             if(made.GetComponentsInChildren<Renderer>(true).Length==0)log.AppendLine("  nothing to draw in "+made.name);
             else
             {
-                PrefabUtility.SaveAsPrefabAsset(made,Output+made.name+".prefab",out bool done);
+                PrefabUtility.SaveAsPrefabAsset(made,Output+folder+made.name+".prefab",out bool done);
                 log.AppendLine($"{(done?"":"FAILED ")}{made.name}: {made.GetComponentsInChildren<ParticleSystem>(true).Length} systems, {made.GetComponentsInChildren<MeshRenderer>(true).Length} meshes");
             }
             Object.DestroyImmediate(made);

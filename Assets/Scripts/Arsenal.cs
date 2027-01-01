@@ -91,6 +91,8 @@ namespace MechFront
         internal int grade,cards,research,honour;
         internal bool careerBest,weekBest;
         internal (int id,int count) fighter,winner;
+        // Rows of the table Medal in the order they were earned.
+        internal readonly List<int> medals=new();
         // Experience of every mech that fought.
         internal readonly Dictionary<int,int> learned=new();
     }

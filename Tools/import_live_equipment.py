@@ -191,7 +191,7 @@ def main(folder):
     adapt_scene(lib)
     make_art(lib,OUT,save)
     # Keep the game's original emission masks. Unity applies the in-match tint.
-    sheets={'T_JiJiaShieldGai001_cx','T_JijiaSkill001_cx'}
+    sheets={'T_JiJiaShieldGai001_cx'}
     (BASE/'UI').mkdir(parents=True,exist_ok=True)
     for obj in lib.read('preload/fightpreload').objects:
         if obj.type.name=='Texture2D' and obj.peek_name() in sheets:

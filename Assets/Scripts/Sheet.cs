@@ -57,13 +57,6 @@ namespace MechFront
         internal static string Face(string portrait,bool second)=>$"face_{portrait}_{(second?2:1)}";
         // A colour that was measured on a picture of the client. The numbers of its own tables need no such step.
         internal static Color Seen(float r,float g,float b,float a=1)=>new Color(r,g,b,a).linear;
-        internal static Material Emission()
-        {
-            var light=new Material(Resources.Load<Shader>("BloomSprite"));
-            light.SetFloat("_Encoded",1);
-            return light;
-        }
-
 #pragma warning disable 0649
         [Serializable] internal sealed class Look { public string words; public float[] tone,head,edge,gap; public int style; }
         [Serializable] private sealed class Looks { public Look[] list; }

@@ -107,23 +107,36 @@ namespace MechFront
             return "Mech ready";
         }
 
-        // The purse was fitted to four recorded result pages (98, 126, 62 and 163 gold with 177, 223, 114 and 218
-        // experience): a share per kill, per objective point and per minute. The reward table halves it for a loss.
-        internal Spoils Reward(Verdict result,MatchSpec rule,float seconds,int kills,float objective,int score,Dictionary<int,Duty> service)
+        // The purse of a match, worked out from the result pages of 31 recorded victories, which it meets within one point: the
+        // table pays its gold and its experience for ten minutes, by the second and for five minutes at most (304 s fit best). Who
+        // came late got the share of the match he was in, and a team battle pays the share of the goal the team has reached. A
+        // kill adds ten experience, from the fourth on every one .31 less than the one before, an assist a quarter, and a third of
+        // all that comes in gold as well. The only recorded loss (youtube znFRRv6s2QA: ten kills, 77 gold, 125 experience, 15
+        // supply points for a score of 143) got the pay of a mere finish from the same table, .785 for the kills and half the
+        // supply.
+        internal const float Paid=304;
+        internal static float Bounty(int kills,int assists)
         {
+            float sum=.25f*assists;
+            for(int i=1;i<=kills;i++)sum+=Mathf.Max(0,10-.31f*Mathf.Max(0,i-3));
+            return sum;
+        }
+        internal static (int gold,int xp) Purse(Pay pay,bool win,float seconds,float share,int kills,int assists)
+        {
+            float worth=Mathf.Min(seconds,Paid)/600*share,bounty=Bounty(kills,assists)*(win?1:.785f);
+            return (Mathf.FloorToInt((win?pay.winGold:pay.loseGold)*worth+bounty/3),Mathf.FloorToInt((win?pay.winExp:pay.loseExp)*worth+bounty));
+        }
+        internal Spoils Reward(Verdict result,MatchSpec rule,float seconds,Mech pilot,int teamKills,Dictionary<int,Duty> service)
+        {
+            int kills=pilot?pilot.Kills:0,score=pilot?pilot.Score:0;
             bool win=result==Verdict.Victory;
             matches++;
-            var pay=Arsenal.Purse(rule.id);
-            float minutes=seconds/60,scale=win || pay==null?1:(float)pay.loseGold/pay.winGold;
-            var spoils=new Spoils
-            {
-                gold=Mathf.RoundToInt((7*kills+1.25f*objective+.7f*minutes)*scale),
-                xp=Mathf.RoundToInt((11.5f*kills+1.25f*objective+2.75f*minutes)*scale)
-            };
+            var (coins,lesson)=Purse(Arsenal.Purse(rule.id),win,seconds,rule.winKillCount>0?Mathf.Clamp01((float)teamKills/rule.winKillCount):1,kills,pilot?pilot.Assists:0);
+            var spoils=new Spoils{gold=coins,xp=lesson};
             if(NextRound())
             {
                 spoils.rewarded=true;
-                spoils.supply=Mathf.CeilToInt(score*.2f);
+                spoils.supply=Mathf.CeilToInt(score*(win?.2f:.1f));
                 // One draw for a destroyed mech, one for a won match, from the list of the lineup's rating.
                 int list=Mathf.Clamp(Rating(setting),1,Arsenal.All.chests.Length);
                 if(kills>0)spoils.fighter=Arsenal.Draw(list);

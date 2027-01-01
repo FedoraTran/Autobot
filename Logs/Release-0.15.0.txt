@@ -1,0 +1,34 @@
+MECH FRONT 0.15.0, 01/01/2027
+=============================
+
+SỬA LỖI
+- Gatling ba nòng: cụm nòng không còn lật ngược trong lúc bắn. Đã so lại 575 clip của 85 khẩu súng với gói gốc.
+- Đoạt tinh thể: dấu tinh thể nằm đúng tâm hình lục giác. Nút nhặt chỉ hiện khi đứng sát tinh thể của địch hoặc
+  đang mang nó.
+
+LUẬT ĐO LẠI TỪ 34 TRẬN CÓ QUAY VIDEO
+- Occupy: một mech chiếm 12 % mỗi giây, tức 8,3 giây cho điểm trống và 16,7 giây cho điểm của địch. Bỏ đi
+  5 giây thì vạch tự chạy về.
+- Hunt: căn cứ mất 3 % mỗi giây ngay từ giây đầu (33 giây một mech, 18,5 giây ba mech). Bỏ đi 5 giây thì
+  đầy lại ngay.
+- Điểm: hỗ trợ 5, thắng hiệp 30 cho cả đội, đưa tinh thể về 10 cho cả đội và 20 cho người mang, trả tinh
+  thể 15, thắng đủ ba tinh thể 50, mỗi giây chiếm điểm 1.
+- Vàng và EXP sau trận khớp cả 32 bảng kết quả đọc được, sai nhiều nhất 1 đơn vị.
+
+HUY CHƯƠNG VÀ KẾT QUẢ
+- 17 huy chương gốc với điều kiện riêng, mỗi cái một trang sau trận.
+- Hết trận thì về sảnh trước, rồi mới mở huy chương, bảng kết quả và cửa sổ "Receive Items", như bản gốc.
+
+GIAO DIỆN
+- 26 hiệu ứng hạt gốc chạy trong trận và ở sảnh, chỉ sáng đúng lúc client bật.
+- Vị trí nút, chấm người trong vùng, màu điểm và nền của phe mình theo tệp bố cục gốc.
+
+KIỂM TRA
+- Verification-0.15.0.txt: 299 mục đạt, không mục nào hỏng, không lỗi trong bảng điều khiển.
+- 11 trận máy trọn vẹn trên mọi bản đồ, không trận nào kẹt.
+- Bản build thử tự chơi mọi menu, sáu trận và trọn nhiệm vụ rồng theo thời gian thực trong cửa sổ
+  1600 x 900: khoảng 240 khung hình mỗi giây, không lỗi.
+
+CÒN KHÁC BẢN GỐC
+- Hình của 13 trong 17 huy chương không còn ở đâu, nên vẽ phỏng theo bốn cái có trong video.
+- Xem mục "Còn phỏng đoán" trong Mechanics-0.15.0.md và "Still different" trong README.md.

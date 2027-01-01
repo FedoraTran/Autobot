@@ -5,7 +5,7 @@ using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
 using MechFront;
-// Listens to short matches and compares what is heard with the rules of client 4.9.18 (Logs/Mechanics-0.14.0.md).
+// Listens to short matches and compares what is heard with the rules of client 4.9.18 (Logs/Mechanics-0.15.0.md).
 var field=UnityEngine.Object.FindAnyObjectByType<FieldGame>();
 AudioListener.volume=0f;
 var asm=field.GetType().Assembly;

@@ -87,10 +87,10 @@ namespace MechFront
                     continue;
                 }
                 bool on=i==lineup,active=i==Data.setting;
-                if(on && active && i==0){cell.Art("Loadout",0,2,168,84);continue;}
                 cell.Put(on?"BTN_Unfold":"BTN_Fold",0,0,172,80,()=>{lineup=at;Show(page);});
                 cell.Write("Setting "+(i+1),18,-4,160,26,null,TextAnchor.MiddleCenter,true,null,on?new Color(.851f,.518f,.071f):new Color(.349f,.467f,.78f));
                 if(!active)continue;
+                Flare.Put(cell.Box("Light",0,0,0,0),"P_JijiaJiemian04");
                 cell.Put("bg_Discount",25,30,114,30);
                 cell.Write("In battle",25,30,108,18,null,TextAnchor.MiddleCenter,true);
             }

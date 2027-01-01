@@ -58,7 +58,6 @@ namespace MechFront
         private RectTransform teamHealth,teamArmor,teamRelief;
         private Text teamScore,reliefTime,reliefPrice;
         private Image reliefCoin;
-        private readonly RawImage[] reliefEdge=new RawImage[4];
         private void BuildTeam(float left)
         {
             var back=Picture("Mission/Team",new Vector2(left-2.6f,92),new Vector2(270,308),"BG_Teammate");
@@ -102,15 +101,7 @@ namespace MechFront
             reliefPrice=Label("Relief/Price",new Vector2(-30,-3),24,false,new Vector2(0,.5f));
             reliefPrice.color=new Color(.42f,.68f,1);
             Rect("Relief/Word",new Vector2(60,-.5f),new Vector2(125,35),Mid).gameObject.AddComponent<Image>().sprite=Kit.Sprites["BTN_Reborn"];
-            // The running light of P_ResurrectionPlayer, here as a steady line around the row.
-            for(int i=0;i<4;i++)
-            {
-                bool flat=i<2;
-                float way=i%2==0?1:-1;
-                var line=reliefEdge[i]=Print("Relief/Edge"+i,flat?new Vector2(-3,way*30):new Vector2(-3+way*127,0),new Vector2(flat?262:68,16),"RowFrame");
-                line.rectTransform.localEulerAngles=new Vector3(0,0,flat?0:90);
-                line.material=emission;
-            }
+            Light("P_ResurrectionPlayer",new Vector2(-109,-48.9f));
             host=before;
         }
         // Formatter.ToThousand
@@ -128,7 +119,6 @@ namespace MechFront
             reliefTime.text=Mathf.FloorToInt(raid.Waits?raid.Comeback:raid.Respawn).ToString();
             reliefPrice.text=raid.RevivePrice.ToString();
             reliefCoin.sprite=Kit.Sprites[raid.PaysCoins?"Icon_RebirthCoin":"Icon_Bluegem"];
-            foreach(var line in reliefEdge)line.color=new Color(.29f,1,.85f,.5f+.16f*Mathf.Sin(Time.time*4));
         }
 
         private void BuildMission()
@@ -138,8 +128,7 @@ namespace MechFront
             BuildTeam(-right);
             streakWord=Print("Mission/Word",new Vector2(right-163,237),new Vector2(100,38),"Kills1");
             streakShare=Print("Mission/Score",new Vector2(right-208,190),new Vector2(151.2f,36),"Score");
-            tallyFlash=Print("Mission/Flash",new Vector2(right-69.2f,301.1f),Vector2.zero,"ButtonFrame");
-            tallyFlash.material=emission;
+            Light("P_PVEKillALL",new Vector2(right,0));
             var count=(Text)elements["Tally/Numbers"];
             streakTone=count.gameObject.AddComponent<Ramp>();
             // The shade has to come after the colours, because it copies the letters.
@@ -166,15 +155,7 @@ namespace MechFront
                 shade.effectColor=new Color(.24f,.08f,.08f);
                 shade.effectDistance=Kit.Reach(word,0,2);
             }
-            for(int i=0;i<=pulses.Length;i++)
-            {
-                bool round=i==pulses.Length;
-                var light=embers[i]=Rect("Revive/Light"+i,new Vector2(0,-176),new Vector2(384,384),Mid).gameObject.AddComponent<RawImage>();
-                light.texture=Resources.Load<Texture2D>(round?"Raid/ButtonGlow":"Raid/ButtonFrame");
-                light.material=emission;
-                light.raycastTarget=false;
-                light.rectTransform.SetSiblingIndex(round?0:revival.childCount-1);
-            }
+            Light("P_ResurrectionButton",new Vector2(0,-176));
             host=play;
             targetName=Line("Target",new Vector2(0,-38),14,false,Mid);
             // Colors.Red of the client, for the name and the bar.
@@ -214,6 +195,8 @@ namespace MechFront
         private readonly RawImage[] shop=new RawImage[2],remedy=new RawImage[2];
         private Text shopKey,kitKey,kitCount,tip;
         private Image kitShade;
+        private int raidKits;
+        private float kitsBefore,kitLight=-9;
         private void BuildErrands()
         {
             RawImage Part(string name,float x,float y,float w,float h)
@@ -233,6 +216,7 @@ namespace MechFront
             }
             shop[0]=Part("btn_pveshopbg",-362,199,104,104);
             shop[1]=Part("btn_pveshopfg",-362,199,97.6f,75.2f);
+            Light("P_PVEShop1",new Vector2(-362,199));
             shopKey=Note("ShopKey",-362,139,20,"B");
             float x=632.4f+side,y=-72;
             remedy[0]=Part("btn_consumeitem",x,y,92,92);
@@ -244,6 +228,8 @@ namespace MechFront
             kitShade.type=Image.Type.Filled;
             kitShade.fillMethod=Image.FillMethod.Radial360;
             kitShade.fillOrigin=(int)Image.Origin360.Top;
+            Light("P_PVECDOver",new Vector2(x,y));
+            kitsBefore=raidKits=-1;
             kitCount=Note("Kits",x+24,y-36,28,"");
             kitKey=Note("KitKey",x-34,y+32,20,"H");
             tip=Line("Tip",new Vector2(0,-150),24,false,Mid);
@@ -254,11 +240,17 @@ namespace MechFront
             bool open=raid.AtStore;
             foreach(var part in shop)part.enabled=open;
             shopKey.enabled=open;
+            Lit("P_PVEShop1",open);
             int kits=raid.Kits;
             string left=kits.ToString();
             if(kitCount.text!=left)kitCount.text=left;
             var tone=kits>0?Color.white:new Color(.5f,.5f,.5f);
             foreach(var part in remedy)part.color=tone;
+            // MechaManager.CoolDown: a second of light when the pause is over or a new kit has come in.
+            if(raidKits>=0 && kits>raidKits || kitsBefore>0 && raid.KitShade<=0)kitLight=Time.time;
+            raidKits=kits;
+            kitsBefore=raid.KitShade;
+            Lit("P_PVECDOver",Time.time-kitLight<1);
             kitShade.fillAmount=raid.KitShade;
             tip.text=game.Notice;
             // Below the button of the revival while the pilot is down.
@@ -298,40 +290,9 @@ namespace MechFront
             else wipeTime.text=Mathf.FloorToInt(raid.Respawn)+" sec(s)";
             Value("Revive/Reborn/Number",raid.RevivePrice.ToString());
             ((Image)elements["Revive/Reborn/Icon"]).sprite=Kit.Sprites[raid.PaysCoins?"Icon_RebirthCoin":"Icon_Bluegem"];
-            LightButton();
         }
 
-        // The light of P_ResurrectionButton. Frames close in on the button and fade, one after the other, in a loop of
-        // 1.67 seconds: time, strength and size of every key.
-        private static readonly (Color tone,float[] beat,float[] force,float[] turn,float[] wide,float[] tall)[] pulses={
-            (new Color(1,.43f,0),new[]{0,.62f,.67f,1.67f},new[]{0,.2f,.7f,0},new[]{0,1.67f},new[]{.545f,.545f},new[]{.246f,.246f}),
-            (new Color(1,.43f,0),new[]{0,.62f,.67f,1.67f},new[]{0,.2f,.7f,0},new[]{0,1.67f},new[]{.536f,.536f},new[]{.233f,.233f}),
-            (new Color(1,.27f,0),new[]{0,.25f,.33f,1.67f},new[]{0,.2f,.7f,0},new[]{0,.42f,1.67f},new[]{.78f,.57f,.53f},new[]{.42f,.25f,.25f}),
-            (new Color(1,.27f,0),new[]{0,.17f,.42f,.5f,1.67f},new[]{0,0,.2f,.5f,0},new[]{0,.17f,.58f,1.67f},new[]{.87f,.89f,.56f,.53f},new[]{.47f,.47f,.26f,.24f}),
-            (new Color(1,.27f,0),new[]{0,.33f,.58f,.67f,1.67f},new[]{0,0,.2f,.5f,0},new[]{0,.33f,.75f,1.67f},new[]{.89f,.92f,.55f,.56f},new[]{.46f,.49f,.25f,.24f})};
-        private readonly RawImage[] embers=new RawImage[pulses.Length+1];
-        private static float Key(float[] times,float[] values,float at)
-        {
-            int i=1;
-            while(i<times.Length-1 && times[i]<at)i++;
-            return Mathf.Lerp(values[i-1],values[i],Mathf.InverseLerp(times[i-1],times[i],at));
-        }
-        private void LightButton()
-        {
-            float at=Mathf.Repeat(Time.time,1.67f);
-            for(int i=0;i<pulses.Length;i++)
-            {
-                var p=pulses[i];
-                embers[i].color=new Color(p.tone.r,p.tone.g,p.tone.b,Key(p.beat,p.force,at));
-                embers[i].rectTransform.sizeDelta=new Vector2(Key(p.turn,p.wide,at),Key(p.turn,p.tall,at))*384;
-            }
-            // Two soft discs a second that swell and fade.
-            float age=Mathf.Repeat(Time.time*2,1);
-            embers[^1].color=new Color(1,.39f,0,.35f*Mathf.Sin(age*Mathf.PI)+.25f);
-        }
-
-        // Every tenth kill sends a red streak over the count, P_PVEKillALL.
-        private RawImage tallyFlash;
+        // Every tenth kill sends a red streak over the count.
         private float flashAt=-9;
         private int tallied;
         private void FlashTally()
@@ -341,12 +302,7 @@ namespace MechFront
                 tallied=game.Kills;
                 if(tallied>0 && tallied%10==0 && Time.time-flashAt>=1.5f)flashAt=Time.time;
             }
-            float age=Time.time-flashAt;
-            tallyFlash.enabled=age<1;
-            if(age>=1)return;
-            float size=115.2f*(age<.088f?Mathf.Lerp(.164f,.551f,age/.088f):Mathf.Lerp(.551f,.43f,(age-.088f)/.912f));
-            tallyFlash.rectTransform.sizeDelta=new Vector2(4.563f,.906f)*size;
-            tallyFlash.color=new Color(1,0,0,Mathf.Min(1,1.39f*(age<.062f?age/.062f:(1-age)/.938f)));
+            Lit("P_PVEKillALL",Time.time-flashAt<1.5f);
         }
 
         // The class AText3D: text that stands in the world for one second. It grows with the distance, runs to a random side

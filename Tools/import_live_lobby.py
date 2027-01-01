@@ -14,7 +14,7 @@ WINDOWS = """MechHomeWindow MechFooter MechaShop ChatBrief MechRepairWindow Mech
     MechMatchHallWindow MechPaintWindow MechSelect MechMake MechPVPReward MechPVPRewardItem MechPVPToolbarItem MechSuiteListItem
     MechFightListItem MechSelectItem MechRepairItem GarageMechItem GarageEquipItem GarageItemItem MechCoreItem
     MechGaragePaintsItem StoreItemListItem MechHelpTexDlg MechRepairMyself MechChipItem MechReward MechPlayerListItem
-    RewardMechItem MechGetEquip MechChipWindow MechExpFillDlg ExpBagItem MechPaintsItem""".split()
+    RewardMechItem MechGetEquip MechChipWindow MechExpFillDlg ExpBagItem MechPaintsItem GetMedal""".split()
 EXTRA = """StoreOrangeTop StoreGreenTop StorePurpleTop StoreBlueTop StoreGrayTop StoreGreyTop StoreWhiteTop StoreRedTop
     StoreYellowTop BTN_Mech2 BTN_Highlight Highlight_Mapset Icon_PartsRankC Icon_PartsRankB Icon_PartsRankA Icon_PartsRankS
     BTN_TabDark BTN_Unfold BTN_ShopTab2 BTN_tab BTN_Tab2 BTN_Tab2_Selected Icon_Victory Icon_Defeat GameDraw
@@ -30,9 +30,8 @@ RAID_EXTRA = """GoldCardTop GoldCardBottom RedCardTop RedCardBottom ALight SLigh
     BG_SkillShade Icon_RebirthCoin BTN_Reborn BTN_ClanList2 BG_dimmer""".split()
 RAID_PICTURES = """pvenotice/btn_pveshopbg pvenotice/btn_pveshopfg pvenotice/btn_consumeitem pvenotice/lotterybg
     pvenotice/historybest pvenotice/weekbest icon/item/icon_pve_bondage icon/skills/pve_burst""".split()
-# The banner of the result, the letters of the grades with their light, and the glow of a card that opens.
-RAID_LIGHTS = """RewardBackground T_PVEB001_cx T_PVEA001_cx T_PVES001_cx T_PVESS001_cx glow_00142 FireFlash flash009 flash002
-    T_Arrow004_cx T_G18008_cx""".split()
+# The banner of the result.
+RAID_LIGHTS = ['RewardBackground']
 # Same key in several atlases: the battle and mech windows use the general one.
 ORDER = ['AtlasUI', 'GameAtlas', 'MainUIAtlas', 'MainUIAtlas2', 'BattleAtlas', 'ExtraAtlas']
 
@@ -142,6 +141,8 @@ def main(source):
     # The lobby picture behind the store.
     backdrop = next(o for o in scene.objects if o.type.name == 'Texture2D' and o.peek_name() == 'BG_MainWindow1')
     backdrop.read().image.convert('RGB').save(PROJECT/'Assets/Resources/Combat760/Scene/BG_MainWindow1.png')
+    stage = next(o for o in lib.read('ui/images/newtier/bg_loading').objects if o.type.name == 'Texture2D')
+    stage.read().image.convert('RGB').save(OUT/'bg_loading.png')
     pack(lib, [lib.read('preload/fightpreload'), scene], RAID_WINDOWS, RAID_EXTRA, known | names(OUT/'Lobby.json'), RAID, 'Raid',
          # The menus use another sprite of this name.
          dict(PriceBand=('GameAtlas', 'BG_Gradient')))
@@ -158,14 +159,7 @@ def main(source):
         image.save(RAID/(key.rsplit('/', 1)[1]+'.png'))
     lights = {o.peek_name(): o for o in scene.objects if o.type.name == 'Texture2D' and o.peek_name() in RAID_LIGHTS}
     for key in RAID_LIGHTS:
-        image = lights[key].read().image.convert('RGBA')
-        if key != 'RewardBackground' and 'PVE' not in key:
-            # The shape of some lights is only in their alpha. They are added to the picture, so black means nothing.
-            a = np.asarray(image).astype(float)
-            a[..., :3] *= a[..., 3:]/255
-            a[..., 3] = 255
-            image = Image.fromarray(a.round().astype(np.uint8))
-        image.save(RAID/(key.lower()+'.png'))
+        lights[key].read().image.convert('RGBA').save(RAID/(key.lower()+'.png'))
     print(len(wanted)+len(lights), 'pictures')
 
 

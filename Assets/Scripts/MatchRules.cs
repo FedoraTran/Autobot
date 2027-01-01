@@ -21,6 +21,15 @@ namespace MechFront
         public bool Contested { get; private set; }
         private int push;
         internal bool Taking(Team team)=>push==(int)team;
+        // What earns points: work on a point the team does not hold, and standing one's ground while a rival is on the own point.
+        // Pushing the marker back to the own end earns nothing (youtube NuXK9J-8ROA: two such ways of 16 s without a point).
+        internal bool Claiming(Team team)=>push==(int)team && Pace!=0 && Owner!=team;
+        internal bool Guarding(Team team)=>Contested && Owner==team;
+        // Occ_speed counts percent of the way a second: a single mech moves the marker from the middle to an end in 8.3 s, and a
+        // hunting base falls at three percent a second (read frame by frame, youtube Wv6xxiuSkQA, qIxe4fFIlqQ and kSi41XHikEQ).
+        // Every further mech adds Occ_inc of that.
+        internal static float Speed(MatchSpec match,int working)=>
+            match.Occ_speed*.01f*(1+match.Occ_inc*(Math.Min(match.Occ_max_mech,working)-1));
         // Signed speed of the marker, as the server reports it whenever it changes. Nobody moves a contested point.
         internal float Pace {get;private set;}
         private float idle,overtimeAge;
@@ -51,8 +60,9 @@ namespace MechFront
             if(blueOnPoint+amberOnPoint>0)idle=0;
             else if((idle+=dt)>match.Savetime)
             {
-                // Unfinished work is kept for Savetime, then drains back to the standing owner.
-                float rest=Owner.HasValue?(int)Owner.Value:0,step=dt/match.Occ_speed;
+                // Unfinished work is kept for Savetime, then the marker runs back to the standing owner at the pace of one mech
+                // (youtube q5Duk8KVx1A: the last rival fell at 3:00, the marker moved from 3:05 to 3:20).
+                float rest=Owner.HasValue?(int)Owner.Value:0,step=dt*Speed(match,1);
                 Pace=Math.Sign(rest-Capture);
                 Capture=Capture<rest?Math.Min(rest,Capture+step):Math.Max(rest,Capture-step);
             }
@@ -62,7 +72,7 @@ namespace MechFront
             {
                 push=blueOnPoint>0?1:-1;
                 int side = blueOnPoint > 0 ? 1 : -1;
-                float speed = (1+match.Occ_inc*(Math.Min(match.Occ_max_mech,working)-1))/match.Occ_speed;
+                float speed = Speed(match,working);
                 if(Capture!=side)Pace=side*speed;
                 Capture = Math.Max(-1f, Math.Min(1f, Capture + side * speed * dt));
                 // Recorded points change hands only when the marker reaches the far end.

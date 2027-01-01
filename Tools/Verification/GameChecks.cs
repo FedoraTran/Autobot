@@ -55,6 +55,18 @@ try
  var menu=Get(Get(field,"hud"),"menu");
  if(Wanted("menu"))
  {
+  // The lights of the client's interface: every one is there, has something to draw and draws it.
+  var lamps=new List<string>();var dark=new List<string>();
+  foreach(var prefab in Resources.LoadAll<GameObject>("Combat760/Fx/Interface"))
+  {
+   lamps.Add(prefab.name);
+   var lamp=(Component)T("Flare").GetMethod("Put",flags).Invoke(null,new object[]{((Component)Get(Get(field,"hud"),"canvas")).transform,prefab.name,0f,0f});
+   int most=0;
+   for(int i=0;i<30;i++){Call(lamp,"Advance",.05f);most=Mathf.Max(most,((IEnumerable)Get(lamp,"parts")).Cast<object>().Sum(p=>((Mesh)Get(p,"shape")).vertexCount));}
+   if(most==0)dark.Add(prefab.name);
+   UnityEngine.Object.DestroyImmediate(lamp.gameObject);
+  }
+  Check("The lights of the interface",lamps.Count==26 && dark.Count==0,lamps.Count+" lights"+(dark.Count>0?", nothing to see in "+string.Join(" ",dark):""));
   var pages=Enum.GetValues(T("HangarView").GetNestedType("Page",flags));
   int clicks=0;var bad=new List<string>();
   foreach(var page in pages)
@@ -130,7 +142,7 @@ try
   void Press(string words){var label=((RectTransform)Get(menu,"container")).GetComponentsInChildren<Text>().First(t=>t.text==words);var spot=label.rectTransform.position;
    ((RectTransform)Get(menu,"container")).GetComponentsInChildren<Button>().Where(b=>b.name.StartsWith("BTN_VS")).OrderBy(b=>Vector3.Distance(b.transform.position,spot)).First().onClick.Invoke();}
   Give(902,3);Give(903,0);Give(904,0);Set(profile,"gems",1000);
-  int before=((int[])Get(profile,"xp"))[1];
+  ((int[])Get(profile,"xp"))[1]=0;int before=0;
   Call(menu,"Inspect",1);Call(menu,"OpenPanel",3);
   void Knob(string sprite,int place,int times){var knob=((RectTransform)Get(menu,"container")).GetComponentsInChildren<MonoBehaviour>().Where(b=>b.GetType().Name=="Repeater" && b.name==sprite).OrderBy(b=>b.transform.position.x).ToArray()[place];
    for(int i=0;i<times;i++)((Action)Get(knob,"Step"))();}
@@ -193,6 +205,24 @@ try
     catch(Exception e){bad.Add(Get(arm,"unlockWeapon")+": "+(e.InnerException??e).Message);}
    }
   }
+  // The barrels of a gatling turn by the same step from frame to frame and never leave their axis.
+  var spin=new List<string>();int gatlings=0;
+  foreach(string name in shown.Where(n=>n.Contains("Gatlin")).OrderBy(n=>n))
+  {
+   var arm=Call(view,"Arm",name);var nodes=((Array)Get(arm,"nodes")).Cast<Transform>().ToArray();gatlings++;
+   Call(arm,"Play","Fire");
+   var turn=new float[nodes.Length][];
+   for(int k=0;k<nodes.Length;k++)turn[k]=new float[8];
+   for(int f=0;f<8;f++)
+   {
+    Call(arm,"Sample",f/30f);var old=nodes.Select(n=>n.localRotation).ToArray();
+    Call(arm,"Sample",(f+1)/30f);
+    for(int k=0;k<nodes.Length;k++)turn[k][f]=Quaternion.Angle(old[k],nodes[k].localRotation);
+   }
+   float widest=turn.Max(t=>t.Max());
+   if(widest<20 || widest>95)spin.Add(name+" "+widest.ToString("0"));
+  }
+  Check("The barrels of every gatling turn evenly",gatlings==24 && spin.Count==0,gatlings+" models "+string.Join(" | ",spin.Take(6)));
   Check("Guns and swords have their original models",bad.Count==0 && shown.Count>=80,$"{fits} combinations, {shown.Count} first-person models, {carried.Count} carried models {string.Join(" | ",bad.Take(5))}");
   Call(field,"Hangar");
  }
@@ -231,6 +261,48 @@ try
   Call(field,"Hangar");
  }
  if(Wanted("match"))
+ {
+  // Table Medal: what a pilot is decorated for.
+  Restore();Call(field,"Hangar");Call(field,"Select",Enum.Parse(T("Mode"),"Control"));Set(profile,"map",0);Call(field,"Begin");
+  var pilot=(Mech)Get(field,"Pilot");var rivals=((IEnumerable)Get(field,"units")).Cast<Mech>().Where(u=>Get(u,"Team").ToString()=="Amber").ToArray();
+  int tier=(int)Get(Get(pilot,"Profile"),"Tier")+1;
+  string Earn(Action<object> deeds){var l=Activator.CreateInstance(T("Laurels"),true);deeds(l);Call(l,"Close");return string.Join(" ",(List<int>)Get(l,"Earned"));}
+  string Run_(int kills)=>Earn(l=>{for(int k=1;k<=kills;k++){Set(pilot,"Streak",k);Call(l,"Kill",pilot,rivals[0]);}});
+  string senior=(22+3*tier).ToString(),elite=(23+3*tier).ToString(),ace=(24+3*tier).ToString();
+  Check("Medals for a run without a loss",Run_(4)=="" && Run_(5)==senior && Run_(9)==senior && Run_(10)==elite && Run_(15)==ace && Run_(22)==ace,$"{Run_(4)}|{Run_(5)}|{Run_(9)}|{Run_(10)}|{Run_(15)}|{Run_(22)}");
+  Set(pilot,"Streak",1);
+  string back=Earn(l=>{Call(l,"Lost",rivals[1]);Call(l,"Kill",pilot,rivals[0]);Call(l,"Kill",pilot,rivals[1]);Call(l,"Kill",pilot,rivals[1]);});
+  Check("Eye for An Eye once for the mech that was avenged",back=="36",back);
+  string point=string.Join("|",new[]{(true,0f),(true,.7f),(true,1f),(true,98.9f),(true,99.4f),(false,0f)}.Select(p=>Earn(l=>Call(l,"Point",p.Item1,p.Item2))));
+  string twice=Earn(l=>{Call(l,"Point",true,0f);Call(l,"Point",true,0f);Call(l,"NextRound");Call(l,"Point",true,0f);});
+  Check("Invulnerable and Close Call for a won round over the point",point=="41|41|||40|" && twice=="41 41",point+"   two rounds "+twice);
+  Check("Every medal has its picture",Enumerable.Range(25,17).All(id=>(Texture2D)T("Kit").GetMethod("Picture",flags).Invoke(null,new object[]{"medal_"+id})!=null));
+  Set(pilot,"Streak",0);Call(field,"Hangar");
+  // MechaManager.GetVernier and AItemPicker: the marks of the crystals and the button.
+  Call(field,"Select",Enum.Parse(T("Mode"),"Crystal"));Set(profile,"map",0);Call(field,"Begin");Call(field,"SetPicker",false);Set(field,"ReadyTime",.05f);Run(.3f);
+  pilot=(Mech)Get(field,"Pilot");((IList)Get(field,"bots")).Clear();
+  var bases=Get(field,"Bases");var ours=Get(bases,"Blue");var theirs=Get(bases,"Amber");var battle=Get(Get(field,"hud"),"battle");
+  void Stand(Vector3 at){var c=pilot.GetComponent<CharacterController>();c.enabled=false;pilot.transform.position=at;c.enabled=true;Physics.SyncTransforms();Set(pilot,"protection",9f);}
+  Vector2 Mark(string name)=>((Graphic)((IDictionary)Get(battle,"elements"))["CrystalDistance/"+name]).rectTransform.anchoredPosition;
+  Component Button()=>(Component)Get(battle,"crystal");
+  void Draw()=>Call(battle,"Refresh",0f,false,0f);
+  Draw();
+  bool centred=Mathf.Abs(Mark("BlueIcon").x+137)<.01f && Mathf.Abs(Mark("RedIcon").x-137)<.01f,hidden=!((Graphic)Button()).enabled;
+  Check("The crystals rest in the middle of their hexagons",centred,$"{Mark("BlueIcon").x:0.00} and {Mark("RedIcon").x:0.00}, hexagons at -137 and 137");
+  Vector3 blueHome=(Vector3)Get(ours,"Home"),redHome=(Vector3)Get(theirs,"Home");
+  Stand(redHome+Vector3.up*.3f);Draw();
+  bool near=((Graphic)Button()).enabled;
+  Stand(Vector3.Lerp(blueHome,redHome,.4f)+Vector3.up*.3f);Draw();
+  bool gone=!((Graphic)Button()).enabled;
+  Set(theirs,"Carrier",pilot);Draw();
+  bool held=((Graphic)Button()).enabled;
+  float share=.6f*.6f/(.6f*.6f+.4f*.4f);
+  Check("The crystal button shows only beside the rival crystal and while it is carried",hidden && near && gone && held,$"far {!hidden}, beside {near}, on the way {!gone}, carried {held}");
+  Check("A carried crystal moves along the line by the squares of the distances",Mathf.Abs(Mark("RedIcon").x-Mathf.Lerp(137,-137,share))<1.5f,$"{Mark("RedIcon").x:0.0}, expected {Mathf.Lerp(137,-137,share):0.0}");
+  Set(theirs,"Carrier",null);
+  Call(field,"Hangar");
+ }
+ if(Wanted("match"))
  foreach(string mode in new[]{"Control","Elimination","Crystal","TeamBattle"})
  {
   Restore();Call(field,"Hangar");
@@ -242,7 +314,7 @@ try
    Call(field,"NextStage");
    int map=(int)Get(profile,"map");
    if(seen.Contains(map))break;
-   seen.Add(map);int had=((int[])Get(profile,"medals")).Sum();
+   seen.Add(map);var had=(int[])((int[])Get(profile,"medals")).Clone();
    Call(field,"Begin");
    string place=mode+" on "+Get(field,"StageName");
    var units=((IEnumerable)Get(field,"units")).Cast<Mech>().ToArray();
@@ -265,9 +337,16 @@ try
    // Then let the clock run out, with the round and match banners, to the result page.
    int guard=0;
    while(State()=="Match" && guard++<40){Set(field,"Clock",.4f);if((bool)Get(field,"Picking"))Call(field,"SetPicker",false);if((float)Get(field,"ReadyTime")>0)Set(field,"ReadyTime",.05f);Run(9);}
-   var team=units.Where(u=>Get(u,"Team").ToString()=="Blue").OrderBy(u=>u,Comparer<Mech>.Create((x,y)=>(int)typeof(Mech).GetMethod("ByMerit",flags).Invoke(null,new object[]{x,y}))).ToList();
-   int rank=team.FindIndex(u=>(bool)Get(u,"Pilot"));int decorated=((int[])Get(profile,"medals")).Sum()-had;
-   if(turn==0)Check("A medal for the best three of the team, "+mode,decorated==(rank<3?1:0),$"place {rank+1}, medals {decorated}");
+   var hudNow=Get(field,"hud");
+   if(turn==0)
+   {
+    // Medals first, one page each, then the table, all of it over the hall.
+    var won=((IEnumerable)Get(Get(hudNow,"spoils"),"medals")).Cast<int>().ToArray();var now=(int[])Get(profile,"medals");
+    string first=Get(hudNow,"panel").ToString(),page=Get(Get(hudNow,"menu"),"page").ToString();int pages=0;
+    while(Get(hudNow,"panel").ToString()=="Medal" && pages<20){Call(hudNow,"NextMedal");pages++;}
+    Check("The result opens over the hall, "+mode,page=="Hall" && first==(won.Length>0?"Medal":"Result") && pages==won.Length && Get(hudNow,"panel").ToString()=="Result" && now.Sum()-had.Sum()==won.Length,
+     $"page {page}, first {first}, medals {string.Join(" ",won)}, counted {now.Sum()-had.Sum()}");
+   }
    Check(place,units.Length==10 && ready && open && inside && far>12 && State()=="Results",
     $"ready {ready}, gates open {open}, inside {inside}, widest way {far:0}, kills {kills}, end {State()} after {guard} rounds");
    Call(field,"Hangar");

@@ -26,6 +26,7 @@ namespace MechFront
             s.Put("BTN_close",176,221,72,68,Dismiss);
             s.Write("Lvl Up",0,235,300,36,Mist);
             s.Art(Data.Grade.icon,0,112,64,64);
+            Flare.Put(s.Parent,"EFF_WuQiGuang",0,112);
             s.Write("Congrats on promoted to",-150,67.5f,330,24,new Color(.78f,.86f,.94f),TextAnchor.MiddleLeft);
             Kit.Rim(s.Write(Data.Grade.name,-153,33.5f,160,24,new Color(.94f,.82f,.47f),TextAnchor.MiddleLeft),true,new Color(.16f,.16f,.16f));
             s.Put("Bar_line3",0,4,370,4);

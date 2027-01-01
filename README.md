@@ -1,6 +1,33 @@
-# Mech Front 0.14.0
+# Mech Front 0.15.0
 
 An offline Windows reconstruction of the mech mode of Crisis Action 4.9.18: five modes against bots, the Dragon Strike mission and the mech hangar. The game code is new C#. Rules, models, textures, effects and sounds come from the original client. It needs no emulator, account or server.
+
+## Changes in 0.15.0
+
+### Fixed
+
+- The barrels of the three-barrel Gatling turned over in some pictures of the firing clip. All 575 weapon clips were compared with the original pack again, and the sixteen wrong bones are right.
+- The two crystal marks rest exactly in their hexagons. The button for the crystal shows only while you stand at the enemy crystal or carry it.
+
+### Rules read from 34 more recorded matches
+
+- A mech captures twelve percent a second: 8.3 seconds for a free point, 16.7 for one the enemy holds. Earlier versions were slower.
+- A base in Mech Hunt falls from the first second, by three percent a second for one mech and 5.4 for three. Left alone for five seconds it is whole again.
+- Points on the score sheet: 5 for an assist, 30 to the whole team for a round won, 10 to the team and 20 more to the carrier for a crystal, 15 for one that is brought home, 50 for winning with three crystals, and one for every second of capturing.
+- Gold and experience meet 31 recorded victories and one loss within one point.
+
+### Medals and result
+
+- Seventeen original medals with their own conditions, each on its own page after the match: kills with a light, medium or heavy mech, revenge, a kill with broken legs, a round without a single enemy percent and more.
+- After a match the game returns to the hall first and opens the medals, the result and new items there, like the original.
+- A won part opens the original window "Receive Items" with its flash.
+
+### Interface
+
+- 26 original particle effects run in the interface: the marker and the bars of the capture, the bases of the hunt, the crystals, the START button, the shop, the revival and the reward cards. They light up only when the client lights them.
+- Buttons, dots, colours and the plate of your own side follow the layout file of the client.
+
+[Mechanics-0.15.0.md](Logs/Mechanics-0.15.0.md) lists the evidence, the videos and every remaining guess, in Vietnamese.
 
 ## Changes in 0.14.0
 
@@ -53,8 +80,6 @@ This version follows the program code of the installed client itself. Earlier ve
 - **Random Match** draws mode and map with the weights of the original server. You can still pick both yourself.
 - The banner for a delivered crystal and the two rings around a charged skill are the original pictures.
 
-[Mechanics-0.14.0.md](Logs/Mechanics-0.14.0.md) lists the evidence, the videos and every remaining guess, in Vietnamese.
-
 ## Changes in 0.13.0
 
 - All 80 first-person guns and swords, 44 carried weapons, 13 paints, 8 badges and the cockpits are the original meshes and pictures.
@@ -66,10 +91,11 @@ This version follows the program code of the installed client itself. Earlier ve
 
 - Not in the installed client, so rebuilt from recordings or from original parts: the shield plate, the auto turret, supply boxes, armour hits, the mech explosion, the fire pillar and four kinds of muzzle flash.
 - Four generation II weapon pictures are drawn from the original models. Four badge pictures show the badge itself.
-- The server decided a few things that no file shows: assists, points for crystals and for holding, the gold and experience formula and the equipment of bots.
+- The server decided a few things that no file shows: what counts as an assist, and the equipment of bots.
 - PC additions: keyboard and mouse, free resources, paint materials for EP, the free choice of mode and map, your own mech in Dragon Strike.
 - Dragon Strike begins with the landing of the mechs. The part on foot before it belongs to the infantry game.
-- Medals go to the best three of a team, which is a guess. The buttons **report** and **Vote** only answer that you have no permission, because both need the server.
+- The pictures of the medals are no longer on any server. Four are drawn after recordings, the other thirteen are guesses in the same style.
+- The buttons **report** and **Vote** only answer that you have no permission, because both need the server.
 - There is no online play, chat, friends list or real purchase. Generation III mechs are listed but not playable, as in the client.
 
 ## Play
@@ -118,7 +144,7 @@ The scripts in `Tools/Verification` run in a playing editor through the Unity CL
 | Script | What it covers |
 | --- | --- |
 | GameChecks | Every window and button, the account, every gun, sword, mech, paint and skill, a match in every mode on every map, a loss, the whole mission |
-| MechanicsChecks | 110 values of the combat and mode rules |
+| MechanicsChecks | 126 values of the combat and mode rules, with 32 recorded result pages |
 | MotionChecks | Walking, jet, floating, camouflage, heat, spread and recoil against the formulas of the client |
 | SoundChecks | What is heard in a round, a team battle, a fight, a loss and with a crystal |
 | CrystalChecks | Energy Taken |
@@ -142,7 +168,7 @@ python Tools/import_labels.py $installed
 python Tools/import_mech_art.py $installed
 ```
 
-`import_mech_pack.py` reads the mech pack `Armor/0.1.1.1` of 70 MB. `rebake_light.py` exports the scenes for **Mech Front → Bake stage light** and merges the result. `EffectImport.cs` turns the original particle prefabs into assets. `make_icon.py PICTURE` draws the icon of the game. The JSON files in `Logs` name the source of every import.
+`import_mech_pack.py` reads the mech pack `Armor/0.1.1.1` of 70 MB. `rebake_light.py` exports the scenes for **Mech Front → Bake stage light** and merges the result. `EffectImport.cs` turns the original particle prefabs into assets. `make_medals.py` draws the medals, `make_icon.py PICTURE` the icon of the game. The JSON files in `Logs` name the source of every import.
 
 ## Earlier releases
 

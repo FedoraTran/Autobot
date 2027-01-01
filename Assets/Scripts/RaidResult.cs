@@ -10,20 +10,20 @@ namespace MechFront
 
         private void Cards(Sheet s)
         {
-            prizes=new PrizeCards(game,s,game.Raid,spoils,()=>{prizes=null;Draw(Panel.Mission);});
+            prizes=new PrizeCards(game,s,mission,spoils,()=>{prizes=null;Draw(Panel.Mission);});
             FitSheet();
         }
         private void Mission(Sheet s)
         {
-            var raid=game.Raid;
+            var raid=mission;
             Color pale=new(.71f,.81f,.9f),soft=new(.72f,.82f,.87f),bright=new(.78f,.86f,.94f),lime=new(.7f,.83f,.4f);
             s.Put("BG_ChallengeCard",0,-3,1188,666).raycastTarget=true;
             s.Put("BG_RewardTitle",0,249,371,74);
             s.Put(verdict==Verdict.Victory?"Icon_Victory":"Icon_Defeat",0,275,187.2f,93.6f);
             s.Put("BTN_close",551.5f,290.5f,71,67,Leave);
             s.Art("rewardbackground",-163.5f,186,801,150);
-            s.Art(game.Pilot.Portrait,-512,206,86,86);
-            s.Write(game.Pilot.Nick,-454,223,250,28,bright,TextAnchor.MiddleLeft);
+            s.Art(Account.Data.portrait,-512,206,86,86);
+            s.Write(HangarProfile.Nick,-454,223,250,28,bright,TextAnchor.MiddleLeft);
             s.Put("Icon_gold",-530.7f,135.9f,45,35);
             s.Write(spoils.gold.ToString(),-507.7f,135.9f,99,20,pale,TextAnchor.MiddleLeft);
             s.Put("Icon_exp",-370.7f,137.9f,50,43);
@@ -43,8 +43,8 @@ namespace MechFront
             foreach(var (text,x) in titles)s.Write(text,x,83,240,22,pale);
             var row=s.At(0,18.9f);
             row.Put("grounding",0,0,1125,93);
-            row.Art(game.Pilot.Portrait,-517,-1,84,84);
-            row.Write(game.Pilot.Nick,-459,14,250,20,bright,TextAnchor.MiddleLeft);
+            row.Art(Account.Data.portrait,-517,-1,84,84);
+            row.Write(HangarProfile.Nick,-459,14,250,20,bright,TextAnchor.MiddleLeft);
             row.Write("LV."+game.Profile.rank,-458,-23.5f,120,21,lime,TextAnchor.MiddleLeft);
             row.Put(RaidPay.Names[spoils.grade],-172,-4,93,63);
             row.Write(raid.Total.ToString(),-15.9f,0,240,21,bright);

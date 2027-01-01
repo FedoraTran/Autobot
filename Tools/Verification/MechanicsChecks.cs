@@ -5,7 +5,7 @@ using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
 using MechFront;
-// Compares the combat rules with the client screens and match recordings listed in Logs/Mechanics-0.13.0.md.
+// Compares the combat rules with the client screens and match recordings listed in Logs/Mechanics-0.15.0.md.
 var field=UnityEngine.Object.FindAnyObjectByType<FieldGame>();
 AudioListener.volume=0f;
 var asm=field.GetType().Assembly;
@@ -34,6 +34,8 @@ object Call(object owner,string key,params object[] args)
 }
 var log=new List<string>();
 int failed=0;
+// The figures belong to mechs of the first level.
+Set(Get(field,"Profile"),"xp",new int[8]);
 void Check(string name,bool ok,string detail){log.Add((ok?"PASS  ":"FAIL  ")+name+"   "+detail);if(!ok)failed++;}
 void Near(string name,double actual,double expected,double tolerance)=>
  Check(name,Math.Abs(actual-expected)<=tolerance,$"{actual:0.###}   expected {expected:0.###} ± {tolerance:0.###}");
@@ -220,14 +222,14 @@ var control=Activator.CreateInstance(T("ControlRules"),flags,null,new[]{rule},nu
 Set(control,"Locked",0f);
 var advance=T("ControlRules").GetMethods(flags).First(m=>m.Name=="Advance" && m.GetParameters().Length==6);
 void Step(float t,int blue,int amber,int blueWork,int amberWork,bool end=false)=>advance.Invoke(control,new object[]{t,blue,amber,blueWork,amberWork,end});
-Step(6,1,0,1,0);
-Near("One mech captures half the point in 6 s",F(Get(control,"Capture")),.5,.001);
+Step(50/12f,1,0,1,0);
+Near("One mech moves the marker by twelve percent a second",F(Get(control,"Capture")),.5,.001);
 Step(6,1,0,0,0);
 Near("A mech under fire does no capture work",F(Get(control,"Capture")),.5,.001);
 for(int i=0;i<49;i++)Step(.1f,0,0,0,0);
 Near("Work is kept for five seconds",F(Get(control,"Capture")),.5,.001);
-for(int i=0;i<30;i++)Step(.1f,0,0,0,0);
-Check("Work drains afterwards",F(Get(control,"Capture"))<.35f,F(Get(control,"Capture")).ToString("0.###"));
+for(int i=0;i<21;i++)Step(.1f,0,0,0,0);
+Near("Then the marker runs back by twelve percent a second",F(Get(control,"Capture")),.5-.24,.013);
 Step(30,1,0,1,0);
 Step(.1f,1,1,1,1,true);
 Check("Contested time-out starts overtime",(bool)Get(control,"Overtime"),"fuse "+F(Get(control,"Fuse")).ToString("0.0"));
@@ -236,15 +238,17 @@ while((bool)Get(control,"Overtime") && frames<200){Step(.1f,1,0,1,0,true);frames
 Near("Overtime fuse",frames*.1,8,.25);
 
 // A recorded round on Griffin Mansion: the meter ran evenly from 3 to 99 percent through every fight on the
-// point, three mechs took 17.1 s to turn it, and the holder lost it only at the far end of the bar.
+// point, a mech took about 17 s to turn it, and the holder lost it only at the far end of the bar.
 Begin("Control",2,4);
 rule=Get(field,"Rule");
 Near("Griffin meter, seconds to 100 percent",F(Get(rule,"Total_time")),180,0);
 control=Activator.CreateInstance(T("ControlRules"),flags,null,new[]{rule},null);
 Set(control,"Locked",0f);
 string Holder()=>Get(control,"Owner")?.ToString()??"none";
-Step(12.01f,1,0,1,0);
-Check("Blue takes the free point in 12 s",Holder()=="Blue","owner "+Holder());
+Step(8.3f,1,0,1,0);
+Check("A free point is not taken before 8.3 s",Holder()=="none","owner "+Holder());
+Step(.05f,1,0,1,0);
+Check("A single mech takes a free point in 8.33 s",Holder()=="Blue","owner "+Holder());
 double before=F(Get(control,"BlueScore"));
 for(int i=0;i<100;i++)Step(.1f,1,1,1,1);
 Near("Meter gain in ten contested seconds",F(Get(control,"BlueScore"))-before,10/1.8,.02);
@@ -252,11 +256,15 @@ int turned=0;
 before=F(Get(control,"BlueScore"));
 while(Holder()=="Blue" && turned<4000)
 {
- Step(.01f,0,3,0,3);turned++;
+ Step(.01f,0,1,0,1);turned++;
  if(turned==1000)Check("The holder keeps the point past the middle of the bar",Holder()=="Blue" && F(Get(control,"Capture"))<0,$"marker {F(Get(control,"Capture")):0.00}");
 }
-Near("Three mechs turn the point",turned*.01,17.14,.03);
-Near("The holder gains until the last moment",F(Get(control,"BlueScore"))-before,17.14/1.8,.05);
+Near("A single mech turns the point",turned*.01,16.67,.03);
+Near("The holder gains until the last moment",F(Get(control,"BlueScore"))-before,16.67/1.8,.05);
+turned=0;
+while(Holder()=="Amber" && turned<4000){Step(.01f,3,0,3,0);turned++;}
+Near("Three mechs turn it",turned*.01,200/(12*1.4),.03);
+Step(20,0,1,0,1);
 Set(control,"AmberScore",98.9f);
 for(int i=0;i<30;i++)Step(.1f,1,1,1,1);
 Check("An attacker on the point holds the meter at 99",F(Get(control,"AmberScore"))==99 && (bool)Get(control,"Overtime"),$"{F(Get(control,"AmberScore")):0.0}");
@@ -272,6 +280,92 @@ object verdict=null;
 while((bool)Get(control,"Overtime") && turned<200){verdict=advance.Invoke(control,new object[]{.1f,0,0,0,0,false});turned++;}
 Near("The second fuse burns down",turned*.1,5,.15);
 Check("A burnt fuse gives the round to the holder",verdict?.ToString()=="Victory" && F(Get(control,"BlueScore"))==100,$"{verdict}");
+
+// A hunting base as recorded in youtube kSi41XHikEQ (1:24 to 1:42): three percent a second from the first moment, a pause of two
+// seconds after a hit, and whole again at one blow five seconds after the last rival has left.
+Begin("Elimination",1,2);
+rule=Get(field,"Rule");
+var pads=Get(field,"Bases");
+var amberPad=Get(pads,"Amber");
+var crew=((System.Collections.IList)Get(field,"units")).Cast<object>().ToList();
+var raider=crew.First(m=>Get(m,"Team").ToString()=="Blue" && !(bool)Get(m,"Pilot"));
+Vector3 far=(Vector3)Get(Get(pads,"Blue"),"Home")+Vector3.up*400;
+foreach(var m in crew)((Component)m).transform.position=far;
+Vector3 pad=(Vector3)Get(amberPad,"Home");
+void Hold(object mech,Vector3 at){((Component)mech).transform.position=at;Set(mech,"damageAge",9f);}
+object Work(float seconds){object v=null;for(float t=0;t<seconds-.001f;t+=.05f)v=Call(pads,"Advance",Get(field,"units"),.05f,false,field);return v;}
+Hold(raider,pad);
+Work(10);
+Near("A single mech takes three percent of a base every second",F(Get(amberPad,"Taken")),.3,.002);
+Set(raider,"damageAge",0f);
+Work(1.9f);
+Near("A hit stops the work",F(Get(amberPad,"Taken")),.3,.002);
+Hold(raider,far);
+Work(4.9f);
+Near("An abandoned base keeps its state for five seconds",F(Get(amberPad,"Taken")),.3,.002);
+Work(.3f);
+Near("Then it is whole again at one blow",F(Get(amberPad,"Taken")),0,0);
+Hold(raider,pad);
+Work(33.2f);
+Check("The base stands for 33.2 s",F(Get(amberPad,"Taken"))<1,F(Get(amberPad,"Taken")).ToString("0.000"));
+verdict=Work(.3f);
+Check("It falls after 33.3 s and the round is won",verdict?.ToString()=="Victory",verdict+"");
+Call(pads,"ResetRound");
+var pack=crew.Where(m=>Get(m,"Team").ToString()=="Blue").Take(4).ToList();
+foreach(var m in pack)Hold(m,pad);
+Work(5);
+Near("Three or more mechs take 5.4 percent",F(Get(amberPad,"Taken")),.27,.002);
+var guard=crew.First(m=>Get(m,"Team").ToString()=="Amber");
+Hold(guard,pad);
+Work(3);
+Near("A defender on the base stops them",F(Get(amberPad,"Taken")),.27,.002);
+Call(pads,"ResetRound");
+
+// The points besides the kills, from the sheets of the recorded matches: nine for a free point, seventeen for one the rivals held.
+var worker=raider;
+Set(worker,"Objective",0f);
+for(float t=0;t<8.33f;t+=.01f)Call(worker,"Toil",.01f);
+Near("Points for a free point",F(Get(worker,"Objective")),9,0);
+Call(worker,"Toil",0f);
+Set(worker,"Objective",0f);
+for(float t=0;t<16.66f;t+=.01f)Call(worker,"Toil",.01f);
+Near("Points for a point the rivals held",F(Get(worker,"Objective")),17,0);
+Set(worker,"Objective",0f);
+Call(field,"Award",Enum.Parse(T("Verdict"),"Victory"),(int)Get(T("FieldGame"),"RoundPoints"));
+Check("A won round is worth thirty points to every winner and nothing to the losers",F(Get(worker,"Objective"))==30 && F(Get(guard,"Objective"))==0,
+ F(Get(worker,"Objective"))+" and "+F(Get(guard,"Objective")));
+
+// Twenty-seven result pages of one pilot (youtube playlist of AlphaSky, episodes 7 to 34) and four of team matches (youtube
+// Zp4gmePZYag, WjhQOoGO9bA, td0i24S5TK0, A23S2VoOLRY, the last one joined 87 of 508 s late): rule, seconds, the decided share of the match, kills, assists, gold and experience. Matches the rival
+// left early count only with the rounds won until then.
+var sheets=new (int rule,float time,float share,int kills,int helped,int gold,int xp)[]{
+ (25001,377,1,7,0,163,218),(27005,600,13/30f,13,0,98,177),(27001,370,8/30f,8,0,62,114),(25005,231,1,5,0,123,164),(25005,178,0,4,0,13,39),
+ (25005,250,1,5,0,132,173),(25003,113,1,3,0,62,86),(25003,199,1,3,0,102,129),(25008,110,0,4,0,13,40),(27005,600,17/30f,17,0,126,223),
+ (25001,216,.5f,4,0,63,93),(25005,204,0,7,0,22,67),(25003,87,1,3,0,50,73),(25003,192,2/3f,2,0,-1,84),(25008,212,1,3,0,-1,135),
+ (25003,117,1,3,0,64,88),(25001,72,0,1,0,3,10),(25003,98,1,3,0,55,78),(25008,306,1,6,0,162,211),(25003,151,1,3,0,80,105),
+ (25005,232,1,7,0,131,183),(25003,104,1,3,0,58,81),(25003,121,1,3,0,66,90),(25005,280,0,8,0,26,76),(25005,250,1,4,0,129,164),
+ (25001,282,.5f,5,0,82,119),(27001,365,7/30f,7,0,54,101),(25008,480,1,17,4,189,291),(25008,480,1,15,8,185,279),
+ (25001,480,1,15,4,185,278),(25001,508,.83f,8,2,143,202)};
+int worst=0;string where="";
+foreach(var s in sheets)
+{
+ var paid=((int gold,int xp))Call(T("HangarProfile"),"Purse",Call(T("Arsenal"),"Purse",s.rule),true,s.time,s.share,s.kills,s.helped);
+ int off=Math.Max(s.gold<0?0:Math.Abs(paid.gold-s.gold),Math.Abs(paid.xp-s.xp));
+ if(off>worst){worst=off;where=$"{s.kills} kills in {s.time} s: {paid} for {s.gold}, {s.xp}";}
+}
+Check("Gold and experience of "+sheets.Length+" recorded matches within a point",worst<=1,"worst "+worst+", "+where);
+var lost=((int gold,int xp))Call(T("HangarProfile"),"Purse",Call(T("Arsenal"),"Purse",25005),false,422f,.7f,10,1);
+Check("Gold and experience of the recorded loss",lost==(77,125),lost+"");
+
+// Sheets of the two team matches of the crystals: kills, combo points, assists, delivered and returned crystals.
+int Sheet(int kills,int combo,int helped,int own,int team,int back,bool won)
+{
+ Set(worker,"Kills",kills);Set(worker,"combo",combo);Set(worker,"Assists",helped);
+ Set(worker,"Objective",(float)(20*own+10*team+15*back+(won?35:0)));
+ return (int)Get(worker,"Score");
+}
+int[] sums={Sheet(3,1,1,0,0,0,false),Sheet(8,2,8,0,0,0,false),Sheet(5,1,5,0,0,1,false),Sheet(1,0,3,0,1,0,true),Sheet(7,1,5,0,1,0,true),Sheet(1,0,3,0,2,0,true)};
+Check("Scores of six pilots of the team matches",sums.SequenceEqual(new[]{36,122,91,70,141,80}),string.Join(" ",sums));
 Call(field,"Hangar");
 log.Add($"{log.Count(x=>x.StartsWith("PASS"))} passed, {failed} failed");
 File.WriteAllLines(Path.GetFullPath("../MechanicsChecks.txt"),log);

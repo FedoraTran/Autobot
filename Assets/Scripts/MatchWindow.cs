@@ -59,7 +59,7 @@ namespace MechFront
     {
         private static readonly Color Pale=new(.78f,.9f,1),Mist=new(.72f,.82f,.87f),Lime=new(.7f,.83f,.4f),Blue=new(.45f,.64f,.8f),
             Cocoa=new(.26f,.16f,.09f),Navy=new(.16f,.17f,.22f),Bronze=new(.44f,.25f,.14f),Ash=new(.67f,.67f,.67f),Heading=new(.784f,.863f,.941f);
-        private enum Panel { None, Record, Setting, Result, Mechs, Peek, Store, Cards, Mission }
+        private enum Panel { None, Record, Setting, Result, Mechs, Peek, Store, Cards, Mission, Medal }
         private Panel panel;
         private RectTransform sheetRoot;
         private bool quitting;
@@ -112,18 +112,6 @@ namespace MechFront
             if(open==(panel==Panel.Peek))return;
             if(open)Draw(Panel.Peek);else CloseSheet();
         }
-        internal void ShowResult(Verdict result,FieldGame field,Spoils earned)
-        {
-            verdict=result;
-            spoils=earned;
-            gifts.Clear();
-            giftMech=-1;
-            prizes=null;
-            if(earned.fighter.count>0)gifts.Enqueue(earned.fighter);
-            if(earned.winner.count>0)gifts.Enqueue(earned.winner);
-            hud.gameObject.SetActive(false);
-            Draw(field.Raid!=null?Panel.Cards:Panel.Result);
-        }
         internal void WindowInput()
         {
             FitSheet();
@@ -136,6 +124,7 @@ namespace MechFront
             }
             if(!Input.GetKeyDown(KeyCode.Escape) && !Input.GetKeyDown(KeyCode.Return))return;
             if(panel==Panel.Cards)prizes?.Key();
+            else if(panel==Panel.Medal)NextMedal();
             else if(gifts.Count>0)NextGift();
             else Leave();
         }
@@ -153,8 +142,10 @@ namespace MechFront
                 case Panel.Record or Panel.Setting or Panel.Peek:Match(OpenSheet(next,next==Panel.Peek?.15f:.45f),next);break;
                 case Panel.Store:Store(OpenSheet(next,Dimmer));break;
                 case Panel.Cards:Cards(OpenSheet(next,1));break;
-                case Panel.Mission:Mission(OpenSheet(next,.93f));break;
-                default:Reward(OpenSheet(next,.93f),next);break;
+                case Panel.Medal:MedalPage(OpenSheet(next,1));break;
+                // FormDimmer.
+                case Panel.Mission:Mission(OpenSheet(next,Dimmer));break;
+                default:Reward(OpenSheet(next,Dimmer),next);break;
             }
         }
         private static string ModeTitle(Mode mode)=>mode switch
@@ -311,10 +302,10 @@ namespace MechFront
             if(verdict==Verdict.Draw)s.Write("Draw",0,262,240,60,new Color(1,.85f,.4f),TextAnchor.MiddleCenter,true);
             else s.Put(verdict==Verdict.Victory?"Icon_Victory":"Icon_Defeat",0,272,187,94);
             s.Art("bg_mechhall",-164,184,801,150);
-            s.Art(game.Pilot.Portrait,-511,206,86,86);
+            s.Art(Account.Data.portrait,-511,206,86,86);
             s.Art(game.Profile.Grade.icon,-428,206,86,86);
             s.Put("BG_Gradient4",-252,225,265,40);
-            s.Write(game.Pilot.Nick,-373,226,250,28,Mist,TextAnchor.MiddleLeft);
+            s.Write(HangarProfile.Nick,-373,226,250,28,Mist,TextAnchor.MiddleLeft);
             s.Write("Reward:",-346,184,90,22,Pale);
             s.Put("Icon_gold",-286,184,42,33);
             s.Write(spoils.gold+"+0",-260,184,110,22,new Color(.71f,.81f,.9f),TextAnchor.MiddleLeft);
@@ -348,32 +339,34 @@ namespace MechFront
         {
             (string,float)[] titles={("Player Info",-377),("Battle Mech",-79),("score",124),("Kill",239),("Death",316),("Assist",386)};
             foreach(var (text,x) in titles)s.Write(text,x,88,160,20,Pale);
-            var rows=Ranking(false);
-            Mech ace=null;
-            foreach(var mech in rows)if(ace==null || mech.Kills>ace.Kills)ace=mech;
-            var winner=verdict==Verdict.Defeat?Team.Amber:Team.Blue;
-            var mvp=rows.Find(m=>m.Team==winner);
-            var list=s.Scroll(0,-126,1140,384,rows.Count*67+6,Vector2.zero);
-            for(int i=0;i<rows.Count;i++)
+            Line ace=null;
+            foreach(var line in lines)if(ace==null || line.kills>ace.kills)ace=line;
+            var mvp=lines.Find(m=>m.ours==(verdict!=Verdict.Defeat));
+            var list=s.Scroll(0,-126,1140,384,lines.Count*67+6,Vector2.zero);
+            for(int i=0;i<lines.Count;i++)
             {
-                var mech=rows[i];
-                bool ours=mech.Team==Team.Blue;
+                var mech=lines[i];
+                bool ours=mech.ours;
                 var row=list.At(0,30-67*i);
                 row.Put(ours?"BG_ScoreList_Blue":"BG_ScoreList_Red",0,0,1128,64);
-                if(mech.Pilot)row.Put(ours?"Bar_MechaSelf_Blue":"Bar_MechaSelf_Red",-558,0,18,68);
-                row.Art(mech.Portrait,-525,1,60,60);
-                row.Art(Account.Rank(mech.Rank).icon,-466,1,60,60);
+                if(mech.pilot)row.Put(ours?"Bar_MechaSelf_Blue":"Bar_MechaSelf_Red",-558,0,18,68);
+                row.Art(mech.portrait,-525,1,60,60);
+                row.Art(mech.rank,-466,1,60,60);
                 var shade=new Color(0,0,0,.502f);
                 void Cell(object value,float x,float w,float y=0)=>row.Write(value.ToString(),x,y,w,20,null,TextAnchor.MiddleLeft,false,null,shade);
-                Cell(mech.Nick,-422,210,mech==mvp || mech==ace?-8:0);
+                Cell(mech.nick,-422,210,mech==mvp || mech==ace?-8:0);
                 if(mech==mvp)row.Put("Icon_Mvp",-396,18,51,19);
                 if(mech==ace)row.Put("Icon_ACE",mech==mvp?-343:-396,18,51,19);
-                Cell(mech.Profile.Spec.name,-128,170);
-                row.Put(Kit.ClassIcon(mech.Profile.Spec.tier),56,0,25,28,null,Ash);
-                Cell(mech.Score,105,90);
-                Cell(mech.Kills,221,70);
-                Cell(mech.Deaths,298,70);
-                Cell(mech.Assists,370,70);
+                Cell(mech.mech,-128,170);
+                row.Put(Kit.ClassIcon(mech.tier),56,0,25,28,null,Ash);
+                Cell(mech.score,105,90);
+                Cell(mech.kills,221,70);
+                Cell(mech.deaths,298,70);
+                Cell(mech.assists,370,70);
+                // The client does nothing on the own row, and nobody else is there to answer.
+                Action refuse=mech.pilot?()=>{}:()=>game.Post("You don't have permission.");
+                row.Put("BTN_AddFriends",462,2,52,52,refuse);
+                row.Put("BTN_Report",530,2,52,52,refuse);
             }
         }
         // MechRewardForm.RefreshMechs: every mech of the lineup with the experience of this match and its durability.
@@ -417,32 +410,46 @@ namespace MechFront
             giftNote="";
             Draw(panel);
         }
+        // GetItemDialog, for everything that no mech wears.
+        private void Received(Sheet s,Listing item,int count)
+        {
+            s.Put("BG_SmallwName",0,0,481,440).raycastTarget=true;
+            s.Write("Receive Items",0,193.8f,330,28,Mist,TextAnchor.MiddleCenter,true);
+            s.Put("BTN_close",196,181,72,68,NextGift);
+            s.Art(HangarView.Icon(item),0,70.4f,260,110);
+            Flare.Put(s.Box("Light",0,70.4f,0,0),"EFF_WuQiGuang");
+            if(count>1)s.Write("x"+count,205,138.9f,120,24,null,TextAnchor.MiddleRight);
+            // UILabel puts its lines one letter height apart, closer than Text does.
+            s.Write("Congrats on",0,3.4f,220,18,Heading);
+            s.Write("getting",0,-14.6f,220,18,Heading);
+            s.Write(item.title,0,-28.9f,400,22,new Color(.941f,.824f,.471f),TextAnchor.MiddleCenter,false,null,new Color(.157f,.157f,.157f));
+            s.Put("Bar_line3",0,-64.3f,160,4);
+            s.Put("Bar_line3",0,-114.3f,160,4);
+            s.Put("BTN_Friend2",0,-164,204,70,NextGift);
+            Kit.Rim(s.Write("Close",0,-158.7f,160,30,new Color(.435f,.251f,.137f)),false,new Color(1,.941f,.725f));
+        }
         // One window per item. Gear asks for a mech to put it on, like MechGetEquip.
         private void Gift(Sheet s)
         {
             s.Fill(new Color(0,0,0,.55f),0,0,4000,3000).raycastTarget=true;
             var (id,count)=gifts.Peek();
             var item=Arsenal.Item(id);
-            bool gear=item.Kind is Ware.Weapon or Ware.Skill or Ware.Part;
-            float w=gear?644:520,h=gear?640:430;
+            if(item.Kind is not (Ware.Weapon or Ware.Skill or Ware.Part))
+            {
+                Received(s,item,count);
+                return;
+            }
+            const float w=644,h=640,top=162;
             s.Put("BG_ChallengeCard",0,4,w,h);
-            s.Write(gear?"Get Equip":"Get Item",0,h*.5f-30,w*.6f,32,Mist,TextAnchor.MiddleCenter,true);
+            s.Write("Get Equip",0,h*.5f-30,w*.6f,32,Mist,TextAnchor.MiddleCenter,true);
             s.Put("BTN_close",w*.5f-44,h*.5f-33,72,66,NextGift);
-            float top=gear?162:50;
             s.Put("BG_MechaTitle",0,top,290,180);
             s.Put("bg_Weapon",0,top-20,289,129);
             s.Art(HangarView.Icon(item),0,top-22,260,110);
-            s.Write(item.title,gear && item.tiers.Length>0?-94:-130,top+61,262,22,null,TextAnchor.MiddleLeft);
-            if(gear && item.tiers.Length>0)s.Put(Kit.ClassIcon(item.tiers[0]),-118,top+62,25,28);
+            s.Write(item.title,item.tiers.Length>0?-94:-130,top+61,262,22,null,TextAnchor.MiddleLeft);
+            if(item.tiers.Length>0)s.Put(Kit.ClassIcon(item.tiers[0]),-118,top+62,25,28);
             if(count>1)s.Write("x"+count,134,top-64,90,26,null,TextAnchor.MiddleRight);
             s.Put(Kit.Frame(item.quality),0,top,300,184);
-            if(!gear)
-            {
-                s.Write("Congratulations, it is in your depot",0,-68,440,20,Pale);
-                s.Put("BTN_VSnormal",0,-142,237,74,NextGift);
-                s.Write("Close",10,-140,160,28,Cocoa,TextAnchor.MiddleCenter,true);
-                return;
-            }
             s.Put("BG_ChipTitle",-7,41,528,42);
             s.Write("Select Mech you want to equip",-255,41,500,22,Mist,TextAnchor.MiddleLeft);
             s.Put("BG_Alpha80",0,-67,556,162);

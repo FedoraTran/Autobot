@@ -7,14 +7,18 @@ namespace MechFront
 #pragma warning disable 0649
     [Serializable] internal sealed class RankRow { public int exp; public string name,icon; }
     [Serializable] internal sealed class Stranger { public string name,head; public int rank; }
+    // metal: 0 bronze, 1 silver, 2 gold. deed: 1 to 3 for the classes of the mechs, above 100 for a single feat.
+    [Serializable] internal sealed class MedalRow { public int id,metal,need,deed; public string name,info; }
     // Table Rank with the levels of the player, and table RobotDesc with the players that the client invents.
     [Serializable] internal sealed class Account
     {
         public string portrait;
         public RankRow[] ranks;
         public Stranger[] bots;
+        public MedalRow[] medals;
         private static Account data;
         internal static Account Data=>data??=JsonUtility.FromJson<Account>(Resources.Load<TextAsset>("Combat760/Account").text);
+        internal static MedalRow Medal(int id)=>Array.Find(Data.medals,m=>m.id==id);
         internal static RankRow Rank(int level)=>Data.ranks[Mathf.Clamp(level,1,Data.ranks.Length)-1];
 
         // The offline game of the client draws its bots from the same list. Nobody joins a match twice.
@@ -58,12 +62,11 @@ namespace MechFront
             if(NextExp==0)exp=0;
         }
 
-        // The board of a lost mech counts three medals. The server of the client awards them and no file tells for what, here they
-        // go to the best three of the own team.
+        // Gold, silver and bronze.
         public int[] medals=new int[3];
-        internal void Decorate(int place)
+        internal void Decorate(List<int> earned)
         {
-            if(place<medals.Length)medals[place]++;
+            foreach(int id in earned)medals[2-Account.Medal(id).metal]++;
         }
 
         // "Frequently-used" in the hall: the two classes with the most experience in battle, the lighter one first.

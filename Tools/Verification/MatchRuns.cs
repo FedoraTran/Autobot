@@ -50,6 +50,8 @@ int[] broken=new int[4];
 var life=new Dictionary<object,(float hp,float ap,bool[] parts,bool guard,bool cloak,bool fly,bool hot,bool jet,Vector3 at,float since)>();
 int boxes=0,available=0;
 var watch=new System.Diagnostics.Stopwatch();
+// The world is cleared when the result opens, so the numbers are kept from the last step of the match.
+string place="",tally="";
 UnityEditor.EditorApplication.CallbackFunction callback=null;
 void Stop(string why)
 {
@@ -64,10 +66,8 @@ void Next()
 {
  if(index>=0)
  {
-  var el=Get(field,"Elimination");
-  var verdict=Get(field,"state").ToString();
-  Log($"{Get(field,"ActiveMode")} {Get(field,"StageName")}: {verdict} after {(float)Get(field,"PlayTime"):0} s, rounds {Get(el,"BlueRounds")}-{Get(el,"AmberRounds")}, kills {Get(field,"BlueKills")}-{Get(field,"AmberKills")}, "+
-   $"first hit {first:0.0} s, hits {hits}, supplies {taken}/{boxes}, broken weapon/legs/skill/cockpit {string.Join("/",broken)}, crystals {(Get(field,"Bases")==null?"-":Get(Get(Get(field,"Bases"),"Blue"),"Score")+"-"+Get(Get(Get(field,"Bases"),"Amber"),"Score"))}, shields {guards}, cloaks {cloaks}, hovers {floats}, overheats {heats}, jets {boosts}, stalls {stuck}, cpu {watch.Elapsed.TotalSeconds:0} s");
+  Log($"{place}: {Get(field,"state")} {tally}, "+
+   $"first hit {first:0.0} s, hits {hits}, supplies {taken}/{boxes}, broken weapon/legs/skill/cockpit {string.Join("/",broken)}, shields {guards}, cloaks {cloaks}, hovers {floats}, overheats {heats}, jets {boosts}, stalls {stuck}, cpu {watch.Elapsed.TotalSeconds:0} s");
  }
  if(++index>=matches.Length){Stop("DONE");return;}
  var m=matches[index];
@@ -92,7 +92,12 @@ callback=()=>
   for(int n=0;n<40;n++)
   {
    if(Get(field,"state").ToString()!="Match"){Next();return;}
+   var el=Get(field,"Elimination");var homes=Get(field,"Bases");
+   place=Get(field,"ActiveMode")+" "+Get(field,"StageName");
+   string sheet=string.Join(" ",((IList)Get(field,"units")).Cast<Mech>().OrderBy(m=>Get(m,"Team").ToString()).Select(m=>Get(m,"Score")+"("+Get(m,"Kills")+"k"+Get(m,"Assists")+"a)"));
+   tally=$"after {(float)Get(field,"PlayTime"):0} s, rounds {Get(el,"BlueRounds")}-{Get(el,"AmberRounds")}, kills {Get(field,"BlueKills")}-{Get(field,"AmberKills")}, crystals {(homes==null?"-":Get(Get(homes,"Blue"),"Score")+"-"+Get(Get(homes,"Amber"),"Score"))}, scores {sheet}";
    tick.Invoke(field,null);
+   if(Get(field,"state").ToString()!="Match"){Next();return;}
    if(++steps>40000){Log("TIMEOUT");Next();return;}
    float now=(float)Get(field,"PlayTime");
    foreach(Mech unit in (IList)Get(field,"units"))

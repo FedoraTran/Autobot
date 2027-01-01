@@ -5,15 +5,13 @@ namespace MechFront
 {
     internal sealed partial class BattleHud
     {
-        // Use the 1366 by 768 gameplay canvas. The radar has an eight-unit left margin.
-        // Follow the nearest screen edge when the player uses a wider or taller window.
-        private Vector2 RadarAnchor=>new(108-root.rect.width*.5f,root.rect.height*.5f-213);
-        private Vector2 CrystalAnchor=>new(281-root.rect.width*.5f,-9);
-        private Vector2 MeleeAnchor=>new(root.rect.width*.5f-109,-96);
-        private Vector2 JetAnchor=>new(root.rect.width*.5f-306,87-root.rect.height*.5f);
-        private Vector2 SkillAnchor=>new(root.rect.width*.5f-142,122-root.rect.height*.5f);
+        // LLayout: the places of the buttons before a player moves them, counted from the edges of the screen.
+        private Vector2 RadarAnchor=>new(200-root.rect.width*.5f,root.rect.height*.5f-190);
+        private Vector2 CrystalAnchor=>new(240-root.rect.width*.5f,-8);
+        private Vector2 MeleeAnchor=>new(root.rect.width*.5f-64,264-root.rect.height*.5f);
+        private Vector2 JetAnchor=>new(root.rect.width*.5f-264,64-root.rect.height*.5f);
+        private Vector2 SkillAnchor=>new(root.rect.width*.5f-100,100-root.rect.height*.5f);
         private RectTransform bearing;
-        private Image crystal,crystalRing;
         private static readonly string[] BossBars={
             "Bar_PVEBossRed","Bar_PVEBossO","Bar_PVEBossY","Bar_PVEBossB","Bar_PVEBossG"
         };
@@ -67,31 +65,6 @@ namespace MechFront
                 Follow(game.Bases.Blue,homeSign);
                 Follow(game.Bases.Amber,enemySign);
             }
-        }
-
-        private void BuildCrystal()
-        {
-            crystal=crystalRing=null;
-            if(game.ActiveMode!=Mode.Crystal)return;
-            var surround=Picture("Opers/PickUp/Backing",CrystalAnchor,new Vector2(118,118),"BG_SkillShade");
-            surround.color=new Color(0,0,0,.43f);
-            crystal=Picture("Opers/PickUp/Background",CrystalAnchor,new Vector2(96,117),layout.crystal);
-            crystal.preserveAspect=true;
-            crystalRing=Picture("Opers/PickUp/Ring",CrystalAnchor,new Vector2(118,118),"Slider_Jump");
-            crystalRing.type=Image.Type.Filled;
-            crystalRing.fillMethod=Image.FillMethod.Radial360;
-            crystalRing.fillOrigin=(int)Image.Origin360.Top;
-            RefreshCrystal(0);
-        }
-
-        private void RefreshCrystal(float progress)
-        {
-            if(game.ActiveMode!=Mode.Crystal)return;
-            bool active=game.Pilot.Alive;
-            bool carrying=active && game.Carrying(game.Pilot);
-            crystal.color=active?Color.white:Kit.Seen(.86f,.88f,.92f,.77f);
-            crystalRing.color=carrying?Kit.Seen(.48f,.98f,.67f):active?new Color(1,.94f,.78f):Kit.Seen(.8f,.8f,.8f,.72f);
-            crystalRing.fillAmount=progress>0?Mathf.Clamp01(progress):1;
         }
 
         private void RefreshDragon(DragonRaid raid,string timer)

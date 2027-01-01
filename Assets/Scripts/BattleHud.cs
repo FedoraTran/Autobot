@@ -41,33 +41,9 @@ namespace MechFront
         private readonly RectTransform parent,canvas;
         private readonly Dictionary<string,Graphic> elements=new();
         private readonly Dictionary<string,Sprite> sprites=new();
+        private readonly Dictionary<string,float> spans=new();
         private readonly List<(string path,Graphic item)> visibility=new();
         private Image[] dots;
-        // P_JijiaSkill on the button of a ready skill: two rings in every three seconds. Each picture is there twice, because
-        // the effect is twice as strong as the interface can draw it.
-        private readonly RawImage[] chargeGlow=new RawImage[4];
-        private void LightSkill(bool ready)
-        {
-            for(int i=0;i<chargeGlow.Length;i++)
-            {
-                float age=Mathf.Repeat(Time.time,3)-(i<2?0:.8f);
-                bool lit=ready && age is >=0 and <1;
-                chargeGlow[i].enabled=lit;
-                if(!lit)continue;
-                float force=.8f*(age<.28f?age/.28f:(1-age)/.72f);
-                chargeGlow[i].color=new Color(Mathf.Lerp(.9f,1,age),Mathf.Lerp(.33f,.39f,age),0,force);
-                chargeGlow[i].rectTransform.sizeDelta=Vector2.one*(307*Mathf.Lerp(.76f,1,age));
-            }
-        }
-        private readonly Material emission=Kit.Emission();
-        private RawImage Glow(string name,Vector2 at,Vector2 size)
-        {
-            var overlay=Rect(name,at,size,Mid).gameObject.AddComponent<RawImage>();
-            overlay.texture=Resources.Load<Texture2D>(Live+name);
-            overlay.material=emission;
-            overlay.raycastTarget=overlay.enabled=false;
-            return overlay;
-        }
         private readonly Image[] allies=new Image[5];
         private readonly Text[] notices=new Text[2];
         private RectTransform root;
@@ -159,6 +135,8 @@ namespace MechFront
             ClosePicker();
             if(root){root.gameObject.SetActive(false);Object.Destroy(root.gameObject);}
             elements.Clear();
+            spans.Clear();
+            lights.Clear();
             visibility.Clear();
             feed.Clear();
             calls.Clear();
@@ -187,11 +165,26 @@ namespace MechFront
             sight=game.Pilot.Profile.Spec.crosshair;
             // The client's battle scene also holds a summary panel for rounds. No recorded match shows it.
             foreach(var w in layout.widgets) if(!w.path.StartsWith("DeathWindow/")) Build(w);
+            // Judger.FillScoreColorInMech, and the coloured plate of the own side.
+            foreach(string part in new[]{"","ProgressBoard/"})
+            {
+                Score(part+"Alliance/CurScore",new Color(.619608f,.858824f,.996078f),new Color(.007843f,.219608f,.419608f));
+                Score(part+"Rebels/CurScore",new Color(.784314f,.784314f,.784314f),Color.black);
+            }
+            // Both recorded versions (youtube XgaoshNaoHE at 1:00, Zp4gmePZYag at 1:12) show the score of the crystals eleven
+            // units closer to the clock than the prefab has it, clear of the first mech.
+            if(game.ActiveMode==Mode.Crystal)
+            {
+                Slide("Alliance/CurScore",-157.5f);
+                Slide("Rebels/CurScore",156.4f);
+            }
+            Icon("ProgressBoard/Alliance/bg","BG_AllianceCaptured");
+            Icon("ProgressBoard/Rebels/bg","BG_RebelBlank");
             host=cockpit;
             Show("Sword/Dot",false);
             var gauge=elements["Opers/Skill/Energy/Foreground"].rectTransform;
             gauge.SetAsLastSibling();
-            for(int i=0;i<chargeGlow.Length;i++)chargeGlow[i]=Glow("T_JijiaSkill001_cx",SkillAnchor,Vector2.zero);
+            Light("P_JijiaSkill",SkillAnchor);
             elements["Opers/Skill/Val"].rectTransform.SetAsLastSibling();
             BuildStatus();
             BuildSight();
@@ -201,7 +194,9 @@ namespace MechFront
             Picture("Settings",new Vector2(-639-side,root.rect.height*.5f-36),new Vector2(80,64),"SettingNew");
             host=cockpit;
             BuildCrystal();
-            if(game.ActiveMode==Mode.Crystal){host=play;BuildTrophy();host=cockpit;}
+            host=play;
+            BuildLights();
+            host=cockpit;
             dots=new Image[raid?0:10];
             for(int i=0;i<dots.Length;i++)
             {
@@ -272,12 +267,12 @@ namespace MechFront
                 if(key=="ProgressBoard/BG")source="bg_capturedprogress";
                 if(key=="ProgressBoard/OverTime/Icon")source="icon_overtime";
                 if(key=="ProgressBoard/OverTime/Label")return;
+                // MechaOccupyScoreBoard switches the dots of the won rounds off and writes a number instead.
+                if(key.Contains("CurrentScore/"))return;
                 // The plate of the own side is coloured, the other one grey.
                 if(key=="Alliance/BG")source="bg_allianceanni";
                 if(key=="Rebels/BG")source="bg_rebelnormal";
                 if(key.Contains("/OccupyProgress/") && game.ActiveMode!=Mode.Elimination)return;
-                // "0/3" is wider than the single digit of the panel. Recordings show it nearer to the clock.
-                if(game.ActiveMode==Mode.Crystal && key.EndsWith("/CurScore"))pos.x+=pos.x<0?13:-8;
             }
             else if(group=="CombatCrosshair")key="Sword/"+key;
             else if(group==sight)key="Aim/"+key;
@@ -309,7 +304,8 @@ namespace MechFront
                 }
                 else if(key.StartsWith("Prewar/"))
                 {
-                    if(game.Raid!=null || key.Contains("/Blank/"))return;
+                    // The dark band behind the countdown is switched off in the scene.
+                    if(game.Raid!=null || key.Contains("/Blank/") || key=="Prewar/BG")return;
                     if(key.Contains("/Person") && (key.EndsWith("/Icon") || key.EndsWith("/Myself")))
                     {
                         int slot=key[key.LastIndexOf('/')-1]-'1';
@@ -382,10 +378,12 @@ namespace MechFront
                     image.rectTransform.sizeDelta*=.82f;
                 }
                 if(w.sliced && image.sprite.border!=Vector4.zero)image.type=Image.Type.Sliced;
-                if(w.filled || key.EndsWith("/Foreground") || key.EndsWith("CDShade"))
+                // UISlider stretches a bar and only turns a dial.
+                if(!w.filled && key.EndsWith("/Foreground"))spans[key]=Mathf.Abs(w.width);
+                else if(w.filled || key.EndsWith("CDShade"))
                 {
                     image.type=Image.Type.Filled;
-                    image.fillMethod=w.filled?(Image.FillMethod)w.direction:Image.FillMethod.Horizontal;
+                    image.fillMethod=(Image.FillMethod)w.direction;
                     image.fillOrigin=w.direction<=1 && w.invert?1:0;
                     image.fillClockwise=!w.invert;
                 }
@@ -417,7 +415,7 @@ namespace MechFront
             g.color=w.kind=="UILabel" && w.effect==1?Kit.Deep(tone):tone;
             elements[key]=g;
             if(key.StartsWith("Prewar/") || key.StartsWith("Hit/") || key.Contains("OverTime/") ||
-                key.Contains("CurrentScore/") || key.Contains("Person/Dot") || key.StartsWith("CrystalCollecting/") ||
+                key.Contains("Person/Dot") || key.StartsWith("CrystalCollecting/") ||
                 key.StartsWith("CrystalHolderInfo/"))
                 visibility.Add((key,g));
         }
@@ -425,9 +423,18 @@ namespace MechFront
         {
             if(elements.TryGetValue(id,out var g) && g is Text label && label.text!=text)label.text=text;
         }
+        private void Score(string id,Color tone,Color edge)
+        {
+            if(!elements.TryGetValue(id,out var g))return;
+            g.color=tone;
+            if(g.TryGetComponent<Shadow>(out var rim))rim.effectColor=edge;
+        }
         private void Fill(string id,float level)
         {
-            if(elements.TryGetValue(id,out var g) && g is Image image)image.fillAmount=Mathf.Clamp01(level);
+            if(!elements.TryGetValue(id,out var g) || g is not Image image)return;
+            level=Mathf.Clamp01(level);
+            if(spans.TryGetValue(id,out float full))image.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,full*level);
+            else image.fillAmount=level;
         }
         private void Icon(string id,string name)
         {
@@ -467,6 +474,12 @@ namespace MechFront
             screened.Add(mech);
             return false;
         }
+        private void Slide(string id,float x)
+        {
+            if(!elements.TryGetValue(id,out var g))return;
+            var at=g.rectTransform.anchoredPosition;
+            g.rectTransform.anchoredPosition=new Vector2(x,at.y);
+        }
         private void Move(string id,Vector2 at)
         {
             if(elements.TryGetValue(id,out var g))g.rectTransform.anchoredPosition=at;
@@ -503,8 +516,11 @@ namespace MechFront
                 }
                 string slot=(ally?"Alliance":"Rebels")+"/TeamIcon/Icon"+(i+1);
                 if(!elements.TryGetValue(slot,out var sign))continue;
-                Icon(slot,classes[(int)mech.Profile.Tier]);
-                sign.color=new Color(1,1,1,mech.Alive?1:.6f);
+                // MechaFieldScoreBoard.FreshIcons: the other side stays hidden until the round has begun.
+                bool known=ally || game.ReadyTime<=0;
+                Icon(slot,known?classes[(int)mech.Profile.Tier]:"Icon_NoneAnni");
+                float shade=mech.Alive || !known?1:.5f;
+                sign.color=new Color(shade,shade,shade);
             }
         }
         public void Refresh(float hit,bool critical,float incoming)
@@ -518,13 +534,12 @@ namespace MechFront
             Value("HP/Val",Mathf.CeilToInt(pilot.Hp).ToString());
             Value("Armor/Val",Mathf.CeilToInt(pilot.Armor).ToString());
             RefreshStatus(pilot);
-            if(game.ActiveMode==Mode.Crystal)RefreshTrophy();
             Fill("Armor/Slider/Foreground",pilot.Armor/pilot.MaxArmor);
             float charge=raid!=null?raid.Charge:pilot.Energy*spec.maxEn;
             Fill("Opers/Skill/Energy/Foreground",.75f*Mathf.Clamp01(charge/Mathf.Max(1,spec.maxEn)));
             // The button lights up as soon as the energy covers one use.
             bool ready=charge>=spec.activeEn;
-            LightSkill(pilot.Alive && ready && !pilot.Broken(Module.Skill));
+            Lit("P_JijiaSkill",pilot.Alive && ready && !pilot.Broken(Module.Skill));
             Tone("Opers/Skill/Icon",ready?Color.white:new Color(.5f,.5f,.5f));
             Fill("Opers/Melee/CDShade",pilot.BladeDelay/Mathf.Max(.1f,pilot.BladeInterval));
             bool ring=pilot.SecondGeneration;
@@ -546,24 +561,23 @@ namespace MechFront
             Show("Opers/Skill/Shade",raid!=null && raid.Classic && !ready);
             var ctrl=game.Control;
             string timer=FieldHud.Clock(game.Clock);
-            string round=game.Elimination.Round.ToString();
+            // DataPool.WinRoundCount stands below the clock, not the round that is played.
+            int needed=game.Rule.round/2+1;
             var blue=game.Bases?.Blue;
             var red=game.Bases?.Amber;
             if(raid!=null)RefreshDragon(raid,timer);else SetTeams();
             int allies=0,enemies=0;
             string line=game.Notice;
             float collect=0;
-            bool collecting=false;
+            bool offered=false;
             if(game.ActiveMode==Mode.Control)
             {
                 Value("TimeCounter/Counter",timer);
-                Value("TimeCounter/GameRound",round);
+                Value("TimeCounter/GameRound",needed.ToString());
                 Value("ProgressBoard/Alliance/Val",$"{(int)ctrl.BlueScore}%");
                 Value("ProgressBoard/Rebels/Val",$"{(int)ctrl.AmberScore}%");
                 Value("ProgressBoard/Alliance/CurScore",game.Elimination.BlueRounds.ToString());
                 Value("ProgressBoard/Rebels/CurScore",game.Elimination.AmberRounds.ToString());
-                Icon("ProgressBoard/Alliance/bg",ctrl.Owner==Team.Blue?"BG_AllianceCaptured":"BG_AllianceBlank");
-                Icon("ProgressBoard/Rebels/bg",ctrl.Owner==Team.Amber?"BG_RebelCaptured":"BG_RebelBlank");
                 Fill("ProgressBoard/OverTime/Foreground",ctrl.FuseShare);
                 Show("ProgressBoard/CapturedProgress/AllianceDot",ctrl.Owner==Team.Blue && !ctrl.Overtime);
                 Show("ProgressBoard/CapturedProgress/RebelDot",ctrl.Owner==Team.Amber && !ctrl.Overtime);
@@ -585,15 +599,18 @@ namespace MechFront
             {
                 bool hunt=game.ActiveMode==Mode.Elimination;
                 Value("Center/GameTime",timer);
-                Value("Center/GameRound",round);
-                Value("Alliance/CurScore",hunt?game.Elimination.BlueRounds.ToString():$"<color=#FFFFFF>{blue.Score}</color><color=#D4D4D4>/{game.Rule.CTF_Goal}</color>");
-                Value("Rebels/CurScore",hunt?game.Elimination.AmberRounds.ToString():$"<color=#D4D4D4>{red.Score}/{game.Rule.CTF_Goal}</color>");
+                Value("Center/GameRound",needed.ToString());
+                Value("Alliance/CurScore",hunt?game.Elimination.BlueRounds.ToString():$"<color=#63C7FE>{blue.Score}</color><color=#A0A0A0>/{game.Rule.CTF_Goal}</color>");
+                Value("Rebels/CurScore",hunt?game.Elimination.AmberRounds.ToString():$"<color=#A0A0A0>{red.Score}/{game.Rule.CTF_Goal}</color>");
                 if(hunt)
                 {
-                    Fill("Alliance/OccupyProgress/Foreground",1-blue.Health/3000);
-                    Fill("Rebels/OccupyProgress/Foreground",1-red.Health/3000);
+                    Fill("Alliance/OccupyProgress/Foreground",blue.Taken);
+                    Fill("Rebels/OccupyProgress/Foreground",red.Taken);
                     Value("Alliance/OccupyProgress/Status",blue.Draining?"<color=#FF6450>Ally base is being occupied!</color>":"");
                     Value("Rebels/OccupyProgress/Status",red.Draining?"<color=#F2E098>Enemy base is being occupied!</color>":"");
+                    // Below each base stand those who attack it.
+                    allies=blue.Visitors;
+                    enemies=red.Visitors;
                 }
                 else
                 {
@@ -601,12 +618,11 @@ namespace MechFront
                     Carrier("CrystalHolderInfo/Rebels",blue.Carrier);
                     Move("Radar/SelfHome",Relative(blue.Home));Move("Radar/EnemyHome",Relative(red.Home));
                     Move("Radar/SelfCube",Relative(blue.Crystal.position));Move("Radar/EnemyCube",Relative(red.Crystal.position));
-                    float x=126/Mathf.Max(1,Vector3.Distance(blue.Home,red.Home));
                     float y=root.rect.height*.5f-layout.top-58;
-                    Move("CrystalDistance/BlueIcon",new Vector2(-137+x*2*Vector3.Distance(blue.Home,blue.Crystal.position),y));
-                    Move("CrystalDistance/RedIcon",new Vector2(137-x*2*Vector3.Distance(red.Home,red.Crystal.position),y));
-                    collecting=red.Picker==pilot;
-                    if(collecting)collect=red.Progress/game.Rule.CTF_PickTime;
+                    Move("CrystalDistance/BlueIcon",new Vector2(Mathf.Lerp(-137,137,game.Bases.Way(blue)),y));
+                    Move("CrystalDistance/RedIcon",new Vector2(Mathf.Lerp(137,-137,game.Bases.Way(red)),y));
+                    offered=game.Bases.Offered(pilot);
+                    if(red.Picker==pilot)collect=red.Progress/game.Rule.CTF_PickTime;
                     Fill("CrystalCollecting/ProgressBar/Foreground",collect);
                     Value("CrystalCollecting/ProgressBar/Val",$"Collecting: {collect*100:0}%");
                     bool present=game.Bases.Refresh<=0;
@@ -617,14 +633,14 @@ namespace MechFront
             }
             RefreshObjectives();
             RefreshLoss();
-            RefreshCrystal(collect);
+            RefreshLights(offered,collect);
             RefreshTargets(pilot);
             if(raid!=null){RefreshMission(raid);RefreshFeed();}
             float mark=game.LastHit?1:incoming;
             foreach(var pair in visibility)
             {
                 var k=pair.path;
-                bool ally=k.Contains("/Alliance/");
+                bool ally=k.Contains("/Alliance/") || k.StartsWith("Alliance/");
                 if(k.StartsWith("Hit/Strike/") || k.StartsWith("Hit/General/"))pair.item.color=new Color(1,1,1,mark);
                 pair.item.enabled=k.StartsWith("Prewar/")?game.ReadyTime>0 && !game.Picking:
                     k.StartsWith("Hit/HitCrit/")?hit>0 && critical:
@@ -633,10 +649,9 @@ namespace MechFront
                     k.StartsWith("Hit/General/")?!game.HardBlow && (incoming>0 || game.LastHit):
                     k.Contains("OverTime/")?ctrl.Overtime:
                     k.StartsWith("CrystalHolderInfo/")?(ally?red.Carrier:blue.Carrier)!=null:
-                    k.Contains("Person/Dot")?k[^1]-'0'<=(ally?allies:enemies):
-                    k.Contains("CurrentScore/")?int.Parse(k.Split('/')[3])<=game.Rule.round &&
-                        (k.EndsWith("/bg") || int.Parse(k.Split('/')[3])<=(ally?game.Elimination.BlueRounds:game.Elimination.AmberRounds)):
-                    collecting;
+                    // The point counts heads only while both sides stand on it.
+                    k.Contains("Person/Dot")?k[^1]-'0'<=(ally?allies:enemies) && (game.ActiveMode!=Mode.Control || allies>0 && enemies>0):
+                    offered;
             }
             if(raid!=null)return;
             if(game.ReadyTime>0)

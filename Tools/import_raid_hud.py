@@ -1,7 +1,6 @@
 """Pictures of the mission interface: the warning before the dragon (dynamic/p_warning), the plates of
 a won and a lost mission (dynamic/p_win, dynamic/p_lose), the five kill words, the sign of a wiped team, the badge for the boss
-with its plate (KillTypeGroup 1), the light of the revive button (P_ResurrectionButton) and of the row of a downed pilot
-(P_ResurrectionPlayer), and the title of the shop, which the client fetches while it runs.
+with its plate (KillTypeGroup 1), and the title of the shop, which the client fetches while it runs.
 
 Usage: import_raid_hud.py <device folder>
 """
@@ -14,7 +13,7 @@ import numpy as np
 import UnityPy
 from PIL import Image
 
-from import_live_combat import Library, PACK, PROJECT
+from import_live_combat import PACK, PROJECT
 
 WANTED = {'dynamic/p_warning': {'T_Warning001_cx': 'WarningStripe', 'T_Warning002_cx': 'WarningText'},
           'dynamic/p_win': {'T_Win005_cx': 'Victory'}, 'dynamic/p_lose': {'T_Win008_cx': 'Defeat'}}
@@ -45,14 +44,6 @@ def main(root):
                 print(bundle, source, '->', target, *image.size)
     title = UnityPy.load(str(root.parent/'FirstPack-1/bundles/ui/images/pvenotice/icon_pveshoptitle'))
     next(o.read().image for o in title.objects if o.type.name == 'Texture2D').save(PROJECT/'Assets/Resources/Raid/ShopTitle.png')
-    lib = Library(root)
-    scenes = [lib.read('preload/fightpreload'), lib.read('scene/gameui')]
-    for source, target in {'T_G18008_cx': 'ButtonFrame', 'flash002': 'ButtonGlow', 'T_G18003_cx': 'RowFrame'}.items():
-        image = next(o.read().image for env in scenes for o in env.objects if o.type.name == 'Texture2D' and o.peek_name() == source)
-        # The interface adds these to the picture, so the transparent part has to be black.
-        picture = Image.new('RGBA', image.size, (0, 0, 0, 255))
-        picture.alpha_composite(image.convert('RGBA'))
-        picture.save(PROJECT/'Assets/Resources/Raid'/(target+'.png'))
 
 
 if __name__ == '__main__':

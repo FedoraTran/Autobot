@@ -16,7 +16,7 @@ namespace MechFront
             string outputDirectory = Path.GetDirectoryName(output);
             Directory.CreateDirectory(outputDirectory);
             PlayerSettings.productName = "Mech Front";
-            PlayerSettings.bundleVersion = "0.14.0";
+            PlayerSettings.bundleVersion = "0.15.0";
             PlayerSettings.fullScreenMode = FullScreenMode.Windowed;
             PlayerSettings.defaultScreenWidth = 1600;
             PlayerSettings.defaultScreenHeight = 900;

@@ -119,7 +119,8 @@ namespace MechFront
         private void Hangar()
         {
             ChartFrame("ENHANCE","MECH HANGAR");
-            Pin(Tile(root,"BTN_MechShop2",72,544,64,55,()=>Show(Page.Market)),-1,-1);
+            // This page is drawn at 64 parts of 81.
+            Flare.Put(Pin(Tile(root,"BTN_MechShop2",72,544,64,55,()=>Show(Page.Market)),-1,-1).transform,"P_JijiaJiemian08").transform.localScale*=64/81f;
             Page[] pages={Page.Hangar,Page.Appearance,Page.Fight,Page.Depot,Page.Repair};
             for(int i=0;i<5;i++)
             {

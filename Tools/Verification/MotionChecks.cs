@@ -6,7 +6,7 @@ using System.Reflection;
 using UnityEngine;
 using MechFront;
 // Walks, jets, hovers, fires and strikes with real mechs and compares every step with the formulas of the 4.9.18
-// client listed in Logs/Mechanics-0.14.0.md.
+// client listed in Logs/Mechanics-0.15.0.md.
 var field=UnityEngine.Object.FindAnyObjectByType<FieldGame>();
 AudioListener.volume=0f;
 var asm=field.GetType().Assembly;

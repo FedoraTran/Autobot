@@ -59,7 +59,7 @@ Shader "MechFront/Effect"
                 if(_Kind==6)p.uv.zw+=_Time.xx*_DetailTex_ST.zw;
                 return p;
             }
-            float4 frag(Pixel p):SV_Target
+            float4 Mix(Pixel p)
             {
                 float2 at=p.uv.xy;
                 if(_Kind==4)
@@ -81,6 +81,8 @@ Shader "MechFront/Effect"
                 if(_Kind==7)return c*p.color.a;
                 return c*_TintColor*_Force.w;
             }
+            // The screen of a phone cuts every colour and opacity to its range before it blends.
+            float4 frag(Pixel p):SV_Target{return saturate(Mix(p));}
             ENDCG
         }
     }

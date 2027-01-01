@@ -136,13 +136,27 @@ namespace MechFront
         }
         // A won or lost round shows its banner first, then the match shows the final one, as in the recorded matches.
         internal const float RoundBanner=3,MatchBanner=3.5f;
-        // Nobody recorded an assist or a delivered crystal. Ten seconds and ten points are assumptions. A mech
-        // earned about 44 points for the time in which its team filled the meter of one round.
-        internal const float AssistTime=10,CrystalPoints=10,HoldPoints=.37f;
+        // The points besides the kills were worked out from the sheets of thirty recorded duels and of five recorded matches of ten
+        // pilots (youtube Zp4gmePZYag, WjhQOoGO9bA, td0i24S5TK0, znFRRv6s2QA, A23S2VoOLRY): thirty to the whole team for a round won
+        // of the capture or of the hunt; ten to the whole team for a delivered crystal and twenty more to its carrier; fifteen for
+        // a crystal that is brought home; fifty for three crystals, thirty-five for the lead when the time is over. What counts as
+        // an assist nobody shows. The share of the damage was set so that bots help as often as the recorded pilots, who had 116
+        // assists for 261 kills.
+        internal const float AssistShare=.35f;
+        internal const int RoundPoints=30,SharePoints=10,CarrierPoints=20,ReturnPoints=15,RelayPoints=50,LeadPoints=35;
+        internal void Award(Verdict result,int points)
+        {
+            if(result is not (Verdict.Victory or Verdict.Defeat))return;
+            foreach(var mech in units)
+                if(mech.Team==(result==Verdict.Victory?Team.Blue:Team.Amber))mech.Objective+=points;
+        }
+        // Seconds since the gates opened for the first time, the breaks between the rounds included.
+        private float span;
         private float ending;
         private bool saluted;
         private Verdict outcome;
         private readonly Dictionary<int,Duty> service=new();
+        private Laurels laurels=new();
         private Duty Serve(int id)
         {
             if(!service.TryGetValue(id,out var duty))service[id]=duty=new Duty();
@@ -175,6 +189,7 @@ namespace MechFront
             Preview.Create();
             art = new FieldArt();
             eye = FieldArt.Node(transform, "Pilot camera", Vector3.zero).gameObject.AddComponent<Camera>();
+            eye.allowHDR = false;
             eye.nearClipPlane = .04f;
             eye.farClipPlane = 700f;
             eye.fieldOfView = Angle;
@@ -288,10 +303,11 @@ namespace MechFront
             effects = new FieldEffects(arena.Root, art, Arena.BodyScale(Stage));
             Control = new ControlRules(Rule);
             Elimination = new EliminationRules(Rule.round);
-            PlayTime = 0;
+            PlayTime = span = 0;
             BlueKills=AmberKills=Kills=Losses=0;
             ending=0;
             service.Clear();
+            laurels=new();
             hitFlash = roundDelay = 0f;
             blowAge=9;
             Pilot = Spawn(Team.Blue, 0, DeployedChassis, true);
@@ -461,6 +477,7 @@ namespace MechFront
                     }
             }
             float dt = Mathf.Min(Time.deltaTime, .068f);
+            if(PlayTime>0 && ending<=0)span+=dt;
             if(ReadyTime>0)
             {
                 ReadyTime=Input.GetKeyDown(KeyCode.Space)?0:Mathf.Max(0,ReadyTime-dt);
@@ -978,7 +995,6 @@ namespace MechFront
         private void UpdateControl(float dt)
         {
             int blue = 0, amber = 0, blueWorking = 0, amberWorking = 0;
-            var holder=ActiveMode==Mode.Control && !Control.Contested?Control.Owner:null;
             foreach (Mech mech in units)
             {
                 if (!mech.Alive)
@@ -1002,7 +1018,6 @@ namespace MechFront
                 if (!InZone(mech))
                     continue;
                 bool working=mech.HitAge>=Rule.Hit_pause;
-                if(holder==mech.Team)mech.Objective+=HoldPoints*dt;
                 if (mech.Team == Team.Blue)
                 {
                     blue++;
@@ -1024,7 +1039,11 @@ namespace MechFront
             if(ActiveMode==Mode.Crystal)
             {
                 Verdict relay=Bases.Advance(units,dt,Clock<=0,this);
-                if(relay!=Verdict.InProgress) Conclude(relay);
+                if(relay!=Verdict.InProgress)
+                {
+                    Award(relay,Mathf.Max(Bases.Blue.Score,Bases.Amber.Score)>=Rule.CTF_Goal?RelayPoints:LeadPoints);
+                    Conclude(relay);
+                }
                 return;
             }
             float locked=Control.Locked;
@@ -1034,9 +1053,12 @@ namespace MechFront
             if(barred && locked>5 && Control.Locked<=5)Sound("countdown");
             if(barred && locked>.5f && Control.Locked<=.5f)Announce("Target Point is activated, occupy now!");
             if(!overtime && Control.Overtime)sounds.Announce("addtime_start");
+            foreach(var mech in units)
+                mech.Toil((Control.Claiming(mech.Team) || Control.Guarding(mech.Team)) && mech.HitAge>=Rule.Hit_pause && mech.Alive && InZone(mech)?dt:0);
             HearPoint();
             arena.MarkControl(Control.Owner,Control.Contested,Control.Locked>0);
             if(result==Verdict.InProgress)return;
+            laurels.Point(result==Verdict.Victory,Control.AmberScore);
             RoundEnd(Elimination.ResolveRound(result==Verdict.Victory?1:0,result==Verdict.Defeat?1:0,true));
         }
 
@@ -1052,6 +1074,7 @@ namespace MechFront
         {
             if (roundResult == Verdict.InProgress)
                 return;
+            Award(roundResult,RoundPoints);
             Verdict matchResult = Elimination.ResolveMatch();
             if (matchResult != Verdict.InProgress)
             {
@@ -1145,6 +1168,7 @@ namespace MechFront
         private void NextRound()
         {
             Elimination.NextRound();
+            laurels.NextRound();
             Bases?.ResetRound();
             Control=new ControlRules(Rule);
             foreach(var item in deployments) if(item.model!=null)Destroy(item.model.gameObject);
@@ -1298,6 +1322,7 @@ namespace MechFront
             radius*=owner.Unit;
             Burst(at,radius*.9f);
             var direct=contact?contact.GetComponentInParent<Mech>():null;
+            int kills=owner.Kills;
             foreach(var target in units)
             {
                 if(!target.Alive || target.Team==owner.Team)continue;
@@ -1311,6 +1336,7 @@ namespace MechFront
                 HurtMech(owner,target,new Hit{Blast=Mathf.Lerp(power,minimum,distance/Mathf.Max(.01f,radius)),Drain=drain,From=from,By=by,
                     Part=stopped?HitPart.Shield:struck?Section(contact,target,at):target.Facing(at)});
             }
+            if(owner==Pilot)laurels.Blast(Pilot,by,owner.Kills-kills);
             var gun=contact?contact.GetComponent<Turret>():null;
             foreach(var target in turrets)
             {
@@ -1324,7 +1350,7 @@ namespace MechFront
         private void HurtMech(Mech source, Mech target, Hit hit)
         {
             if(!target.Alive || target.Protected || ending>0 || roundDelay>0)return;
-            target.Attackers[source]=PlayTime;
+            float strength=target.Hp+target.Armor;
             if(hit.Part==HitPart.Shield && hit.By!=Means.Blade)SoundAt("shield_hit",target.Chest);
             string blow=hit.Part==HitPart.Head?"headshootmech":"hitmech";
             float hp=target.Hp;
@@ -1343,6 +1369,7 @@ namespace MechFront
             }
             if (source == Pilot)
                 HitMarker(false);
+            target.Attackers[source]=target.Attackers.GetValueOrDefault(source)+strength-target.Hp-target.Armor;
             if (target.Alive)
                 return;
             if(source.Team==Team.Blue)BlueKills++;else AmberKills++;
@@ -1350,7 +1377,7 @@ namespace MechFront
             bool assisted=false;
             foreach(var helper in target.Attackers)
             {
-                if(helper.Key==source || helper.Key.Team!=source.Team || PlayTime-helper.Value>AssistTime)continue;
+                if(helper.Key==source || helper.Key.Team!=source.Team || helper.Value<AssistShare*(target.MaxHp+target.MaxArmor))continue;
                 helper.Key.Assists++;
                 assisted|=helper.Key==Pilot;
             }
@@ -1362,9 +1389,11 @@ namespace MechFront
             // ClientManager.KillAudio: everybody hears every kill, counted by the run of the one who made it.
             sounds.Announce(source.Streak<=1?"kill":"kill_"+Mathf.Min(8,source.Streak));
             if(first)Call("first_blood");
+            if(target==Pilot)laurels.Lost(source);
             if (source == Pilot)
             {
                 Kills++;
+                laurels.Kill(Pilot,target);
                 Sound("effect_kill");
             }
         }
@@ -1435,17 +1464,20 @@ namespace MechFront
             // The loan mech neither learns nor wears.
             if(UsingRaidKit)service.Clear();
             else if(service.Count==0)Serve(DeployedChassis);
-            if(Raid==null && Pilot)
-            {
-                int place=0;
-                foreach(var mate in units)if(mate.Team==Pilot.Team && mate!=Pilot && Mech.ByMerit(mate,Pilot)<0)place++;
-                Profile.Decorate(place);
-            }
             var spoils=Raid!=null?Profile.Reward(Raid,result==Verdict.Victory,service):
-                Profile.Reward(result,Rule,PlayTime,Kills,Pilot?Pilot.Objective:0,Pilot?Pilot.Score:0,service);
-            view.Show(false);
-            LockInput(false);
-            hud.ShowResult(result,this,spoils);
+                Profile.Reward(result,Rule,span,Pilot,BlueKills,service);
+            if(Raid==null)
+            {
+                laurels.Close();
+                spoils.medals.AddRange(laurels.Earned);
+                Profile.Decorate(spoils.medals);
+                Profile.Save();
+            }
+            // The client goes back to its hall first and opens the windows there.
+            hud.Report(result,this,spoils);
+            Hangar();
+            state=ScreenState.Results;
+            hud.ShowResult();
         }
 
         private void Pause()

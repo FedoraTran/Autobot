@@ -33,18 +33,29 @@ namespace MechFront
         internal Vector3 Chest=>transform.position+Vector3.up*(3.2f*Unit);
         internal Vector3 Ground { get; private set; }
         internal float RespawnDelay;
-        // The score sheet. Four recorded result pages follow it: ten points per kill, and for kills without a loss
-        // in between the combo points of the reward table.
+        // The score sheet: ten points per kill, five per assist, and for kills without a loss in between the combo points of the
+        // reward table.
         internal string Nick="",Portrait;
         internal int Rank;
         internal int Kills,Deaths,Assists,Streak;
         internal float Objective;
         private int combo;
-        internal int Score=>10*Kills+combo+Mathf.FloorToInt(Objective);
+        internal int Score=>10*Kills+5*Assists+combo+Mathf.FloorToInt(Objective);
+        // The strength every enemy has taken since the last start.
         internal readonly System.Collections.Generic.Dictionary<Mech,float> Attackers=new();
         internal string Face=>Kit.Face(Profile.Spec.portrait,SecondGeneration);
         // The order of the result page.
         internal static int ByMerit(Mech a,Mech b)=>a.Score!=b.Score?b.Score.CompareTo(a.Score):a.Kills!=b.Kills?b.Kills.CompareTo(a.Kills):a.Deaths.CompareTo(b.Deaths);
+        // A second of work on a point is worth a point, counted from the first moment: nine for a free point and seventeen for one
+        // the rivals held, as on the recorded sheets.
+        private float toil;
+        internal void Toil(float dt)
+        {
+            if(dt<=0){toil=0;return;}
+            if((toil-=dt)>0)return;
+            toil++;
+            Objective++;
+        }
         internal void Scored()
         {
             Kills++;
@@ -327,6 +338,7 @@ namespace MechFront
             gameObject.SetActive(true);
             body.enabled = true;
             Laden = false;
+            Attackers.Clear();
             Hp = Profile.Hp;
             Armor = Profile.Armor;
             Heat = 0f;

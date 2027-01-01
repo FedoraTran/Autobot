@@ -54,6 +54,7 @@ namespace MechFront
             {
                 var made=FieldArt.Node(eye.transform,name,Vector3.zero).gameObject.AddComponent<Camera>();
                 made.clearFlags=CameraClearFlags.Depth;
+                made.allowHDR=false;
                 made.cullingMask=1<<layer;
                 made.depth=eye.depth+order;
                 made.fieldOfView=angle;

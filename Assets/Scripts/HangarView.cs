@@ -244,8 +244,9 @@ namespace MechFront
             Hex("btn_garage",460,152,()=>Show(Page.Depot));
             Hex("btn_repair",460,-40,()=>Show(Page.Repair));
             s.Art("btn_fight",280,-227,499,120,()=>Show(Page.Hall));
+            Flare.Put(s.Parent,"P_JiJiaZhandou",280,-227);
             Corner(s,false);
-            Pin(s.Put("BTN_MechShop",-525,-343,130,70,()=>Show(Page.Market)),-1,-1);
+            Flare.Put(Pin(s.Put("BTN_MechShop",-525,-343,130,70,()=>Show(Page.Market)),-1,-1).transform,"P_JijiaJiemian07");
             Pin(s.Put("BG_MechBack",641,-343,86,70,()=>Show(Page.Guide)),1,-1);
             Pin(s.Put("Icon_Help",642,-342,35,39),1,-1);
         }
@@ -280,7 +281,7 @@ namespace MechFront
         {
             Pin(s.Put("Icon_Arrow4",-665,-270,44,44,()=>Choose(Page.Home)),-1,-1).rectTransform.localScale=new Vector3(-1,1,1);
             Pin(s.Art("Chat",-643,-341,80,66,()=>Show(Page.Guide)),-1,-1);
-            if(shop)Pin(s.Put("BTN_MechShop2",-551,-342,81,70,()=>Show(Page.Market)),-1,-1);
+            if(shop)Flare.Put(Pin(s.Put("BTN_MechShop2",-551,-342,81,70,()=>Show(Page.Market)),-1,-1).transform,"P_JijiaJiemian08");
         }
         private void Frame(Sheet s,string lead,string title,float leadAt,float titleAt,float y=363)
         {

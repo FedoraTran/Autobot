@@ -3,7 +3,8 @@
 Table Rank gives the experience from one level to the next, the name and the picture of all 130 levels. Table RobotDesc
 lists the players that the client draws its bots from, with their level and portrait. Its offline game
 (OfflineAssist.RandomPrototype) takes them from the grades 1 to 4. Table RankUnlock opens the mech battle at a level, so
-nobody below that level appears here.
+nobody below that level appears here. Table Medal says what a mech match is decorated for: the rows of type 4 to 6 are its
+bronze, silver and golden medals.
 
 Usage: import_account.py <device folder>
 """
@@ -57,15 +58,19 @@ def main(root):
             bots.append(dict(name=row['name'], rank=row['rank'], head=head(row['head'])))
     assert len({b['name'] for b in bots}) == len(bots) and len(bots) >= 9
     mine = head(PORTRAIT)
-    data = dict(portrait=mine, ranks=[dict(exp=r['exp'], name=r['rankName'], icon=r['icon'].lower()) for r in ranks], bots=bots)
+    medals = [dict(id=r['id'], name=r['name'].strip(), info=r['info'], metal=r['type']-4, need=r['comboKill'], deed=-r['weaponSubType'])
+              for r in sorted(lib.table('Medal'), key=lambda r: r['id']) if r['type'] in (4, 5, 6)]
+    assert len(medals) == 17
+    data = dict(portrait=mine, ranks=[dict(exp=r['exp'], name=r['rankName'], icon=r['icon'].lower()) for r in ranks], bots=bots, medals=medals)
     (OUTPUT/'Account.json').write_text(json.dumps(data, separators=(',', ':'), ensure_ascii=False), encoding='utf8')
     print(len(bots), 'bots of level', min(b['rank'] for b in bots), 'to', max(b['rank'] for b in bots), 'with', len(held), 'portraits')
 
-    env = lib.read('sound/effect/rank_upgrade')
-    clip = next(o.read() for o in env.objects if o.type.name == 'AudioClip')
-    data = next(iter(clip.samples.values()))
-    assert data[:4] == b'RIFF'
-    (OUTPUT/'Audio/rank_upgrade.wav').write_bytes(data)
+    for name in ('rank_upgrade', 'get_medal_1'):
+        env = lib.read('sound/effect/'+name)
+        clip = next(o.read() for o in env.objects if o.type.name == 'AudioClip')
+        data = next(iter(clip.samples.values()))
+        assert data[:4] == b'RIFF'
+        (OUTPUT/'Audio'/(name+'.wav')).write_bytes(data)
 
 
 if __name__ == '__main__':

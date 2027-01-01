@@ -20,7 +20,7 @@
 !/Logs/MechFeatures-*.txt
 !/Logs/Release-*.txt
 !/Logs/Mechanics-*.md
-!/Logs/Verification-0.14.0.txt
+!/Logs/Verification-0.15.0.txt
 __pycache__/
 *.py[cod]
 .venv/

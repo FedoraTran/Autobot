@@ -14,8 +14,8 @@ namespace MechFront
         {
             internal RectTransform back,front,price;
             internal Text cost;
-            internal Image outer,inner,top,bottom;
-            internal readonly RawImage[] glow=new RawImage[3];
+            internal Image outer,inner;
+            internal Flare burst;
             internal float age=-1;
             internal bool Opened=>age>=0;
         }
@@ -24,19 +24,17 @@ namespace MechFront
         private readonly Sheet page;
         private readonly RaidPay pay;
         private readonly Action done;
-        private readonly Material emission=Kit.Emission();
         private readonly Card[] cards=new Card[5];
         private readonly Image[] marks=new Image[3];
         private readonly Text score,source,gain,free,timer,tip;
         private readonly RectTransform clock,next,backdrop;
-        private readonly RawImage[] light=new RawImage[7];
         private readonly long total;
         private readonly int grade;
         private IEnumerator<float> story;
         private Image bar;
         private RectTransform box;
         private RewardCard rare;
-        private float pause,step,left=90,gradeAge=-1,rareIn=-1,tipLeft,autoIn;
+        private float pause,step,left=90,rareIn=-1,tipLeft,autoIn;
         private int cursor;
         // Free cards that are left. Below nought it counts the paid ones.
         internal int Free {get;private set;}
@@ -56,13 +54,6 @@ namespace MechFront
             var picture=page.Art("lotterybg",0,0,Sheet.Wide,Sheet.High);
             picture.raycastTarget=true;
             backdrop=picture.rectTransform;
-            var stage=Group(page,"Grade",10,294);
-            for(int i=0;i<light.Length;i++)
-            {
-                light[i]=stage.Art(i switch{3=>"glow_00142",4=>"fireflash",5=>"flash009",6=>"flash002",_=>new[]{"t_pveb001_cx","t_pvea001_cx","t_pves001_cx","t_pvess001_cx"}[grade]},0,0,1,1);
-                if(i>2)light[i].material=emission;
-                light[i].enabled=false;
-            }
             for(int i=0;i<cards.Length;i++)cards[i]=Lay(i,-460+230*i);
             free=page.Write("",-566,278,400,24,null,TextAnchor.MiddleLeft);
             page.Write("Rewards Round:",-564,232,200,20,null,TextAnchor.MiddleLeft);
@@ -97,13 +88,13 @@ namespace MechFront
         // The picture covers the whole screen, whatever its shape.
         internal void Fit(Vector2 screen)=>backdrop.sizeDelta=screen;
         private static Sheet Group(Sheet parent,string name,float x,float y)=>new(parent.Box(name,x,y,0,0));
+        private string Metal=>pay.cardBack==2?"Silver":pay.cardBack==3?"Gold":"Red";
         private static string Mark(int i,bool lit)=>new[]{"A","S","SS"}[i]+(lit?"Light":"Dark");
 
         private Card Lay(int index,float x)
         {
             var card=new Card();
             var place=Group(page,"Card "+(index+1),x,24);
-            string metal=pay.cardBack==2?"Silver":pay.cardBack==3?"Gold":"Red";
             var front=Group(place,"Front",0,0);
             card.front=front.Parent;
             front.Put("CardOP",0,19,186,241);
@@ -112,23 +103,14 @@ namespace MechFront
             card.front.gameObject.SetActive(false);
             var back=Group(place,"Back",0,0);
             card.back=back.Parent;
-            back.Put(metal+"CardTop",0,46,238,209);
-            back.Put(metal+"CardBottom",0,-93,240,126);
+            back.Put(Metal+"CardTop",0,46,238,209);
+            back.Put(Metal+"CardBottom",0,-93,240,126);
             var price=Group(back,"Price",0,171.8f);
             card.price=price.Parent;
             price.Put("PriceBand",0,0,180,26);
             price.Put("Icon_Bluegem",-33,1,42,42);
             card.cost=price.Write("",-11.6f,-2.9f,90,24,null,TextAnchor.MiddleLeft,true);
             card.price.gameObject.SetActive(false);
-            // The halves of the back once more, for the opening, and three lights.
-            card.top=place.Put(metal+"CardTop",0,46.3f,238,209);
-            card.bottom=place.Put(metal+"CardBottom",0,-93.8f,240,126);
-            for(int i=0;i<card.glow.Length;i++)
-            {
-                card.glow[i]=place.Art(i==0?"t_arrow004_cx":"t_g18008_cx",0,i==0?19:22,Plane*(i==0?706:570),Plane*(i==0?979:770));
-                card.glow[i].material=emission;
-            }
-            Shine(card);
             var pad=place.Fill(Color.clear,0,16,226,322,()=>Click(card));
             pad.name="Card";
             return card;
@@ -157,7 +139,8 @@ namespace MechFront
             }
             Show(total);
             source.text=gain.text="";
-            gradeAge=0;
+            // The letter of the grade falls into place with its own light.
+            Flare.Put(page.Parent,"P_"+new[]{"B","A","S","SS"}[grade]+"_PVEHL",10,294);
             game.Tap(grade>1?"grade_high":"grade_low",.7f);
             yield return .5f;
             free.text="Free Time(s) "+Free;
@@ -242,6 +225,8 @@ namespace MechFront
             card.back.gameObject.SetActive(false);
             card.front.gameObject.SetActive(true);
             card.front.SetAsFirstSibling();
+            // The halves of the back fly apart for a second.
+            card.burst=Flare.Put(card.front.parent,"P_PveChouKa_"+new[]{"Hong","Lan","Huang"}[(pay.cardBack-1)%3]);
             bool good=prize.show>0;
             card.outer.color=card.inner.color=good?Color.white:Grey;
             var s=new Sheet(card.front);
@@ -282,12 +267,16 @@ namespace MechFront
             step=dt;
             tipLeft-=dt;
             if(tipLeft<=0 && tip.text.Length>0)tip.text="";
-            if(gradeAge>=0){gradeAge+=dt;Shine();}
             foreach(var card in cards)
             {
                 if(!card.Opened)continue;
                 card.age+=dt;
-                Shine(card);
+                // The circles turn once in twenty seconds.
+                card.outer.rectTransform.localRotation=Quaternion.Euler(0,0,18*card.age);
+                card.inner.rectTransform.localRotation=Quaternion.Euler(0,0,-18*card.age);
+                if(card.age<1 || !card.burst)continue;
+                UnityEngine.Object.Destroy(card.burst.gameObject);
+                card.burst=null;
             }
             if(story!=null)
             {
@@ -318,67 +307,6 @@ namespace MechFront
         {
             if(box)Close();
             else if(Finished){game.Tap("ui_close");done();}
-        }
-
-        private static float Curve(float at,params float[] keys)
-        {
-            if(at<=keys[0])return keys[1];
-            for(int i=2;i<keys.Length;i+=2)
-                if(at<=keys[i])return Mathf.Lerp(keys[i-1],keys[i+1],(at-keys[i-2])/(keys[i]-keys[i-2]));
-            return keys[^1];
-        }
-        // P_B_PVEHL to P_SS_PVEHL. A particle of one unit covers 436 units of the interface.
-        private void Shine()
-        {
-            const float unit=436,letter=.7f*unit;
-            void Set(int i,bool on,float size,Color tone)
-            {
-                light[i].enabled=on;
-                if(!on)return;
-                light[i].rectTransform.sizeDelta=Vector2.one*size;
-                light[i].color=tone;
-            }
-            float t=gradeAge,burst=(t-.25f)/.5f;
-            bool blown=burst is >=0 and <1;
-            Set(0,t>=.3f,letter,Color.white);
-            Set(1,t<.3f,letter*Mathf.Lerp(15,1.05f,t/.3f),new Color(1,1,1,t/.3f));
-            Set(2,blown,letter*Mathf.Lerp(1,2.3f,burst),new Color(1,1,1,Curve(burst,.07f,1,.44f,.4f,1,0)));
-            var ring=Color.Lerp(grade==1?new Color(.69f,.87f,1):new Color(1,.88f,.62f),grade==1?new Color(.02f,.56f,1):new Color(1,.02f,.02f),burst);
-            ring.a=Curve(burst,.11f,1,1,0);
-            Set(3,blown && grade>0,.5f*unit*Mathf.Lerp(1.4f,2.5f,burst),ring);
-            var flash=Color.Lerp(new Color(.62f,1,.97f),new Color(.04f,0,1),burst);
-            flash.a=Curve(burst,.12f,1,.87f,0);
-            Set(4,blown,unit*Mathf.Lerp(1.4f,2.5f,burst),flash);
-            float star=t-.25f;
-            var glint=Color.Lerp(new Color(.62f,1,.97f),new Color(.5f,.02f,1),star);
-            glint.a=Curve(star,.38f,1,.87f,0);
-            Set(5,grade==3 && star is >=0 and <1,.2f*unit*Curve(star,0,7.8f,.27f,2.6f,1,0),glint);
-            Set(6,grade==3 && t>.5f,2*unit,new Color(.25f,.07f,.93f,.6f));
-        }
-        // The lights hang on a plane that is seven tenths of a unit wide.
-        private const float Plane=.7f;
-        // A_PveChouka: the halves of the back fly apart, and three lights fade behind them. The circles turn once in 20 s.
-        private static void Shine(Card card)
-        {
-            float t=card.age;
-            bool open=t is >=0 and <1;
-            card.top.enabled=card.bottom.enabled=open && t<.5f;
-            foreach(var glow in card.glow)glow.enabled=open;
-            if(t>=0)
-            {
-                card.outer.rectTransform.localRotation=Quaternion.Euler(0,0,18*t);
-                card.inner.rectTransform.localRotation=Quaternion.Euler(0,0,-18*t);
-            }
-            if(!open)return;
-            float away=Mathf.SmoothStep(0,1,(t-.17f)/.33f);
-            card.top.rectTransform.anchoredPosition=new Vector2(0,Mathf.Lerp(46.3f,166,away));
-            card.bottom.rectTransform.anchoredPosition=new Vector2(0,Mathf.Lerp(-93.8f,-145,away));
-            card.top.color=card.bottom.color=new Color(1,1,1,Curve(t,.33f,1,.5f,0));
-            card.glow[0].color=new Color(1,.35f,0,Curve(t,0,0,.08f,1,.67f,1,1,0));
-            card.glow[1].color=new Color(.5f,.5f,.5f,Curve(t,0,0,.08f,1,.33f,1,.83f,0));
-            card.glow[2].color=new Color(.96f,.6f,.32f,Curve(t,.12f,0,.25f,1,.67f,0));
-            card.glow[2].rectTransform.anchoredPosition=new Vector2(0,Curve(t,0,-44,.08f,-38.8f,.17f,-37.4f,.25f,-33.5f,.4f,-16.5f,.47f,-4,.55f,28));
-            card.glow[2].rectTransform.sizeDelta=Plane*new Vector2(Curve(t,.12f,339,.25f,1005,.4f,775,.47f,773,.55f,894),Curve(t,.12f,74,.25f,68,.4f,290,.47f,519,.55f,823));
         }
     }
 }

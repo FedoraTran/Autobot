@@ -57,12 +57,15 @@ def split(m):
     """Position, quaternion and even scale of a matrix."""
     scale = np.cbrt(max(1e-12, np.linalg.det(m[:3, :3])))
     r = m[:3, :3]/scale
-    w = np.sqrt(max(0, 1+r[0, 0]+r[1, 1]+r[2, 2]))/2
-    x = np.copysign(np.sqrt(max(0, 1+r[0, 0]-r[1, 1]-r[2, 2]))/2, r[2, 1]-r[1, 2])
-    y = np.copysign(np.sqrt(max(0, 1-r[0, 0]+r[1, 1]-r[2, 2]))/2, r[0, 2]-r[2, 0])
-    z = np.copysign(np.sqrt(max(0, 1-r[0, 0]-r[1, 1]+r[2, 2]))/2, r[1, 0]-r[0, 1])
-    q = np.array([x, y, z, w])
-    return np.r_[m[:3, 3], q/np.linalg.norm(q), scale]
+    # Four times the products of all pairs out of x, y, z and w. The row of the largest one gives every sign, also for half a
+    # turn, where w is nought.
+    pairs = np.array([
+        [1+r[0, 0]-r[1, 1]-r[2, 2], r[1, 0]+r[0, 1], r[0, 2]+r[2, 0], r[2, 1]-r[1, 2]],
+        [r[1, 0]+r[0, 1], 1-r[0, 0]+r[1, 1]-r[2, 2], r[2, 1]+r[1, 2], r[0, 2]-r[2, 0]],
+        [r[0, 2]+r[2, 0], r[2, 1]+r[1, 2], 1-r[0, 0]-r[1, 1]+r[2, 2], r[1, 0]-r[0, 1]],
+        [r[2, 1]-r[1, 2], r[0, 2]-r[2, 0], r[1, 0]-r[0, 1], 1+r[0, 0]+r[1, 1]+r[2, 2]]])
+    q = pairs[np.argmax(np.diag(pairs))]
+    return np.r_[m[:3, 3], q*np.copysign(1, q[3])/np.linalg.norm(q), scale]
 
 
 class Skins:

@@ -13,7 +13,6 @@ namespace MechFront
             public Mech Carrier;
             public Transform Shard;
             public int Score;
-            public float Health=3000;
             // Relay: seconds of collecting so far, and seconds until the mech that dropped the crystal may take it again.
             public float Progress,Lock;
             public Mech Dropper;
@@ -22,9 +21,11 @@ namespace MechFront
             public bool Marked=>Carrier==null || Veil<=0;
             public bool Fallen;
             public bool Safe=>Carrier==null && !Fallen;
-            // Hunt: the attackers first seize the pad, then drain it for as long as they hold it.
-            public float Seized,Idle;
+            // Hunt: the share of the base the rivals have taken, and the seconds since the last of them stood on it.
+            public float Taken,Idle;
             public bool Contested;
+            // Rival mechs on the pad.
+            public int Visitors;
             // The attackers are gaining on this base right now.
             public bool Draining;
             public Mech Picker;
@@ -87,18 +88,21 @@ namespace MechFront
             if(Refresh>0)return Refresh<=pilot.Rule.CTF_Reload-pilot.Rule.CTF_Reload_Wait?$"Crystal will be refreshed in {Mathf.CeilToInt(Refresh)} seconds.":"";
             var site=pilot.Team==Team.Blue?Amber:Blue;
             var home=site==Amber?Blue:Amber;
-            // Only the keys are new here. The client has a button for each of the two.
-            if(site.Carrier==pilot)return !home.Safe && arena.Covers(home.Home,pilot.transform.position)?"Taking Ally's Crystal First":"E   DROP";
-            return site.Picker!=pilot && site.Carrier==null && InReach(site,pilot)?"HOLD E   PICK UP":"";
+            return site.Carrier==pilot && !home.Safe && arena.Covers(home.Home,pilot.transform.position)?"Taking Ally's Crystal First":"";
         }
         internal bool Carrying(Mech m)=>Blue.Carrier==m || Amber.Carrier==m;
         // How far the base in the greater danger is lost.
-        internal float Threat=>relay?0:1-Mathf.Min(Blue.Health,Amber.Health)/3000;
+        internal float Threat=>relay?0:Mathf.Max(Blue.Taken,Amber.Taken);
         internal Vector3 Target(Mech m)
         {
             Base friendly=m.Team==Team.Blue?Blue:Amber;
             Base enemy=friendly==Blue?Amber:Blue;
-            if(!relay)return enemy.Home;
+            if(!relay)
+            {
+                // Whoever is on the own half turns back as soon as a rival stands on the base.
+                Vector3 here=m.transform.position;
+                return friendly.Visitors>0 && (friendly.Home-here).sqrMagnitude<(enemy.Home-here).sqrMagnitude?friendly.Home:enemy.Home;
+            }
             if(enemy.Carrier==m)return friendly.Home;
             if(Refresh>0)return crew!=null && crew.IndexOf(m)%2==0?friendly.Home:enemy.Home;
             Vector3 prize=enemy.Carrier?enemy.Carrier.transform.position:enemy.Fallen?enemy.Crystal.position:enemy.Home;
@@ -110,6 +114,21 @@ namespace MechFront
         // The pedestal has its own ten-metre trigger. A fallen crystal must be touched.
         private bool InReach(Base site,Mech m)=>site.Fallen?Near(m.transform.position,site.Crystal.position,3):
             arena.Covers(site.Home,m.transform.position);
+
+        // MechaManager.GetVernier: how far a crystal is on its way to the other base, by the squares of both distances. The mark
+        // rests exactly in the hexagon of its base. The height at which the crystal floats does not count.
+        internal float Way(Base site)
+        {
+            Vector3 at=site.Carrier?site.Carrier.transform.position:site.Crystal.position,own=site.Home-at,other=(site==Blue?Amber:Blue).Home-at;
+            own.y=other.y=0;
+            return own.sqrMagnitude/Mathf.Max(.001f,own.sqrMagnitude+other.sqrMagnitude);
+        }
+        // The interface offers the rival crystal as long as the pilot touches it.
+        internal bool Offered(Mech m)
+        {
+            var prize=m.Team==Team.Blue?Amber:Blue;
+            return relay && Refresh<=0 && m.Alive && prize.Carrier==null && InReach(prize,m);
+        }
 
         internal Verdict Advance(List<Mech> units,float dt,bool expired,FieldGame game)
         {
@@ -124,13 +143,13 @@ namespace MechFront
             Step(Blue,Amber,units,dt,game);
             Step(Amber,Blue,units,dt,game);
             if (!relay)
-                return Blue.Health<=0 || Amber.Health<=0 ? ControlRules.Compare(Blue.Health,Amber.Health) : Verdict.InProgress;
+                return Blue.Taken>=1 || Amber.Taken>=1 ? ControlRules.Compare(Amber.Taken,Blue.Taken) : Verdict.InProgress;
             if(Blue.Score>=game.Rule.CTF_Goal || Amber.Score>=game.Rule.CTF_Goal || expired) return ControlRules.Compare(Blue.Score,Amber.Score);
             return Verdict.InProgress;
         }
         internal void ResetRound()
         {
-            foreach(var side in new[]{Blue,Amber}){side.Health=3000;side.Seized=side.Idle=0;side.Contested=false;}
+            foreach(var side in new[]{Blue,Amber}){side.Taken=side.Idle=side.Visitors=0;side.Contested=side.Draining=false;}
         }
         private static bool Near(Vector3 a,Vector3 b,float range)
         {
@@ -155,13 +174,12 @@ namespace MechFront
                     else {attackers++;if(m.HitAge>=law.Hit_pause)working++;}
                 }
                 site.Contested=attackers>0 && defenders>0;
+                site.Visitors=attackers;
+                // An abandoned base is whole again at one blow once Savetime is over (youtube kSi41XHikEQ, 1:42).
                 if(attackers>0)site.Idle=0;
-                else if((site.Idle+=dt)>law.Savetime)site.Seized=Mathf.Max(0,site.Seized-dt/law.Occ_speed);
+                else if((site.Idle+=dt)>law.Savetime)site.Taken=0;
                 site.Draining=working>0 && defenders==0;
-                if(!site.Draining)return;
-                if(site.Seized<1)
-                    site.Seized=Mathf.Min(1,site.Seized+dt*(1+law.Occ_inc*(Mathf.Min(law.Occ_max_mech,working)-1))/law.Occ_speed);
-                else site.Health=Mathf.Max(0,site.Health-dt*3000/law.Total_time);
+                if(site.Draining)site.Taken=Mathf.Min(1,site.Taken+dt*ControlRules.Speed(law,working));
                 return;
             }
             if(Refresh>0)return;
@@ -188,7 +206,8 @@ namespace MechFront
                 if(!foe.Safe || !arena.Covers(foe.Home,runner.transform.position))return;
                 runner.Carry(false);
                 foe.Score++;
-                runner.Objective+=FieldGame.CrystalPoints;
+                runner.Objective+=FieldGame.CarrierPoints;
+                game.Award(runner.Team==Team.Blue?Verdict.Victory:Verdict.Defeat,FieldGame.SharePoints);
                 Refresh=rule.CTF_Reload;
                 foreach(var side in new[]{Blue,Amber})
                 {
@@ -208,6 +227,7 @@ namespace MechFront
                     if(!site.Fallen)continue;
                     // Friendly contact sends the crystal home at once, without the lock that stops the enemy.
                     site.Reset();
+                    m.Objective+=FieldGame.ReturnPoints;
                     if(ours)game.Announce(m.Nick+" has sent Ally's Crystal back.");
                     game.Sound(ours?"our_back":"their_back");
                     return;
