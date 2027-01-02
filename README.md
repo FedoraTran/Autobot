@@ -1,6 +1,34 @@
-# Mech Front 0.15.0
+# Mech Front 0.16.0
 
 An offline Windows reconstruction of the mech mode of Crisis Action 4.9.18: five modes against bots, the Dragon Strike mission and the mech hangar. The game code is new C#. Rules, models, textures, effects and sounds come from the original client. It needs no emulator, account or server.
+
+## Changes in 0.16.0
+
+This version redoes what rounds do: how they fly, what they leave on walls and mechs, and how they explode. The rules come from the code of the client, the looks from recordings taken apart picture by picture. Skills are corrected as well.
+
+### Rounds
+
+- Shells of the 90 and 120 mm cannons leave a little above the line of sight and fall, with a trail of white smoke. All other shells fly straight.
+- Shells fly exactly to the crosshair, however wide it has opened.
+- The howitzer fires a ball of lightning that ends in a blue dome.
+- Every round marks the wall or the floor behind its target, up to six marks a shot.
+- Your own gun draws no tracers, like the original cockpit. Tracers and marks of other mechs are the option **Bullet Trail** in the pause window, off by default as in the client.
+
+### Hits and blasts
+
+- Three different hits: spikes of fire and smoke on the scene, a blue net of hexagons on armour, a shower of sparks on the bare hull.
+- Each family of guns has its own explosion, and each lasts exactly one second.
+- Five kinds of muzzle flash, one for each family, with smoke at the muzzle.
+
+### Skills
+
+- Camouflage, flight and shield end at the second press and keep the energy that is left. Camouflage could not be ended before.
+- Mines go to the floor under the crosshair, up to 25 metres away. Floating grenades scatter around the mech.
+- Mines of your side carry green lamps, like the original. Those of the enemy carry red ones, which the original does not have. Guns, shells and rockets clear enemy mines.
+- The click of the buttons for jet, skill and sword is gone.
+- While you hold Tab, the mouse wheel moves the score sheet down to the other team.
+
+[Mechanics-0.16.0.md](Logs/Mechanics-0.16.0.md) lists the evidence, the videos and every remaining guess, in Vietnamese.
 
 ## Changes in 0.15.0
 
@@ -26,8 +54,6 @@ An offline Windows reconstruction of the mech mode of Crisis Action 4.9.18: five
 
 - 26 original particle effects run in the interface: the marker and the bars of the capture, the bases of the hunt, the crystals, the START button, the shop, the revival and the reward cards. They light up only when the client lights them.
 - Buttons, dots, colours and the plate of your own side follow the layout file of the client.
-
-[Mechanics-0.15.0.md](Logs/Mechanics-0.15.0.md) lists the evidence, the videos and every remaining guess, in Vietnamese.
 
 ## Changes in 0.14.0
 
@@ -89,7 +115,7 @@ This version follows the program code of the installed client itself. Earlier ve
 
 ## Still different from the original
 
-- Not in the installed client, so rebuilt from recordings or from original parts: the shield plate, the auto turret, supply boxes, armour hits, the mech explosion, the fire pillar and four kinds of muzzle flash.
+- Not in the installed client, so rebuilt from recordings or from original parts: the shield plate, the auto turret, supply boxes, the hits, shells and blasts of the mech guns, their muzzle flashes, the mech explosion and the fire pillar.
 - Four generation II weapon pictures are drawn from the original models. Four badge pictures show the badge itself.
 - The server decided a few things that no file shows: what counts as an assist, and the equipment of bots.
 - PC additions: keyboard and mouse, free resources, paint materials for EP, the free choice of mode and map, your own mech in Dragon Strike.
@@ -111,7 +137,7 @@ Run `Build/MechFront/MechFront.exe`, or extract the whole `MechFront-Windows-x64
 | Mech selection before the start and after a loss | R, 1 to 6, Enter |
 | Return at once in Dragon Strike, for coins or diamonds | R |
 | Shop and first-aid kit in Dragon Strike | B near a shop, H |
-| Score sheet | Hold Tab |
+| Score sheet | Hold Tab, turn the wheel for the other team |
 | Watch another team mate after a loss | A and D, or the arrow keys |
 | Automatic fire, Dragon Strike only | T |
 | Skip a countdown or a film | Space |

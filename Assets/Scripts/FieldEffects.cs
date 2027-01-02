@@ -1,78 +1,91 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 namespace MechFront
 {
+    // One copy of a short effect serves every use. Its systems stay in the world and emit where the copy is put.
+    internal sealed class Stamp
+    {
+        internal readonly Transform Node;
+        private readonly List<(ParticleSystem system,int least,int most)> parts=new();
+        internal Stamp(string name,Transform root,float scale,int layer=0)
+        {
+            Node=Effects.Make(name,root,layer);
+            if(!Node)throw new ArgumentException("No effect "+name);
+            Node.gameObject.SetActive(true);
+            Node.localScale=Vector3.one*scale;
+            foreach(var system in Node.GetComponentsInChildren<ParticleSystem>(true))
+            {
+                var emission=system.emission;
+                float least=0,most=0;
+                for(int i=0;i<emission.burstCount;i++)
+                {
+                    var burst=emission.GetBurst(i).count;
+                    least+=burst.mode==ParticleSystemCurveMode.TwoConstants?burst.constantMin:burst.constantMax;
+                    most+=burst.constantMax;
+                }
+                emission.enabled=false;
+                var children=system.subEmitters;
+                children.enabled=false;
+                var main=system.main;
+                if(name is "P_Knife001" or "P_HitMetal"){main.simulationSpace=ParticleSystemSimulationSpace.World;main.maxParticles=500;}
+                most=Mathf.Clamp(most,1,main.maxParticles);
+                parts.Add((system,(int)Mathf.Clamp(least,1,most),(int)most));
+            }
+        }
+        internal void At(Vector3 place,Quaternion turn)
+        {
+            Node.SetPositionAndRotation(place,turn);
+            foreach(var (system,least,most) in parts)system.Emit(least==most?most:UnityEngine.Random.Range(least,most+1));
+        }
+        internal int Count {get{int n=0;foreach(var (system,_,_) in parts)n+=system.particleCount;return n;}}
+        internal void Clear(){foreach(var (system,_,_) in parts)system.Clear();}
+    }
+
     internal sealed class FieldEffects
     {
-        private sealed class Pulse
+        // AAmmoTrail: 200 metres a second would need .55 s for the hundred metres of a mech round. Anything above .3 s
+        // is cut to .3 s and the speed grows by the same factor, so every tracer runs 110 metres and then vanishes.
+        internal const float TracerReach=100,TracerTime=.3f,TracerSpeed=200*((TracerReach/200+.05f)/TracerTime);
+        internal const int TracersPerShot=6;
+        // PhysicsManager of the client.
+        private const float Gravity=9.8f;
+        private sealed class Tracer
         {
             public LineRenderer Line;
-            public float Left, Total;
-            public Vector3 Start,End;
+            public float Age=-1,Speed,Width;
+            public Vector3 Start,Way;
         }
 
         private sealed class Missile
         {
             public Transform Model;
+            public TrailRenderer Ribbon;
+            public Transform Glow;
             public Mech Owner;
             public SuitSpec Spec;
             public Vector3 Velocity,Start;
-            public float Left,Distance,Damage,Travel,ArcLength,ArcLift;
+            public float Left,Distance,Fall,Rest;
             public bool Special;
-            public LineRenderer Ribbon;
-            public System.Action Arrive;
+            public Action Arrive;
             public string Shape;
         }
 
-        private sealed class Flare
-        {
-            public Transform Node;
-            public MeshRenderer Surface;
-            public float Duration,Left,Size,Roll;
-            public int Columns;
-        }
-        private readonly Flare[] flashes=new Flare[36];
-        private readonly MaterialPropertyBlock glow=new();
-        private int flashIndex;
+        internal enum Surface { Hull, Plate, Shield, Blade, Metal }
+        private static readonly string[] HitNames={"P_JiJiaHit01","P_JiJiaHujiaHit","P_JJShieldHit01","P_Knife001","P_HitMetal"};
+        private readonly Stamp[] hits;
+        private readonly Stamp dust;
+        private readonly Dictionary<string,Stamp> blasts=new();
+        private readonly Dictionary<int,Stamp> flashes=new();
+        private readonly Transform[] grenades=new Transform[6];
+        private int grenade;
 
-        // One copy of a short effect serves every hit. Its systems emit where they are told.
-        private sealed class Shower
-        {
-            private readonly List<(ParticleSystem system,int count)> parts=new();
-            public Shower(string name,Transform root,float scale)
-            {
-                var made=Effects.Make(name,root,0);
-                made.gameObject.SetActive(true);
-                made.localScale=Vector3.one*scale;
-                foreach(var system in made.GetComponentsInChildren<ParticleSystem>(true))
-                {
-                    var emission=system.emission;
-                    int count=0;
-                    for(int i=0;i<emission.burstCount;i++)count+=(int)emission.GetBurst(i).count.constantMax;
-                    count=Mathf.Clamp(count,1,system.main.maxParticles);
-                    emission.enabled=false;
-                    var children=system.subEmitters;
-                    children.enabled=false;
-                    var main=system.main;
-                    if(name=="P_JJShieldHit")main.startColor=new Color(.24f,.5f,1);
-                    main.simulationSpace=ParticleSystemSimulationSpace.World;
-                    main.maxParticles=500;
-                    // The delay of a system only counts when it plays by itself.
-                    parts.Add((system,count));
-                }
-            }
-            public void Emit(Vector3 at)
-            {
-                foreach(var (system,count) in parts)
-                    system.Emit(new ParticleSystem.EmitParams{position=at,applyShapeToPosition=true},count);
-            }
-            public void Clear(){foreach(var (system,_) in parts)system.Clear();}
-        }
-        internal enum Surface { Scene, Hull, Plate, Blade }
-        private readonly Shower[] showers;
-        private readonly Transform[] blasts=new Transform[10];
-        private int blastIndex;
+        // BulletHole: a picture of .2 metres that stays for a second.
+        private const float HoleSize=.2f,HoleTime=1;
+        private readonly (Transform node,float left)[] holes=new (Transform,float)[120];
+        private int hole;
+
         // The end of a mech. The client drops the effect after a second and a half, whatever it still shows.
         private readonly List<(Transform fx,float left)> ruins=new();
         internal void Ruin(Transform wreck,float unit)
@@ -94,117 +107,111 @@ namespace MechFront
             }
         }
 
-        private readonly Pulse[] traces = new Pulse[96];
+        private readonly Tracer[] tracers=new Tracer[160];
         private readonly List<Missile> missiles=new();
         private readonly Transform root;
         private readonly FieldArt art;
-        private int tracerIndex;
+        private readonly float unit;
+        private int tracer;
 
-        public FieldEffects(Transform parent, FieldArt art, float unit)
+        public FieldEffects(Transform parent,FieldArt art,float unit)
         {
-            this.art = art;
-            root = FieldArt.Node(parent, "Combat effects", Vector3.zero);
-            for (int i = 0; i < traces.Length; i++)
+            this.art=art;
+            this.unit=unit;
+            root=FieldArt.Node(parent,"Combat effects",Vector3.zero);
+            for(int i=0;i<tracers.Length;i++)
             {
-                var line = FieldArt.Line(root,"P_JijiaTail",art.MobileTrail,1);
+                var line=FieldArt.Line(root,"P_JijiaTail",art.MobileTrail,1);
                 CombatLibrary.Data.trail.Configure(line);
-                line.enabled = false;
-                traces[i] = new Pulse { Line = line };
+                line.enabled=false;
+                tracers[i]=new Tracer{Line=line};
             }
-            // The bundles P_JiJiaHujiaHit, P_JiJiaHit01, P_JijiaHit and P_HuojiandanBomb are not installed. Recorded hits
-            // on armour throw the same blue hexagons as the shield flash of the cockpit, so that one stands in for them.
-            // The metal sparks, the knife mark and the blast are the versions of the infantry modes, scaled up.
-            showers=new[]{new Shower("P_HitMetal",root,unit*.9f),new Shower("P_HitMetal",root,unit*1.6f),
-                new Shower("P_JJShieldHit",root,unit*5),new Shower("P_Knife001",root,unit*4)};
-            for(int i=0;i<blasts.Length;i++)
+            hits=Array.ConvertAll(HitNames,name=>new Stamp(name,root,name=="P_Knife001"?unit*4:unit));
+            dust=new Stamp("P_JijiaHit",root,unit);
+            for(int i=0;i<grenades.Length;i++)
             {
-                blasts[i]=Effects.Make("P_GrenadeBombHigh",root,0);
-                blasts[i].gameObject.SetActive(false);
+                grenades[i]=Effects.Make("P_GrenadeBombHigh",root,0);
+                grenades[i].gameObject.SetActive(false);
             }
-        }
-
-        public void Trace(Vector3 from, Vector3 to, Team side, bool pilot)
-        {
-            Pulse shot=traces[tracerIndex++%traces.Length];
-            var tail=CombatLibrary.Data.trail;
-            float distance=Vector3.Distance(from,to);
-            if(distance<=tail.spacing){shot.Line.enabled=false;return;}
-            shot.Total=Mathf.Clamp(distance*.0016f,.043f,.16f);
-            shot.Left=shot.Total+tail.lifetime;
-            shot.Start=from;
-            shot.End=to;
-            shot.Line.enabled=true;
-            AdvanceTrace(shot,0);
-        }
-        private static void AdvanceTrace(Pulse p,float dt)
-        {
-            if(!p.Line.enabled)return;
-            p.Left-=dt;
-            if(p.Left<=0){p.Line.enabled=false;return;}
-            // Sample a moving head and its history in simulation time, including pauses.
-            var tail=CombatLibrary.Data.trail;
-            float age=p.Total+tail.lifetime-p.Left;
-            float head=Mathf.Clamp01(age/p.Total);
-            float last=Mathf.Clamp01((age-tail.lifetime)/p.Total);
-            int steps=p.Line.positionCount-1;
-            for(int i=0;i<=steps;i++)
-                p.Line.SetPosition(i,Vector3.Lerp(p.Start,p.End,Mathf.Lerp(head,last,(float)i/steps)));
-            float fade=Mathf.Clamp01(p.Left/tail.lifetime);
-            p.Line.widthMultiplier=tail.width*fade;
-        }
-
-        private void Emit(Vector3 at,Material material,float size,int columns,float duration)
-        {
-            int slot=flashIndex;
-            flashIndex=(slot+1)%flashes.Length;
-            if(flashes[slot]==null)
+            var print=Effects.Look("BulletHole","M_BulletHole");
+            for(int i=0;i<holes.Length;i++)
             {
                 var quad=GameObject.CreatePrimitive(PrimitiveType.Quad);
-                quad.name="Combat particle";
+                quad.name="BulletHole";
+                UnityEngine.Object.Destroy(quad.GetComponent<Collider>());
                 quad.transform.SetParent(root,false);
-                quad.GetComponent<Collider>().enabled=false;
-                var surface=quad.GetComponent<MeshRenderer>();
-                surface.shadowCastingMode=UnityEngine.Rendering.ShadowCastingMode.Off;
-                surface.receiveShadows=false;
-                flashes[slot]=new Flare{Node=quad.transform,Surface=surface};
-            }
-            var frame=flashes[slot];
-            frame.Node.position=at;
-            frame.Surface.sharedMaterial=material;
-            frame.Surface.enabled=false;
-            frame.Node.gameObject.SetActive(true);
-            frame.Columns=columns;
-            frame.Left=frame.Duration=duration;
-            frame.Size=size;
-            frame.Roll=slot*137.5f;
-        }
-
-        public void Fire(Vector3 at,bool player)=>Emit(at,art.FlashSheet,player?.42f:.83f,2,.085f);
-        public void Contact(Vector3 at,Surface surface)=>showers[(int)surface].Emit(at);
-
-        private void UpdateFlashes(Quaternion facing,float dt)
-        {
-            foreach(var frame in flashes)
-            {
-                if(frame==null || !frame.Node.gameObject.activeSelf)continue;
-                if(frame.Left<=0){frame.Node.gameObject.SetActive(false);continue;}
-                float t=1-frame.Left/frame.Duration;
-                int n=frame.Columns;
-                int index=Mathf.Min(n*n-1,(int)(t*n*n));
-                float scale=1f/n;
-                glow.SetVector("_MainTex_ST",new Vector4(scale,scale,index%n*scale,(n-1-index/n)*scale));
-                glow.SetColor("_Color",new Color(1,1,1,.9f*(1-t*t)));
-                frame.Surface.SetPropertyBlock(glow);
-                frame.Surface.enabled=true;
-                frame.Node.localScale=Vector3.one*(frame.Size*(.87f+.31f*t));
-                frame.Node.rotation=facing*Quaternion.Euler(0,0,frame.Roll);
-                frame.Left-=dt;
+                quad.transform.localScale=Vector3.one*(HoleSize*unit);
+                var face=quad.GetComponent<MeshRenderer>();
+                face.sharedMaterial=print;
+                face.shadowCastingMode=UnityEngine.Rendering.ShadowCastingMode.Off;
+                face.receiveShadows=false;
+                quad.SetActive(false);
+                holes[i]=(quad.transform,0);
             }
         }
 
-        public void Blast(Vector3 at,float radius,float most=4.3f)
+        // AAmmo.Trigger sends a tracer from the muzzle to the point a hundred metres down the line of sight. It does
+        // not care what the round hits. Rounds of the pilot's own gun have none, see FieldGame.FireRound.
+        public void Trace(Vector3 from,Vector3 to)
         {
-            var fx=blasts[blastIndex++%blasts.Length];
+            Vector3 way=to-from;
+            if(way.sqrMagnitude<.01f)return;
+            var shot=tracers[tracer++%tracers.Length];
+            shot.Start=from;
+            shot.Way=way.normalized;
+            shot.Speed=TracerSpeed*unit;
+            shot.Width=CombatLibrary.Data.trail.width*unit;
+            shot.Age=0;
+            shot.Line.enabled=false;
+        }
+        private static void Advance(Tracer shot,float dt)
+        {
+            if(shot.Age<0)return;
+            if((shot.Age+=dt)>TracerTime){shot.Age=-1;shot.Line.enabled=false;return;}
+            // A trail renderer keeps the places of the last tenth of a second.
+            float head=shot.Age*shot.Speed,last=Mathf.Max(0,shot.Age-CombatLibrary.Data.trail.lifetime)*shot.Speed;
+            int steps=shot.Line.positionCount-1;
+            for(int i=0;i<=steps;i++)shot.Line.SetPosition(i,shot.Start+shot.Way*Mathf.Lerp(head,last,(float)i/steps));
+            shot.Line.widthMultiplier=shot.Width;
+            shot.Line.enabled=head>last;
+        }
+
+        // MuzzleFlash_TP_19 to 23.
+        public void Fire(Vector3 at,Vector3 aim,int kind)
+        {
+            if(!flashes.TryGetValue(kind,out var flash))flashes[kind]=flash=new Stamp("MuzzleFlash_TP_"+kind,root,unit);
+            flash.At(at,Quaternion.LookRotation(aim));
+        }
+
+        // A round that meets the scene: the hole and P_JijiaHit, turned out of the surface.
+        internal void Scar(Vector3 at,Vector3 normal)
+        {
+            var turn=Quaternion.LookRotation(-normal,Mathf.Abs(normal.y)>.99f?Vector3.forward:Vector3.up);
+            ref var print=ref holes[hole++%holes.Length];
+            print.left=HoleTime;
+            print.node.SetPositionAndRotation(at+normal*(.02f*unit),turn);
+            print.node.gameObject.SetActive(true);
+            dust.At(at,Quaternion.LookRotation(normal,Mathf.Abs(normal.y)>.99f?Vector3.forward:Vector3.up));
+        }
+        // TipInjure.GetHitFX: a round on armour, on the bare hull or on the force field, turned to the shooter.
+        public void Contact(Vector3 at,Surface surface,Vector3 from)
+        {
+            Vector3 way=from-at;
+            way.y=0;
+            hits[(int)surface].At(at,way.sqrMagnitude>.0001f?Quaternion.LookRotation(way):Quaternion.identity);
+        }
+
+        // AProjectile.PresentBlast
+        public void Blast(Vector3 at,string name)
+        {
+            if(name=="P_Dileibomb"){Grenade(at,10*unit*1.28f,4.3f);return;}
+            if(!blasts.TryGetValue(name,out var blast))blasts[name]=blast=new Stamp(name,root,unit);
+            blast.At(at,Quaternion.identity);
+        }
+        // Mines and wreckage. P_Dileibomb is not installed, the grenade of the infantry modes stands in for it.
+        public void Grenade(Vector3 at,float radius,float most)
+        {
+            var fx=grenades[grenade++%grenades.Length];
             fx.position=at;
             // The first flash of the prefab is 3.9 metres wide.
             fx.localScale=Vector3.one*(Mathf.Clamp(radius*1.42f,.84f,most)/3.9f);
@@ -215,17 +222,28 @@ namespace MechFront
             Effects.Burst(fx);
         }
 
-        public void Launch(Mech owner,Vector3 start,Vector3 target,bool special,System.Action arrive=null)
+        // ACannon.Send and AMechLauncher: the shell leaves the muzzle for the point under the crosshair. Shells of the second
+        // kind, the 90 and 120 millimetre guns, start a little higher and fall. Nothing else feels gravity. A shell bursts by
+        // itself after a second and a half, a rocket after two.
+        public void Launch(Mech owner,Vector3 start,Vector3 target,bool special,Action arrive=null)
         {
             var spec=owner.Profile.Spec;
-            string key=special?"paodan_huojiandan":spec.shellType==2?"paodan_jianong":"paodan_jipao";
-            var shot=missiles.Find(q=>q.Left<=0 && q.Shape==key);
+            string key=special?"paodan_huojiandan":spec.Shell;
+            // A trail fades on its own after the shell is gone.
+            var shot=missiles.Find(q=>q.Left<=0 && q.Rest<=0 && q.Shape==key);
             if(shot==null)
             {
-                var body=art.Models.Equipment(root,key,art.DragonCore);
-                var trail=FieldArt.Line(root,"Projectile trail",art.WhiteTrace,.042f);
-                trail.positionCount=2;
-                shot=new Missile{Model=body,Ribbon=trail,Shape=key};
+                Transform body;
+                if(key=="PaoDan_LiuDan")body=Effects.Make(key,root,0);
+                // The three other shells of the pack are plain grey balls.
+                else body=art.Models.Equipment(root,key,art.Shell);
+                body.localScale*=key=="PaoDan_LiuDan"?unit:special?unit*1.5f:unit;
+                string tail=special?spec.skillTrail:spec.trail;
+                // The plasma ball has no trail in the tables.
+                var ribbon=Effects.Make(string.IsNullOrEmpty(tail)?"P_JipaoDandao":tail,root,0).GetComponent<TrailRenderer>();
+                ribbon.widthMultiplier=unit;
+                ribbon.transform.localScale=Vector3.one*unit;
+                shot=new Missile{Model=body,Ribbon=ribbon,Shape=key,Glow=ribbon.transform.childCount>0?ribbon.transform.GetChild(0):null};
                 missiles.Add(shot);
             }
             shot.Owner=owner;
@@ -233,87 +251,84 @@ namespace MechFront
             shot.Spec=spec;
             shot.Special=special;
             shot.Arrive=arrive;
-            shot.Damage=owner.Profile.ShotDamage;
-            shot.Distance=arrive!=null?Vector3.Distance(start,target):spec.FlightRange(owner.Unit,special);
-            float speed=Mathf.Max(1,special?spec.rocketVelocity:spec.shellSpeed)*owner.Unit;
             Vector3 direction=(target-start).normalized;
             if(direction.sqrMagnitude<.001f)direction=owner.transform.forward;
+            bool falls=!special && spec.shellType>1 && arrive==null;
+            if(falls)direction=(direction+Vector3.up*spec.boostY).normalized;
+            float speed=Mathf.Max(1,special?spec.rocketVelocity:spec.shellSpeed)*owner.Unit;
             shot.Velocity=direction*speed;
-            shot.Travel=0;
-            shot.ArcLength=Mathf.Max(.01f,Vector3.Distance(start,target));
-            shot.ArcLift=special?0:spec.boostY;
-            shot.Left=shot.Distance/speed+.01f;
+            shot.Fall=falls?Gravity*owner.Unit:0;
+            shot.Distance=arrive!=null?Vector3.Distance(start,target):float.MaxValue;
+            shot.Left=arrive!=null?shot.Distance/speed+.01f:special?2:1.5f;
             shot.Model.SetPositionAndRotation(start,Quaternion.LookRotation(direction));
             shot.Model.gameObject.SetActive(true);
-            string style=special?spec.skillTrail:spec.trail;
-            shot.Ribbon.sharedMaterial=style=="P_JianongDandao"?art.AmberTrace:
-                style=="P_JipaoDandao01"?art.WhiteTrace:string.IsNullOrEmpty(style)?art.BlueTrace:art.DragonCore;
-            shot.Ribbon.widthMultiplier=special?.078f:spec.shellType==2?.057f:.035f;
-            shot.Ribbon.SetPosition(0,start);shot.Ribbon.SetPosition(1,start);
-            shot.Ribbon.enabled=true;
+            shot.Ribbon.transform.position=start;
+            shot.Ribbon.Clear();
+            shot.Ribbon.emitting=!string.IsNullOrEmpty(special?spec.skillTrail:spec.trail);
+            Effects.Show(shot.Glow,true);
         }
+        internal int Flying {get{int n=0;foreach(var shot in missiles)if(shot.Left>0)n++;return n;}}
+        internal int Tracers {get{int n=0;foreach(var shot in tracers)if(shot.Age>=0)n++;return n;}}
 
         public void Clear()
         {
-            foreach(var frame in flashes)if(frame!=null)frame.Node.gameObject.SetActive(false);
-            foreach (Pulse pulse in traces)
-                pulse.Line.enabled = false;
-            foreach(var shower in showers)shower.Clear();
-            foreach(var blast in blasts)blast.gameObject.SetActive(false);
-            foreach (Missile missile in missiles)
-            {
-                missile.Left = 0;
-                missile.Arrive=null;
-                missile.Ribbon.enabled=false;
-                missile.Model.gameObject.SetActive(false);
-            }
+            foreach(var shot in tracers){shot.Age=-1;shot.Line.enabled=false;}
+            foreach(var stamp in hits)stamp.Clear();
+            foreach(var stamp in blasts.Values)stamp.Clear();
+            foreach(var stamp in flashes.Values)stamp.Clear();
+            dust.Clear();
+            foreach(var fx in grenades)fx.gameObject.SetActive(false);
+            for(int i=0;i<holes.Length;i++){holes[i].left=0;holes[i].node.gameObject.SetActive(false);}
+            foreach(var shot in missiles){shot.Arrive=null;End(shot);shot.Ribbon.Clear();}
         }
-
-        public void Advance(FieldGame field, float dt)
+        private static void End(Missile shot)
         {
-            UpdateFlashes(field.View.transform.rotation,dt);
-            AdvanceRuins(dt);
-            foreach (Pulse pulse in traces)
-                AdvanceTrace(pulse,dt);
-            foreach (Missile missile in missiles)
-            {
-                if (missile.Left <= 0f)
-                    continue;
-                var at=missile.Model.position;
-                float advance=Mathf.Min(missile.Distance,missile.Velocity.magnitude*dt);
-                missile.Travel+=advance;
-                // Bow only the elevated shell family. Intersect the actual swept segment each update.
-                float progress=Mathf.Clamp01(missile.Travel/missile.ArcLength);
-                Vector3 next=missile.Start+missile.Velocity.normalized*missile.Travel+
-                    Vector3.up*(missile.ArcLift*missile.Travel*(1-progress));
-                float step=Vector3.Distance(at,next);
-                Vector3 dir=(next-at).normalized;
-                if(step>0)missile.Model.rotation=Quaternion.LookRotation(dir);
-                missile.Left-=dt;
-                missile.Distance-=advance;
-                if(missile.Arrive==null && step>0 && CombatTrace.Attack(at,dir,step,missile.Owner,out var hit))
-                {
-                    missile.Left=0;
-                    if(missile.Special)field.Detonate(missile.Owner,hit.point,hit.collider,missile.Spec,missile.Start);
-                    else field.Impact(missile.Owner,hit,missile.Start,missile.Spec,missile.Damage);
-                }
-                if(missile.Left<=0 || missile.Distance<=.0001f)
-                {
-                    missile.Left=0;
-                    missile.Ribbon.enabled=false;
-                    missile.Model.gameObject.SetActive(false);
-                    var done=missile.Arrive;
-                    missile.Arrive=null;
-                    done?.Invoke();
-                    continue;
-                }
-                Vector3 head=at+dir*step;
-                missile.Model.position=head;
-                float tail=Mathf.Min((head-missile.Start).magnitude,missile.Special?2.9f:1.8f);
-                missile.Ribbon.SetPosition(0,head-dir*tail);
-                missile.Ribbon.SetPosition(1,head);
-            }
+            shot.Left=0;
+            shot.Rest=shot.Ribbon.time;
+            shot.Ribbon.emitting=false;
+            shot.Model.gameObject.SetActive(false);
+            Effects.Show(shot.Glow,false);
         }
 
+        public void Advance(FieldGame field,float dt)
+        {
+            AdvanceRuins(dt);
+            foreach(var shot in tracers)Advance(shot,dt);
+            for(int i=0;i<holes.Length;i++)
+                if(holes[i].left>0 && (holes[i].left-=dt)<=0)holes[i].node.gameObject.SetActive(false);
+            // A blast can start new missiles only through the players' turns, never from inside this loop.
+            for(int i=0;i<missiles.Count;i++)
+            {
+                var shot=missiles[i];
+                if(shot.Left<=0){shot.Rest-=dt;continue;}
+                Vector3 at=shot.Model.position;
+                shot.Velocity+=Vector3.down*(shot.Fall*dt*.5f);
+                Vector3 move=shot.Velocity*Mathf.Min(dt,shot.Left);
+                shot.Velocity+=Vector3.down*(shot.Fall*dt*.5f);
+                if(move.magnitude>shot.Distance)move=move.normalized*shot.Distance;
+                float step=move.magnitude;
+                shot.Left-=dt;
+                shot.Distance-=step;
+                if(step>0)
+                {
+                    Vector3 way=move/step;
+                    shot.Model.rotation=Quaternion.LookRotation(way);
+                    if(shot.Arrive==null && CombatTrace.Attack(at,way,step,shot.Owner,out var hit))
+                    {
+                        shot.Model.position=shot.Ribbon.transform.position=hit.point;
+                        End(shot);
+                        field.Impact(shot.Owner,hit.point,hit.collider,shot.Start,shot.Spec,shot.Special);
+                        continue;
+                    }
+                }
+                shot.Model.position=shot.Ribbon.transform.position=at+move;
+                if(shot.Left>0 && shot.Distance>.0001f)continue;
+                End(shot);
+                var done=shot.Arrive;
+                shot.Arrive=null;
+                if(done!=null)done();
+                else field.Impact(shot.Owner,at+move,null,shot.Start,shot.Spec,shot.Special);
+            }
+        }
     }
 }

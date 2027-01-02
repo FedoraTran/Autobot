@@ -105,6 +105,7 @@ namespace MechFront
         internal Vector3 LaunchPoint=>model.LaunchPoint;
         internal float JetCooldown=>Jets<Profile.Spec.jetCount && Profile.Spec.jetDelay>0?jetRecovery/Profile.Spec.jetDelay:0;
         private bool skillOn;
+        internal bool SkillActive=>skillOn;
         internal bool Cloaked=>skillOn && Profile.Spec.skillType==4;
         internal bool DropsCrystal=>skillOn && Profile.Spec.CTF_Drop!=0;
         internal bool Protected=>protection>0;
@@ -181,6 +182,8 @@ namespace MechFront
                 // The stealth stance owns its own recovery and cannot queue an attack after expiry.
                 BladeDelay=BladeLeft=0;
                 strikePending=false;
+                // Warrior.MechFadeEnd takes the gun in hand again.
+                if(!enabled)draw=Profile.Spec.drawSpeed;
             }
             skillOn=enabled;
             guardAge=0;
@@ -197,8 +200,10 @@ namespace MechFront
         internal bool Special()
         {
             // The mission runs the rockets of its own suits itself.
-            if(!Alive || BladeEquipped || SwitchLeft>0 || Broken(Module.Skill) || Profile.OnLoan && Profile.Spec.skillType==2)return false;
-            if(skillOn){SetAbility(false);model.Hold(false,false,0);RocketDelay=.4f;return true;}
+            // A cloaked mech holds the sword all the time. Only a stroke in progress locks the button (AMelee.Locked).
+            if(!Alive || UsingBlade || SwitchLeft>0 || Broken(Module.Skill) || Profile.OnLoan && Profile.Spec.skillType==2)return false;
+            // MechaSettings.OnSkill: flight, shield and camouflage end at the second press and keep the energy that is left.
+            if(skillOn){SetAbility(false);model.Hold(false,false,0);RocketDelay=Pilot?0:.4f;return true;}
             var spec=Profile.Spec;
             // A running jet keeps the booster from starting.
             if(SkillDelay>.001f || spec.skillType==1 && Boosting)return false;

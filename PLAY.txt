@@ -1,4 +1,4 @@
-MECH FRONT    /    WINDOWS x64    /    0.15.0
+MECH FRONT    /    WINDOWS x64    /    0.16.0
 ============================================
 
 Extract the entire ZIP to one folder and run MechFront.exe. Keep the
@@ -17,6 +17,8 @@ CONTROLS
   Mouse          Look around
   Left button    Hold to fire. Release to let the weapon cool.
   Right / Q      Skill. Hold the right button to keep a force shield up.
+                 Press again to end camouflage, flight or shield. Green lamps
+                 mark the mines of your side, red lamps those of the enemy.
   Shift          Jet boost while moving
   F              Sword. Under Optical Camo hold F or the left button.
   E              Energy Taken: hold it for a second on the enemy crystal to
@@ -27,13 +29,15 @@ CONTROLS
                  or diamonds
   B              Dragon Strike: the shop, while its sign is on the screen
   H              Dragon Strike: use a first-aid kit
-  Tab            Hold for the score sheet
+  Tab            Hold for the score sheet. The wheel shows the other team.
   A D / arrows   After a loss: watch the next or the previous team mate
   T              Automatic fire, Dragon Strike only
   Space          Skip the countdown or a film of the mission
   Esc            Record and settings, go back, or close a window
   Esc > SETTING  Volume and mouse speed
   Esc > RECORD   Radar, hints and Lens Shift, which smooths the aim
+                 Bullet Trail: tracers and marks of other mechs, off by
+                 default like in the original
 
 MODES
   Mech Occupy     The point opens after 25 seconds. A mech takes it in 8

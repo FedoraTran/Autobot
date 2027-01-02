@@ -531,8 +531,7 @@ namespace MechFront
                     Strike(enemy,damage);
                 }
                 if(radius<=0)return;
-                // The rockets of the recordings burst about twelve metres wide.
-                game.Burst(target,rocket?4.4f:radius,rocket?6.2f:4.3f);
+                game.Burst(target,rocket?Suit.SkillBlast:Suit.Blast);
                 for(int i=enemies.Count-1;i>=0;i--)
                 {
                     var unit=enemies[i];

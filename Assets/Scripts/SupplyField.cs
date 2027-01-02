@@ -35,7 +35,7 @@ namespace MechFront
             for(int i=0;i<3;i++)
             {
                 glow[i]=art.Signal(Tints[i]);
-                beam[i]=art.Emission(null);
+                beam[i]=art.Emission();
                 beam[i].color=Tints[i];
             }
             void Add(Vector3 at,float interval,int[] kinds,int[] rates)

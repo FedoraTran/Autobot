@@ -8,7 +8,7 @@ namespace MechFront
     // Mouse speed, volumes and the three switches of the match menu.
     internal static class Options
     {
-        [Serializable] private sealed class Store { public int x=50,y=50,music=100,effects=100; public bool map=true,hints=true,lens; }
+        [Serializable] private sealed class Store { public int x=50,y=50,music=100,effects=100; public bool map=true,hints=true,lens,trail; }
         private const string Key="MechFront.Options";
         private static Store data;
         private static Store Now
@@ -29,6 +29,8 @@ namespace MechFront
         internal static bool Map=>Now.map;
         internal static bool Hints=>Now.hints;
         internal static bool Lens=>Now.lens;
+        // GameOptions.bullet_Trail. Off by default, like in the client: the rounds of others then leave no line and no mark.
+        internal static bool Trail=>Now.trail;
         internal static int Read(int row)=>row switch{0=>Now.x,1=>Now.y,2=>Now.music,_=>Now.effects};
         internal static void Set(int row,int value)
         {
@@ -38,7 +40,7 @@ namespace MechFront
         }
         internal static void Flip(int row)
         {
-            switch(row){case 0:Now.map=!Now.map;break;case 1:Now.hints=!Now.hints;break;default:Now.lens=!Now.lens;break;}
+            switch(row){case 0:Now.map=!Now.map;break;case 1:Now.hints=!Now.hints;break;case 3:Now.trail=!Now.trail;break;default:Now.lens=!Now.lens;break;}
             Save();
         }
         internal static void Restore()
@@ -109,8 +111,20 @@ namespace MechFront
         // The score sheet while a key is held. The match goes on behind it.
         internal void Peek(bool open)
         {
-            if(open==(panel==Panel.Peek))return;
-            if(open)Draw(Panel.Peek);else CloseSheet();
+            if(open!=(panel==Panel.Peek))
+            {
+                if(open)Draw(Panel.Peek);else CloseSheet();
+            }
+            if(open)Roll(Input.mouseScrollDelta.y);
+        }
+        // The pointer stays locked while the key is held, so the wheel moves the list by itself: two rows a notch.
+        internal void Roll(float notches)
+        {
+            if(notches==0 || !sheetRoot)return;
+            var list=sheetRoot.GetComponentInChildren<ScrollRect>();
+            if(!list)return;
+            float most=Mathf.Max(0,list.content.rect.height-list.viewport.rect.height);
+            list.content.anchoredPosition=new Vector2(list.content.anchoredPosition.x,Mathf.Clamp(list.content.anchoredPosition.y-notches*120,0,most));
         }
         internal void WindowInput()
         {
@@ -190,6 +204,7 @@ namespace MechFront
                 s.Put(on?"ON":"OFF",x+gap,y,106,29,()=>{Options.Flip(row);Draw(page);});
             }
             Switch("Lens Shift",-485,119,-197,Options.Lens,2);
+            Switch("Bullet Trail",-485,119,-241,Options.Trail,3);
             Switch("Mini Map:",-245,115,-197,Options.Map,0);
             Switch("Details:",-245,115,-241,Options.Hints,1);
             // Both need the server and other people. The answer is the one of the client to a vote that is not allowed.

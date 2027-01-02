@@ -367,6 +367,181 @@ int Sheet(int kills,int combo,int helped,int own,int team,int back,bool won)
 int[] sums={Sheet(3,1,1,0,0,0,false),Sheet(8,2,8,0,0,0,false),Sheet(5,1,5,0,0,1,false),Sheet(1,0,3,0,1,0,true),Sheet(7,1,5,0,1,0,true),Sheet(1,0,3,0,2,0,true)};
 Check("Scores of six pilots of the team matches",sums.SequenceEqual(new[]{36,122,91,70,141,80}),string.Join(" ",sums));
 Call(field,"Hangar");
+// What a round leaves behind, after AAmmo, AAmmoTrail, ACannon, AMechLauncher and AProjectile of the client.
+{
+ Begin("TeamBattle",2,0);
+ pilot=(Mech)Get(field,"Pilot");
+ unit=F(Get(pilot,"Unit"));
+ var effects=Get(field,"effects");
+ var effectType=effects.GetType();
+ var options=Get(T("Options"),"Now");
+ bool trail=(bool)Get(options,"trail");
+ var row=Get(pilot,"Profile");
+ var before=Get(row,"Spec");
+ var guns=((Array)Get(Get(T("Arsenal"),"All"),"guns")).Cast<object>().ToArray();
+ object Gun(int family)=>guns.First(g=>(int)Get(g,"unlockWeapon")/100==family);
+ var advance=effectType.GetMethods(flags).First(m=>m.Name=="Advance" && !m.IsStatic);
+ void Step(float seconds)=>advance.Invoke(effects,new object[]{field,seconds});
+ Near("Tracer speed",F(Get(effectType,"TracerSpeed")),366.667,.01);
+ Near("A tracer runs 110 metres in .3 seconds",F(Get(effectType,"TracerSpeed"))*F(Get(effectType,"TracerTime")),110,.01);
+ var table=new[]{(8811,21,"",""),(8812,20,"",""),(8817,19,"",""),(8820,23,"paodan_jipao","P_JipaoBomb01"),(8826,23,"paodan_jipao","P_JipaoBomb"),
+  (8813,19,"paodan_jianong","P_RpgBombHigh"),(8839,19,"paodan_jianong","P_RpgBombHigh"),(8828,19,"PaoDan_LiuDan","P_ElectricBallBOMB")};
+ Check("Every family of guns has its flash, shell and blast",table.All(r=>(int)Get(Gun(r.Item1),"Flash")==r.Item2 &&
+  (r.Item3=="" || (string)Get(Gun(r.Item1),"Shell")==r.Item3 && (string)Get(Gun(r.Item1),"Blast")==r.Item4)),table.Length+" families");
+ var lives=new List<string>();
+ foreach(string name in new[]{"P_JipaoBomb01","P_JipaoBomb","P_RpgBombHigh","P_ElectricBallBOMB","P_HuojiandanBomb","P_XuanfuBomb"})
+  foreach(var part in Resources.Load<GameObject>("Combat760/Fx/"+name).GetComponentsInChildren<ParticleSystem>(true))
+   if(part.main.startLifetime.constantMax>1.0001f)lives.Add(name+"/"+part.name);
+ Check("No blast outlives its second",lives.Count==0,string.Join(", ",lives));
+ // Shells high above the map, where nothing stops them.
+ var sky=pilot.transform.position+Vector3.up*500;
+ void Fly(object spec,bool rocket,float seconds,out Vector3 place,out int flying)
+ {
+  Call(effects,"Clear");
+  Set(row,"Spec",spec);
+  Call(effects,"Launch",pilot,sky,sky+Vector3.forward*100,rocket,null);
+  for(float t=0;t<seconds-.0001f;t+=.01f)Step(.01f);
+  var shot=((System.Collections.IList)Get(effects,"missiles")).Cast<object>().First(q=>(string)Get(q,"Shape")==(rocket?"paodan_huojiandan":(string)Get(spec,"Shell")));
+  place=(((Transform)Get(shot,"Model")).position-sky)/unit;
+  flying=(int)Get(effects,"Flying");
+ }
+ Fly(Gun(8813),false,.5f,out var at,out _);
+ double rise=.015/Math.Sqrt(1+.015*.015);
+ Near("90 mm shell after half a second, metres ahead",at.z,95/Math.Sqrt(1+.015*.015),.1);
+ Near("90 mm shell after half a second, metres above the line",at.y,rise*95-.5*9.8*.25,.01);
+ Fly(Gun(8828),false,.5f,out at,out _);
+ Check("The ball of the howitzer flies straight at 120 metres a second",Math.Abs(at.z-60)<.1 && Math.Abs(at.y)<.01,$"{at.z:0.00} ahead, {at.y:0.00} up");
+ Fly(Gun(8820),false,1.4f,out at,out int still);
+ Fly(Gun(8820),false,1.55f,out _,out int gone);
+ Check("A shell bursts by itself after a second and a half",still==1 && gone==0 && Math.Abs(at.z-420)<1,$"{at.z:0} metres at 1.4 s");
+ var carrier=Enumerable.Range(0,8).Select(c=>Call(Get(field,"Profile"),"Equipped",c)).First(q=>(int)Get(q,"skillType")==2);
+ Fly(carrier,true,.5f,out at,out _);
+ Near("Rocket after half a second",at.magnitude,75,.2);
+ // Marks and tracers of a shotgun, from the cockpit and from another mech.
+ int Holes()=>((Array)Get(effects,"holes")).Cast<object>().Count(h=>(float)h.GetType().GetField("Item2").GetValue(h)>0);
+ var shotgun=Gun(8817);
+ int pellets=(int)Get(shotgun,"bulletPerShoot");
+ Call(effects,"Clear");
+ Set(row,"Spec",shotgun);
+ Set(options,"trail",true);
+ var eyes=((Camera)Get(field,"eye")).transform;
+ eyes.rotation=Quaternion.LookRotation(pilot.transform.forward+Vector3.down*.25f);
+ Call(field,"FireRound",pilot,eyes.position,eyes.forward,0f);
+ int marks=Holes(),own=(int)Get(effects,"Tracers");
+ Check("Six of the pellets of a shotgun leave a mark",marks==6 && pellets>6,$"{marks} of {pellets}");
+ Check("The own gun shows no tracers in the cockpit",own==0,own.ToString());
+ var other=((System.Collections.IEnumerable)Get(field,"units")).Cast<Mech>().First(u=>u!=pilot);
+ var theirs=Get(other,"Profile");
+ var old=Get(theirs,"Spec");
+ Set(theirs,"Spec",shotgun);
+ Call(effects,"Clear");
+ Call(field,"FireRound",other,(Vector3)Get(other,"Eye"),other.transform.forward,0f);
+ int seen=(int)Get(effects,"Tracers");
+ Set(options,"trail",false);
+ Call(effects,"Clear");
+ Call(field,"FireRound",other,(Vector3)Get(other,"Eye"),other.transform.forward,0f);
+ int hidden=(int)Get(effects,"Tracers")+Holes();
+ Check("Another mech draws up to six tracers when the option asks for them",seen>0 && seen<=6,seen.ToString());
+ Check("Without the option the rounds of others leave nothing",hidden==0,hidden.ToString());
+ Set(theirs,"Spec",old);
+ Set(row,"Spec",before);
+ Set(options,"trail",trail);
+ Call(effects,"Clear");
+ Call(field,"Hangar");
+}
+// Skills that the pilot ends at will, and mines.
+{
+ object Suited(int kind)
+ {
+  var skill=((Array)Get(Get(T("UpgradeGear"),"All"),"skills")).Cast<object>().First(q=>(int)Get(q,"skillType")==kind);
+  var suit=((Array)Get(Get(T("Archive49"),"Data"),"fits")).Cast<object>().First(q=>(int)Get(q,"tier")==(int)Get(skill,"skillTier"));
+  return Call(suit,"WithSkill",skill);
+ }
+ Begin("TeamBattle",2,0);
+ pilot=(Mech)Get(field,"Pilot");
+ unit=F(Get(pilot,"Unit"));
+ var row=Get(pilot,"Profile");
+ var before=Get(row,"Spec");
+ foreach(var (kind,label) in new[]{(4,"Camouflage"),(1,"Flight"),(3,"Shield")})
+ {
+  Call(pilot,"Respawn",true);
+  Set(pilot,"protection",0f);
+  Set(row,"Spec",Suited(kind));
+  Set(pilot,"Energy",1f);
+  bool began=(bool)Call(pilot,"Special") && (bool)Get(pilot,"SkillActive");
+  for(int i=0;i<30;i++)Drive(Vector3.zero);
+  float left=F(Get(pilot,"Energy"));
+  bool ended=(bool)Call(pilot,"Special") && !(bool)Get(pilot,"SkillActive");
+  Check(label+" ends at the second press and keeps its energy",began && ended && F(Get(pilot,"Energy"))==left && left>.3f,$"{left:0.00} left");
+  Set(pilot,"Energy",1f);
+  Check(label+" can start again at once",(bool)Call(pilot,"Special") && (bool)Get(pilot,"SkillActive"),"");
+  Call(pilot,"StopSkill");
+ }
+ // Mines under the crosshair.
+ Call(pilot,"Respawn",true);
+ var miner=Suited(7);
+ Set(row,"Spec",miner);
+ var effects=Get(field,"effects");
+ var eyes=pilot.transform.position+Vector3.up*4.6f*unit;
+ Vector3 Down(float metres,Vector3 way)=>(way*metres*unit+Vector3.down*4.6f*unit).normalized;
+ Vector3 open=Enumerable.Range(0,36).Select(a=>Quaternion.Euler(0,a*10,0)*Vector3.forward)
+  .OrderByDescending(d=>Physics.Raycast(eyes+Vector3.down*3*unit,d,out var w,60*unit,1<<10)?w.distance:60*unit).First();
+ var laid=(System.Collections.IList)Get(field,"deployments");
+ laid.Clear();
+ Call(field,"Deploy",pilot,eyes,Down(12,open));
+ var own=((Transform)Get(laid[0],"model"));
+ float away=Vector3.ProjectOnPlane(own.position-eyes,Vector3.up).magnitude/unit;
+ Check("A mine goes to the floor under the crosshair",Math.Abs(away-12)<1.6,$"{away:0.0} metres for 12");
+ var probe=field.GetType().GetMethod("Installs",flags);
+ Check("Nothing to install on a wall or in the air",!(bool)probe.Invoke(field,new object[]{pilot,eyes,Vector3.up,null}) && !(bool)probe.Invoke(field,new object[]{pilot,eyes,Down(40,open),null}),"up, and 40 metres away");
+ var enemy=((System.Collections.IEnumerable)Get(field,"units")).Cast<Mech>().First(u=>!Get(u,"Team").Equals(Get(pilot,"Team")));
+ var theirs=Get(enemy,"Profile");
+ var old=Get(theirs,"Spec");
+ Set(theirs,"Spec",miner);
+ Call(field,"Deploy",enemy,eyes,Down(16,open));
+ var foreign=(Transform)Get(laid[1],"model");
+ Check("Own mines carry green lamps, enemy mines red ones",own.Find("Own mine") && foreign.Find("Enemy mine"),"");
+ own.gameObject.SetActive(true);foreign.gameObject.SetActive(true);
+ var shoot=field.GetType().GetMethod("ShootMines",flags);
+ void At(Transform mine)=>shoot.Invoke(field,new object[]{pilot,eyes,(mine.position-eyes).normalized,Vector3.Distance(eyes,mine.position)});
+ At(own);
+ bool kept=laid.Count==2;
+ At(foreign);
+ Check("A round clears an enemy mine and spares the own one",kept && laid.Count==1 && Get(laid[0],"owner")==(object)pilot,laid.Count+" left");
+ Set(theirs,"Spec",old);
+ // Six floating grenades anywhere in the upper half of a ball of five metres.
+ laid.Clear();
+ Set(row,"Spec",Suited(6));
+ Call(field,"Deploy",pilot,eyes,open);
+ var spots=laid.Cast<object>().Select(d=>(((Transform)Get(d,"model")).position-pilot.transform.position)/unit).ToArray();
+ Check("Floating grenades spread within five metres",spots.Length==6 && spots.All(v=>v.magnitude<5.5f && v.y>=-.05f),string.Join(" ",spots.Select(v=>v.magnitude.ToString("0.0"))));
+ // Shells fly to the crosshair however wide it has opened.
+ Call(effects,"Clear");
+ Set(row,"Spec",((Array)Get(Get(T("Arsenal"),"All"),"guns")).Cast<object>().First(g=>(int)Get(g,"unlockWeapon")/100==8828));
+ var ways=new List<Vector3>();
+ for(int i=0;i<4;i++)Call(field,"FireRound",pilot,eyes,open,40f);
+ foreach(var shot in (System.Collections.IList)Get(effects,"missiles"))if(F(Get(shot,"Left"))>0)ways.Add(((Vector3)Get(shot,"Velocity")).normalized);
+ Check("Shells do not scatter",ways.Count==4 && ways.All(v=>Vector3.Angle(v,ways[0])<.01f),ways.Count+" shells");
+ Call(effects,"Clear");
+ Set(row,"Spec",before);
+ Call(field,"Hangar");
+}
+// The wheel brings the other team into the score sheet.
+{
+ Begin("TeamBattle",2,0);
+ var hud=Get(field,"hud");
+ Call(hud,"Peek",true);
+ var list=((RectTransform)Get(hud,"sheetRoot")).GetComponentInChildren<UnityEngine.UI.ScrollRect>();
+ float top=list.content.anchoredPosition.y,most=list.content.rect.height-list.viewport.rect.height;
+ Call(hud,"Roll",-1f);
+ float notch=list.content.anchoredPosition.y;
+ for(int i=0;i<6;i++)Call(hud,"Roll",-1f);
+ float end=list.content.anchoredPosition.y;
+ for(int i=0;i<9;i++)Call(hud,"Roll",1f);
+ Check("The wheel moves the score sheet from team to team",top==0 && notch==120 && Math.Abs(end-most)<.5f && most>270 && list.content.anchoredPosition.y==0,$"{notch:0} a notch, {end:0} of {most:0}");
+ Call(hud,"Peek",false);
+ Call(field,"Hangar");
+}
 log.Add($"{log.Count(x=>x.StartsWith("PASS"))} passed, {failed} failed");
 File.WriteAllLines(Path.GetFullPath("../MechanicsChecks.txt"),log);
 string.Join("\n",log)

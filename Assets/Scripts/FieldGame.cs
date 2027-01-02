@@ -659,8 +659,6 @@ namespace MechFront
             bool armed=ReadyTime<=0;
             if(!armed && arena.Doors==null)move=Vector3.zero;
             bool leap=Input.GetKeyDown(KeyCode.LeftShift) || Input.GetKeyDown(KeyCode.RightShift);
-            // The three buttons of the mech answer with a dull click, whether the mech obeys or not.
-            if(leap || armed && (Input.GetKeyDown(KeyCode.Q) || Pilot.HasBlade && Input.GetKeyDown(KeyCode.F)))Tap("ui_press");
             if(leap && Pilot.Floating)Announce("Floating, unable to boost up",1.6f);
             else if(leap && Pilot.Guarding)Announce("Shielding, unable to boost up",1.6f);
             Pilot.Drive(move, yaw, pitch, leap, Input.GetMouseButton(1), dt);
@@ -681,7 +679,9 @@ namespace MechFront
             }
             if (Input.GetKeyDown(KeyCode.Q) || Input.GetMouseButtonDown(1))
             {
-                if(Pilot.Special())Deploy(Pilot,from,aim);
+                if(!Pilot.SkillActive && Pilot.Profile.Spec.skillType==7 && !Installs(Pilot,from,aim,out _))
+                    Announce("Unable to install or out of range",1.6f);
+                else if(Pilot.Special())Deploy(Pilot,from,aim);
                 // The client words this notice for every jet.
                 else if(Pilot.Boosting && Pilot.Profile.Spec.skillType==1)Announce("Painting, unable to launch",1.6f);
             }
@@ -704,7 +704,7 @@ namespace MechFront
             else if(Physics.Raycast(Pilot.Center,aim,out var wall,Pilot.Profile.Spec.bladeReach*Pilot.Unit,1<<10,QueryTriggerInteraction.Ignore))
             {
                 Sound("mechk_hitwall",.01f);
-                effects.Contact(wall.point+wall.normal*.05f,FieldEffects.Surface.Blade);
+                effects.Contact(wall.point+wall.normal*.05f,FieldEffects.Surface.Blade,Pilot.Center);
             }
         }
         internal void Swing(Mech source,Vector3 aim)
@@ -719,7 +719,7 @@ namespace MechFront
                 if(!target.Alive || target.Protected || target.Team==source.Team ||
                     !Reach(source,target.transform.position,target.Eye,aim,out var part))continue;
                 connected=true;
-                effects.Contact(target.Center,target.Armor>0?FieldEffects.Surface.Plate:FieldEffects.Surface.Hull);
+                Flinch(target,target.Center,origin,target.Blocks(origin,target.Center));
                 HurtMech(source,target,new Hit{Live=source.BladePower,Through=spec.BladeThrough,By=Means.Blade,
                     Part=target.Blocks(origin,target.Center)?HitPart.Shield:part,From=origin});
                 break;
@@ -730,7 +730,7 @@ namespace MechFront
                     !Reach(source,target.transform.position,target.Center,aim,out var part))continue;
                 connected=true;
                 HurtTurret(source,target,new Hit{Live=source.BladePower,Through=spec.BladeThrough,Part=part,From=origin});
-                effects.Contact(target.Center,FieldEffects.Surface.Hull);
+                effects.Contact(target.Center,FieldEffects.Surface.Hull,origin);
                 break;
             }
             if(source.Pilot)BladeContact(connected,aim);
@@ -826,15 +826,17 @@ namespace MechFront
                 deployments.Add(item);
                 return;
             }
-            var at=Arena.Floor(owner.transform.position+owner.transform.forward*1.7f);
+            if(!Installs(owner,from,aim,out var at))at=Arena.Floor(owner.transform.position+owner.transform.forward*1.7f);
             item.model=FieldArt.Node(arena.Root,"Proximity mine",at);
             item.delay=.7f;
             var original=art.Models.Equipment(item.model,"RW_Mine_A01");
-            original.localScale=Vector3.one*.72f;
+            // Mine.minescale is 1.
+            original.localScale=Vector3.one*owner.Unit;
             original.localRotation=Quaternion.Euler(-90,0,0);
-            original.localPosition=Vector3.up*.07f;
+            original.localPosition=Vector3.up*(.1f*owner.Unit);
             // Hand off the device to the floor when the pilot finishes the placement animation.
             item.place=owner.SwitchLeft;
+            Mark(item);
             item.model.gameObject.SetActive(false);
             int count=0;
             for(int i=deployments.Count-1;i>=0;i--)
@@ -847,6 +849,75 @@ namespace MechFront
             }
             deployments.Add(item);
             sounds.Skill(owner,"mine_install");
+        }
+
+        // AMine.CanDistribute and Distribute: the mine goes to the floor under the crosshair, up to Mine.install = 25
+        // metres away. Mine.mineDistribution moves it by up to a metre.
+        private const float InstallRange=25;
+        private bool Installs(Mech owner,Vector3 from,Vector3 aim,out Vector3 spot)
+        {
+            spot=default;
+            if(!Physics.Raycast(from,aim,out var floor,InstallRange*owner.Unit,1<<10,QueryTriggerInteraction.Ignore) || floor.normal.y<=.9f)return false;
+            var drift=UnityEngine.Random.insideUnitSphere*(owner.Profile.Spec.mineDistribution*owner.Unit);
+            drift.y=0;
+            spot=Physics.Linecast(floor.point+Vector3.up*.3f,floor.point+drift+Vector3.up*.3f,1<<10,QueryTriggerInteraction.Ignore)?floor.point:Arena.Floor(floor.point+drift);
+            return true;
+        }
+        // AMine.OnSideChanged hangs the green lamps P_Mine on the mines of the own side and nothing on the others. The red
+        // lamps of the enemy are an addition of this version, asked for by its player.
+        private void Mark(Deployment item)
+        {
+            bool ours=item.owner.Team==Pilot.Team;
+            var lamp=Effects.Make("P_Mine",item.model,0);
+            lamp.name=ours?"Own mine":"Enemy mine";
+            // The lamps must clear the rim of the plate. Its mesh came without the place it has in the original prefab.
+            bool plate=item.spec.skillType==7;
+            lamp.localScale=Vector3.one*(item.owner.Unit*(plate?1.35f:1));
+            lamp.localPosition=Vector3.up*(plate?.12f*item.owner.Unit:0);
+            if(ours)return;
+            foreach(var part in lamp.GetComponentsInChildren<Renderer>(true))
+            {
+                if(!hostile.TryGetValue(part.sharedMaterial,out var red))
+                {
+                    red=new Material(part.sharedMaterial);
+                    Color tint=red.GetColor("_TintColor");
+                    red.SetColor("_TintColor",new Color(Mathf.Max(tint.r,tint.g),Mathf.Min(tint.r,tint.g)*.5f,tint.b*.4f,tint.a));
+                    hostile[part.sharedMaterial]=red;
+                }
+                part.sharedMaterial=red;
+            }
+        }
+        private readonly Dictionary<Material,Material> hostile=new();
+
+        // AHPItem: mines are things with health, so guns can clear them. The server keeps the number. Here one hit does.
+        private const float MineGirth=.7f;
+        private void Disarm(Deployment item)
+        {
+            var at=item.model.position;
+            effects.Blast(at,item.spec.SkillBlast);
+            SoundAt(item.spec.skillType==6?"float_blast":"mine_blast",at);
+            Destroy(item.model.gameObject);
+            deployments.Remove(item);
+        }
+        private bool Mined(Deployment item,Team side)=>item.model && item.model.gameObject.activeSelf && item.spec.skillType is 6 or 7 && item.owner.Team!=side;
+        private void ShootMines(Mech shooter,Vector3 from,Vector3 ray,float reach)
+        {
+            for(int i=deployments.Count-1;i>=0;i--)
+            {
+                var item=deployments[i];
+                if(!Mined(item,shooter.Team))continue;
+                Vector3 to=item.model.position+Vector3.up*.05f-from;
+                float along=Vector3.Dot(to,ray);
+                // A mine on the floor still counts when the round ends on the floor right beside it.
+                if(along<0 || along>reach+MineGirth*shooter.Unit || (to-ray*along).magnitude>MineGirth*shooter.Unit)continue;
+                Disarm(item);
+                return;
+            }
+        }
+        private void BlastMines(Mech owner,Vector3 at,float radius)
+        {
+            for(int i=deployments.Count-1;i>=0;i--)
+                if(i<deployments.Count && Mined(deployments[i],owner.Team) && (deployments[i].model.position-at).sqrMagnitude<radius*radius)Disarm(deployments[i]);
         }
 
         private void DeployFloating(Mech owner,SuitSpec spec)
@@ -862,17 +933,22 @@ namespace MechFront
             }
             for(int i=0;i<quantity;i++)
             {
-                Vector3 radial=Quaternion.Euler(0,360f*i/quantity,0)*owner.transform.forward;
-                float radius=spec.mineDistribution*owner.Unit;
-                if(Physics.Raycast(owner.Center,radial,out var wall,radius,1<<10,QueryTriggerInteraction.Ignore))
-                    radius=Mathf.Max(0,wall.distance-.45f);
-                var at=owner.Center+radial*radius;
+                // Anywhere in the upper half of a ball around the feet.
+                Vector3 place=UnityEngine.Random.insideUnitSphere*(spec.mineDistribution*owner.Unit);
+                place.y=Mathf.Abs(place.y)+.3f;
+                Vector3 centre=owner.transform.position;
+                float radius=place.magnitude;
+                if(Physics.Raycast(centre+Vector3.up*.3f,place/radius,out var wall,radius,1<<10,QueryTriggerInteraction.Ignore))
+                    radius=Mathf.Max(0,wall.distance-.45f*owner.Unit);
+                var at=centre+place.normalized*radius;
                 Transform pod=FieldArt.Node(arena.Root,"Floating grenade",at);
                 var mesh=art.Models.Equipment(pod,spec.skillGen==2?"RW_Floating_A02":"RW_Floating_A01");
-                mesh.localScale=Vector3.one*.55f;
+                mesh.localScale=Vector3.one*owner.Unit;
+                var grenade=new Deployment{owner=owner,spec=spec,model=pod,place=owner.SwitchLeft,
+                    left=spec.maintain,delay=owner.SwitchLeft,aim=at,remaining=i};
+                Mark(grenade);
                 pod.gameObject.SetActive(false);
-                deployments.Add(new Deployment{owner=owner,spec=spec,model=pod,place=owner.SwitchLeft,
-                    left=spec.maintain,delay=owner.SwitchLeft,aim=at,remaining=i});
+                deployments.Add(grenade);
             }
             sounds.Skill(owner,"float_install");
         }
@@ -947,7 +1023,7 @@ namespace MechFront
                 }
                 if(!nearest)continue;
                 SoundAt(spec.skillType==6?"float_blast":"mine_blast",at);
-                Explosion(owner,at,null,spec.skillPower,spec.skillMin,spec.skillRadius,at,Means.Skill,spec.Ability.emp);
+                Explosion(owner,at,null,spec.skillPower,spec.skillMin,spec.skillRadius,at,Means.Skill,spec.SkillBlast,spec.Ability.emp);
                 Destroy(item.model.gameObject);
                 deployments.RemoveAt(i);
             }
@@ -969,6 +1045,8 @@ namespace MechFront
             hitFlash=HitMark;
             coreHit=critical;
             hud.DamageNumber(damage,critical,at);
+            // Role.metal is 1 for every machine of the raid.
+            effects.Contact(at,FieldEffects.Surface.Metal,eye.transform.position);
         }
 
         internal void RaidTrace(bool secondary,Vector3 target,System.Action onImpact)
@@ -978,7 +1056,8 @@ namespace MechFront
             if(secondary || Pilot.Profile.Spec.shellSpeed>0)effects.Launch(Pilot,start,target,secondary,onImpact);
             else
             {
-                if(Rule.bulletTrack!=0)effects.Trace(start,target,Team.Blue,true);
+                Vector3 from=eye.transform.position;
+                Picture(Pilot,from,(target-from).normalized,start,Pilot.Profile.Spec.FlightRange(Pilot.Unit));
                 onImpact();
             }
             if(!secondary)kick.Shot(Pilot.Profile.Spec.Arms,Pilot.Profile.Spec.shootSpeed);
@@ -1251,24 +1330,25 @@ namespace MechFront
             var spec=shooter.Profile.Spec;
             Vector3 muzzle=Origin(shooter,from,false);
             if(shooter.Pilot)view.Shot(false);
-            else if((muzzle-from).sqrMagnitude>.02f)effects.Fire(muzzle,false);
+            else if((muzzle-from).sqrMagnitude>.02f)effects.Fire(muzzle,aim,spec.Flash);
             Vector2 centre=UnityEngine.Random.insideUnitCircle*spread;
             for(int i=0;i<spec.bulletPerShoot;i++)
             {
                 Vector3 ray=Bend(aim,spec.bulletPerShoot>1?centre+Pellet(i,spec.bulletPerShoot,spec.Arms.grape):centre);
-                Vector3 end=Sight(shooter,from,ray,spec.FlightRange(shooter.Unit));
                 if(spec.shellSpeed>0)
                 {
-                    effects.Launch(shooter,muzzle,end,false);
+                    // ACannon.GetSendDir: shells do not scatter. They fly to the scene under the crosshair, or to the point
+                    // a hundred metres ahead.
+                    float far=100*shooter.Unit;
+                    effects.Launch(shooter,muzzle,Physics.Raycast(from,aim,out var scene,far,1<<10,QueryTriggerInteraction.Ignore)?scene.point:from+aim*far,false);
                     continue;
                 }
+                Vector3 end=Sight(shooter,from,ray,spec.FlightRange(shooter.Unit));
+                ShootMines(shooter,from,ray,Vector3.Distance(from,end));
+                if(i<FieldEffects.TracersPerShot)Picture(shooter,from,ray,muzzle,spec.FlightRange(shooter.Unit));
                 Vector3 delta=end-muzzle;
                 if(CombatTrace.Attack(muzzle,delta.normalized,delta.magnitude+.04f,shooter,out var hit))
-                {
-                    end=hit.point;
-                    Impact(shooter,hit,from,spec,shooter.Profile.ShotDamage);
-                }
-                if(Rule.bulletTrack!=0)effects.Trace(muzzle,end,shooter.Team,shooter.Pilot);
+                    Impact(shooter,hit,from,spec);
             }
             if(shooter.Pilot)
             {
@@ -1277,19 +1357,48 @@ namespace MechFront
             sounds.Shot(shooter,spec.shot);
         }
 
-        internal void Impact(Mech shooter,RaycastHit hit,Vector3 from,SuitSpec spec,float damage)
+        // AAmmo.Trigger, the visible half of a round. It searches the scene alone, as far as the gun reaches, so the
+        // wall behind a mech is marked even when the mech took the round. Rounds of others are drawn when the option asks
+        // for them and they land in view within a hundred metres. Only they have tracers, never those of the cockpit.
+        private void Picture(Mech shooter,Vector3 from,Vector3 ray,Vector3 muzzle,float range)
         {
-            if(spec.maxDamage>0)
-            {
-                // Shells carry their whole effect in the explosion. Recorded cannon hits never touch the armour bar.
-                Explosion(shooter,hit.point,hit.collider,spec.maxDamage,spec.minDamage,spec.blastRange,from,Means.Gun);
-                // Cannons fire shells of the second kind, howitzers and automatic guns those of the first.
-                SoundAt(spec.shellType==2?"cannon_blast":"autocannon_blast",hit.point);
-                return;
-            }
+            if(!shooter.Pilot && !Options.Trail)return;
+            float reach=FieldEffects.TracerReach*shooter.Unit;
+            var view=eye.transform;
+            bool Seen(Vector3 point)=>Vector3.Dot(view.forward,point-view.position)>0 && (point-view.position).sqrMagnitude<reach*reach;
+            bool met=Physics.Raycast(from,ray,out var wall,range,1<<10,QueryTriggerInteraction.Ignore);
+            if(met && (shooter.Pilot || Seen(wall.point)) &&
+                !Physics.Linecast(wall.point+wall.normal*.03f,view.position,1<<10,QueryTriggerInteraction.Ignore))effects.Scar(wall.point,wall.normal);
+            if(shooter.Pilot || met && Vector3.Dot(ray,wall.point-muzzle)<0)return;
+            effects.Trace(muzzle,from+ray*reach);
+        }
+
+        private void Impact(Mech shooter,RaycastHit hit,Vector3 from,SuitSpec spec)
+        {
             float fade=spec.Fade(Vector3.Distance(from,hit.point)/shooter.Unit);
             var arms=spec.Arms;
-            Strike(shooter,hit,from,new Hit{Live=damage*fade,Blast=arms.bomb*fade,Through=arms.through,From=from});
+            Strike(shooter,hit,from,new Hit{Live=shooter.Profile.ShotDamage*fade,Blast=arms.bomb*fade,Through=arms.through,From=from});
+        }
+        // A shell or a rocket bursts, on something or at the end of its fuse.
+        internal void Impact(Mech owner,Vector3 at,Collider contact,Vector3 from,SuitSpec spec,bool rocket)
+        {
+            if(!owner)return;
+            if(rocket)
+            {
+                SoundAt("rocket_bomb",at);
+                Explosion(owner,at,contact,spec.skillPower,spec.skillMin,spec.skillRadius,from,Means.Skill,spec.SkillBlast);
+                return;
+            }
+            // Shells carry their whole effect in the explosion. Recorded cannon hits never touch the armour bar.
+            Explosion(owner,at,contact,spec.maxDamage,spec.minDamage,spec.blastRange,from,Means.Gun,spec.Blast);
+            // Field guns fire shells of the second kind, howitzers and automatic guns those of the first.
+            SoundAt(spec.shellType==2?"cannon_blast":"autocannon_blast",at);
+        }
+        // TipInjure: the picture of a blow on anybody but the pilot.
+        private void Flinch(Mech victim,Vector3 at,Vector3 from,bool stopped)
+        {
+            if(victim==Pilot)return;
+            effects.Contact(at,stopped?FieldEffects.Surface.Shield:victim.Armor>=1?FieldEffects.Surface.Plate:FieldEffects.Surface.Hull,from);
         }
 
         // A round of a mech or of its turret arrives at a collider.
@@ -1297,11 +1406,11 @@ namespace MechFront
         {
             var at=hit.point+hit.normal*.035f;
             var turret=hit.collider.GetComponent<Turret>();
-            if(turret){effects.Contact(at,FieldEffects.Surface.Hull);HurtTurret(shooter,turret,strike);return;}
+            if(turret){if(turret.Team!=shooter.Team)effects.Contact(at,FieldEffects.Surface.Hull,from);HurtTurret(shooter,turret,strike);return;}
             var victim=hit.collider.GetComponentInParent<Mech>();
-            if(!victim || victim.Team==shooter.Team || victim.Protected){effects.Contact(at,FieldEffects.Surface.Scene);return;}
+            if(!victim || victim.Team==shooter.Team || victim.Protected)return;
             strike.Part=victim.Blocks(from,hit.point)?HitPart.Shield:Section(hit.collider,victim,hit.point);
-            effects.Contact(at,strike.Part==HitPart.Shield || victim.Armor>0?FieldEffects.Surface.Plate:FieldEffects.Surface.Hull);
+            Flinch(victim,at,from,strike.Part==HitPart.Shield);
             HurtMech(shooter,victim,strike);
             if(strike.Part==HitPart.Head && shooter.Pilot)coreHit=true;
         }
@@ -1310,17 +1419,13 @@ namespace MechFront
         private static HitPart Section(Collider collider,Mech victim,Vector3 point)=>
             collider.gameObject.layer==HitVolumes.MechLayer?Hit.Locate(collider.transform.parent.name):victim.Facing(point);
 
-        internal void Detonate(Mech owner,Vector3 at,Collider contact,SuitSpec spec,Vector3 from)
-        {
-            if(!owner || !contact)return;
-            SoundAt("rocket_bomb",at);
-            Explosion(owner,at,contact,spec.skillPower,spec.skillMin,spec.skillRadius,from,Means.Skill);
-        }
-
-        private void Explosion(Mech owner,Vector3 at,Collider contact,float power,float minimum,float radius,Vector3 from,Means by,float drain=0)
+        private void Explosion(Mech owner,Vector3 at,Collider contact,float power,float minimum,float radius,Vector3 from,Means by,string look,float drain=0)
         {
             radius*=owner.Unit;
-            Burst(at,radius*.9f);
+            // PresentBlast leaves out whatever is not within two hundred metres ahead.
+            Vector3 way=at-eye.transform.position;
+            if(way.sqrMagnitude<200*200*owner.Unit*owner.Unit && Vector3.Dot(way,eye.transform.forward)>-radius)effects.Blast(at,look);
+            if(by!=Means.Skill || look=="P_HuojiandanBomb")BlastMines(owner,at,radius);
             var direct=contact?contact.GetComponentInParent<Mech>():null;
             int kills=owner.Kills;
             foreach(var target in units)
@@ -1333,6 +1438,8 @@ namespace MechFront
                 if(!struck && (distance>=radius ||
                     Physics.Linecast(at+(target.Center-at).normalized*.15f,target.Center,1<<10,QueryTriggerInteraction.Ignore)))continue;
                 bool stopped=target.Blocks(struck?from:at,struck?at:target.Center);
+                // Without a part the client shows the blow three metres above the ground.
+                Flinch(target,target.transform.position+Vector3.up*(3*owner.Unit),at,stopped);
                 HurtMech(owner,target,new Hit{Blast=Mathf.Lerp(power,minimum,distance/Mathf.Max(.01f,radius)),Drain=drain,From=from,By=by,
                     Part=stopped?HitPart.Shield:struck?Section(contact,target,at):target.Facing(at)});
             }
@@ -1445,7 +1552,8 @@ namespace MechFront
         // AudioEffects.AudioSystem: the announcer stands at the origin of the map and is lost in the distance.
         internal void Call(string name)=>sounds.At(name,Arena.Crier(Stage),Pilot.Unit,1,500,true);
         internal void Tap(string name,float level=1,float pitch=1)=>sounds.Tap(name,level,pitch);
-        internal void Burst(Vector3 at,float radius,float most=4.3f)=>effects.Blast(at,radius,most);
+        internal void Burst(Vector3 at,float radius,float most=4.3f)=>effects.Grenade(at,radius,most);
+        internal void Burst(Vector3 at,string name)=>effects.Blast(at,name);
 
         internal void Announce(string message,float duration=2.4f)=>Notify(message,duration);
         internal void Post(string message)=>hud.Post(message);

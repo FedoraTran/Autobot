@@ -26,14 +26,14 @@ namespace MechFront
         private readonly Dictionary<string,Armory.Arm> arms=new();
         private readonly Dictionary<string,MeshRenderer> rooms=new();
         private readonly Dictionary<string,CabinScreen> screens=new();
-        private readonly Transform shield,spark,field,slash;
-        private readonly MeshRenderer sparkSurface;
+        private readonly Transform shield,field,slash;
+        // MuzzleFlash_FP_19 to 23, made when a gun first needs them.
+        private readonly Dictionary<int,Stamp> flashes=new();
         private Armory.Arm gun,pod,sword;
         private MeshRenderer room;
         private CabinScreen screen;
         private bool away,guarding,hot,slashing,dashing;
-        private float flash,lift;
-        private int flashFrame;
+        private float lift;
 
         private readonly MaterialPropertyBlock paint=new(),glow=new();
         private readonly Vector4[] probe=new Vector4[7];
@@ -65,14 +65,6 @@ namespace MechFront
             Lens=Layer("Weapon camera",Armory.HandLayer,50,1);
             window=Layer("Cabin camera",CabinLayer,45,2);
             shield=ShieldArt.Build(art,Rack);
-            spark=GameObject.CreatePrimitive(PrimitiveType.Quad).transform;
-            spark.name="Muzzle flash";
-            spark.SetParent(Rack,false);
-            Object.Destroy(spark.GetComponent<Collider>());
-            sparkSurface=spark.GetComponent<MeshRenderer>();
-            sparkSurface.sharedMaterial=art.FlashSheet;
-            sparkSurface.shadowCastingMode=ShadowCastingMode.Off;
-            sparkSurface.enabled=false;
             // One prefab of the pack holds the arc of light that the Melee table lists for every sword.
             foreach(var (_,_,part) in Effects.Fit("RW_Dao01_A01_HeavyShock",Rack,Armory.HandLayer,_=>Rack))slash=part;
             Effects.Show(slash,false);
@@ -126,10 +118,11 @@ namespace MechFront
             sword=Arm(Armory.Sword(spec).view);
             shield.gameObject.SetActive(false);
             field.gameObject.SetActive(false);
-            sparkSurface.enabled=false;
+            foreach(var flash in flashes.Values)flash.Clear();
             Effects.Show(slash,false);
             away=guarding=hot=slashing=dashing=false;
-            flash=lift=0;
+            lift=0;
+            kind=spec.Flash;
             cell=-1;
             gun.Show(true);
             gun.Play("TakeIn");
@@ -157,23 +150,15 @@ namespace MechFront
             if(arm==null)return;
             // Rounds fired while the gun is still coming in do not interrupt that movement.
             if(arm.Playing!="TakeIn" || arm.Done)arm.Play(guarding && !special && arm.Has("Fire_HSL")?"Fire_HSL":"Fire");
-            flash=.066f;
-            flashFrame++;
-            Place(arm);
-        }
-        private void Place(Armory.Arm arm)
-        {
-            // The flash sits behind the front ring of the barrels and faces the lens.
+            int look=special?22:kind;
+            if(!flashes.TryGetValue(look,out var flash))flashes[look]=flash=new Stamp("MuzzleFlash_FP_"+look,Rack,1,Armory.HandLayer);
             var at=arm.Flash?arm.Flash:arm.Fire;
-            float depth=Mathf.Max(.2f,Lens.transform.InverseTransformPoint(at.position).z);
-            spark.position=at.position;
-            spark.rotation=Lens.transform.rotation*Quaternion.Euler(0,0,flashFrame*137.5f);
-            spark.localScale=Vector3.one*(depth*(arm==pod?.36f:.235f));
-            int tile=flashFrame%4;
-            glow.Clear();
-            glow.SetVector("_MainTex_ST",new Vector4(.5f,.5f,tile%2*.5f,tile/2*.5f));
-            sparkSurface.SetPropertyBlock(glow);
+            // The recorded flashes keep their size on the screen, whatever the length of the barrel.
+            flash.Node.localScale=Vector3.one*(Mathf.Max(.2f,Lens.transform.InverseTransformPoint(at.position).z)/FlashDepth);
+            flash.At(at.position,Lens.transform.rotation);
         }
+        private const float FlashDepth=1.2f;
+        private int kind;
 
         // The muzzle on the screen, moved to the matching depth of the world camera. Tracers start there.
         internal Vector3 Origin(bool special)
@@ -255,10 +240,6 @@ namespace MechFront
             // the arm once the gun is in place.
             Raise(guarding && !away,dt);
             Cover(pilot.Guarding && !away,dt);
-            flash=Mathf.Max(0,flash-dt);
-            var source=salvo>=0?pod:gun;
-            sparkSurface.enabled=flash>0 && source!=null && source.Root.gameObject.activeSelf;
-            if(sparkSurface.enabled)Place(source);
             Shade(pilot);
         }
 

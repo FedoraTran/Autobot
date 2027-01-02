@@ -1,0 +1,31 @@
+MECH FRONT 0.16.0, 02/01/2027
+=============================
+
+ĐƯỜNG ĐẠN
+- Pháo 90 và 120 mm: đạn bay vồng rồi rơi, kéo vệt khói trắng. Lựu pháo bắn ra quả cầu điện.
+- Đạn pháo bay đúng tâm ngắm, không tản.
+- Súng của mình không có vệt sáng, như buồng lái gốc. Vệt đạn của mech khác bật ở Esc > RECORD > Bullet Trail,
+  mặc định tắt như bản gốc.
+
+TRÚNG ĐẠN VÀ VỤ NỔ
+- Ba kiểu trúng khác nhau: gai lửa và khói trên tường, lưới lục giác xanh trên giáp, mưa tia lửa trên thân máy.
+- Mỗi viên đạn để lại dấu trên tường hay nền phía sau mục tiêu.
+- Mỗi họ súng một vụ nổ và một kiểu lửa nòng riêng. Mỗi vụ nổ tồn tại đúng một giây.
+
+KỸ NĂNG
+- Tàng hình, bay và khiên tắt ngay khi bấm lần hai, giữ lại năng lượng còn dư.
+- Mìn đất đặt tới nền đang ngắm, xa nhất 25 m. Mìn bay rải ngẫu nhiên quanh máy.
+- Mìn ta có đèn xanh, mìn địch có đèn đỏ. Bắn hoặc cho nổ gần là phá được mìn địch.
+- Bỏ tiếng "tích" khi dùng phản lực, kỹ năng và kiếm.
+- Giữ Tab rồi lăn chuột để xem điểm của đội địch.
+
+KIỂM TRA
+- Verification-0.16.0.txt: 325 mục đạt, không mục nào hỏng, không lỗi trong bảng điều khiển.
+- 11 trận máy trọn vẹn trên mọi bản đồ, không trận nào kẹt.
+- Bản build thử tự chơi mọi menu, sáu trận và trọn nhiệm vụ rồng theo thời gian thực trong cửa sổ
+  1600 x 900: khoảng 235 hình mỗi giây, không lỗi.
+
+CÒN KHÁC BẢN GỐC
+- Các gói hiệu ứng đạn không còn, nên dựng lại từ ảnh gốc và khung hình video.
+- Đèn đỏ của mìn địch là phần thêm, bản gốc để trơn.
+- Xem mục "Còn phỏng đoán" trong Mechanics-0.16.0.md và "Still different" trong README.md.

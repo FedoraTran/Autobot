@@ -49,15 +49,14 @@ namespace MechFront
         private readonly List<Material> owned = new List<Material>();
 
         public readonly Material Dark, LightSteel, BlueArmor, AmberArmor, BlueLight, AmberLight, Navy, Pale, Band;
-        public readonly Material Floor, Hot, BlueTrace, AmberTrace, WhiteTrace, DangerFill;
-        public readonly Material DragonCore;
+        public readonly Material Floor, Hot, DangerFill, Shell;
         // The bundle P_JiJiaShield is not installed. The pane carries the hexagons the cockpit shows for armour.
         public readonly Material ShieldPane;
-        public readonly Material Fireball, Blast, MobileTrail, FlashSheet, RepairRing, RepairEdge;
-        public Material Emission(string name)
+        public readonly Material MobileTrail, RepairRing, RepairEdge;
+
+        public Material Emission()
         {
             var mat=new Material(Resources.Load<Shader>("BloomSprite"));
-            if(name!=null)mat.mainTexture=Resources.Load<Texture2D>("Raid/"+name);
             owned.Add(mat);
             return mat;
         }
@@ -73,20 +72,10 @@ namespace MechFront
             };
             MobileTrail.SetColor("_TintColor",pack.trail.tint);
             owned.Add(MobileTrail);
-            Material Particle(string texture)
-            {
-                var mat=Emission(null);
-                mat.mainTexture=Resources.Load<Texture2D>("Combat760/Scene/"+texture);
-                mat.mainTexture.wrapMode=TextureWrapMode.Clamp;
-                return mat;
-            }
-            FlashSheet=Particle("gunfire_05");
             ShieldPane=new Material(Effects.Look("Cabin_LightSpy","M_JiJiaHJsuilie")){name="Force shield"};
             ShieldPane.SetFloat("_Painted",0);
             ShieldPane.SetColor("_TintColor",new Color(.27f,.55f,1,1));
             owned.Add(ShieldPane);
-            Blast=Emission("Flame");
-            Fireball=Emission("Fireball");
             Dark = Surface(new Color32(31, 48, 57, 255));
             LightSteel = Surface(new Color32(104, 129, 134, 255), 0.43f);
             BlueArmor = Surface(new Color32(44, 117, 124, 255), 0.34f);
@@ -99,13 +88,10 @@ namespace MechFront
             AmberLight = Surface(Amber, glow: Amber * 0.63f);
             Floor = Surface(new Color32(45, 65, 75, 255), 0.12f);
             Hot = Surface(new Color32(234, 87, 28, 255), 0.1f, new Color(0.9f, 0.15f, 0.03f));
-            DragonCore = Surface(new Color32(255, 189, 127, 255), 0.16f, new Color(1f, 0.47f, 0.11f));
-            BlueTrace = Signal(Blue);
-            AmberTrace = Signal(Amber);
-            WhiteTrace = Signal(Ivory);
+            Shell = Surface(new Color(.588f,.588f,.588f), .2f);
             DangerFill = Signal(new Color(1f, 0.28f, 0.065f, 0.21f));
             RepairRing = Signal(new Color(.03f, .58f, .17f, .4f));
-            RepairEdge = Emission(null);
+            RepairEdge = Emission();
         }
 
         private Material Surface(Color color, float metal = 0.22f, Color glow = default)
@@ -137,7 +123,6 @@ namespace MechFront
 
         public Material Plate(Team team) => team == Team.Blue ? BlueArmor : AmberArmor;
         public Material Lamp(Team team) => team == Team.Blue ? BlueLight : AmberLight;
-        public Material Trace(Team team) => team == Team.Blue ? BlueTrace : AmberTrace;
 
         public static Transform Node(Transform parent, string name, Vector3 local)
         {

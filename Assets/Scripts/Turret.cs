@@ -400,22 +400,18 @@ namespace MechFront
         internal void TurretShot(Turret turret,Vector3 from,Vector3 goal)
         {
             var stats=turret.Stats;
-            effects.Fire(from,false);
+            effects.Fire(from,(goal-from).normalized,21);
             SoundAt("bmachinegun_fire",from);
-            Vector3 end=goal;
             if(Raid!=null)Raid.TurretHit(goal,turret.Suit);
             else
             {
                 float range=stats.range*1.15f*turret.Owner.Unit;
                 Vector3 aim=(goal-from).normalized;
-                end=from+aim*range;
                 if(CombatTrace.Attack(from,aim,range,turret.Owner,out var hit))
-                {
-                    end=hit.point;
                     Strike(turret.Owner,hit,from,new Hit{Live=stats.damage,Blast=stats.bomb,Through=stats.through,From=from,By=Means.Skill});
-                }
+                if(Options.Trail && Physics.Raycast(from,aim,out var wall,range,1<<10,QueryTriggerInteraction.Ignore))effects.Scar(wall.point,wall.normal);
             }
-            if(Rule.bulletTrack!=0)effects.Trace(from,end,turret.Team,false);
+            if(Options.Trail)effects.Trace(from,from+(goal-from).normalized*(FieldEffects.TracerReach*turret.Owner.Unit));
         }
         private void HurtTurret(Mech source,Turret target,Hit hit)
         {

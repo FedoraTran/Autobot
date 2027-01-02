@@ -94,7 +94,7 @@ namespace MechFront
         {
             int damage=Mathf.RoundToInt(device.skillPower*SkillScale*LevelMultiplier);
             float range=Mathf.Max(device.radar,device.skillRadius)*game.Pilot.Unit*1.6f;
-            game.Burst(at,range*.5f);
+            game.Burst(at,device.SkillBlast);
             if(DragonBorn && (game.Dragon.Root.position-at).sqrMagnitude<=range*range)
                 HitDragon(damage,false,game.Dragon.Root.position);
             for(int i=enemies.Count-1;i>=0;i--)

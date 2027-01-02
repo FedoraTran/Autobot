@@ -170,6 +170,25 @@ namespace MechFront
         public int id,tier,level,unlockWeapon,unlockSkill,skillType,bulletPerShoot,rocketNum,maxNum,CTF_Drop,jetCount;
         public string name,body,model,weaponName,skillName,engine,warning,step,shot,crosshair,cabin,weaponArt,skillArt;
         public float hp,armor,velocity_base,maxEn,enRecover,legProtect,weaponProtect,repairSpeed,stepSeconds,danger;
+        // Gun.mf_fp and mf_tp: one flash for every family of guns, 22 for the rockets.
+        internal int Flash=>(unlockWeapon/100%10000) switch
+        {
+            8812 or 8815=>20,
+            8811 or 8814 or 8821 or 8824 or 8831 or 8834=>21,
+            8820 or 8826 or 8830 or 8836=>23,
+            _=>19
+        };
+        // Cannon.type and Grenade.trailFx tell the families apart: automatic guns of 23 and 37 millimetres, field guns of
+        // 90 and 120, howitzers. Item.resource names the shell, Grenade.blastEffect the explosion.
+        internal string Shell=>string.IsNullOrEmpty(trail)?"PaoDan_LiuDan":shellType==2?"paodan_jianong":"paodan_jipao";
+        internal string Blast=>trail switch
+        {
+            "P_JipaoDandao"=>"P_JipaoBomb01",
+            "P_JipaoDandao01"=>"P_JipaoBomb",
+            "P_JianongDandao"=>"P_RpgBombHigh",
+            _=>"P_ElectricBallBOMB"
+        };
+        internal string SkillBlast=>skillType switch{2=>"P_HuojiandanBomb",6=>"P_XuanfuBomb",_=>"P_Dileibomb"};
         // Rockets burn out after two seconds. Other rounds stop at the weapon's maximum range.
         internal float FlightRange(float unit,bool rocket=false)=>(rocket?rocketVelocity*2:maximumRange)*unit;
         public float extraDefence;
